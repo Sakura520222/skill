@@ -19,5 +19,8 @@ and updated Glass, Material, Android compatibility and scroll guidance.
 Modifications dated 2026-11-21: pinned 0.9.5-beta03 and updated Compose,
 scrollbar, desktop window and glass component guidance.
 
+Modifications dated 2026-11-25: pinned 0.9.5-beta04 and documented GlassCard,
+popup alignment, expansion navigation, motion presets and glass icon renames.
+
 The upstream commit and source paths are recorded in references/sources.json.
 Upstream fonts, icon binaries and the complete source snapshot are not bundled.

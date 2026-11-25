@@ -1,6 +1,6 @@
 # 主题、设置页与弹层
 
-下列设置页已在独立 Desktop JVM 工程中使用 `0.9.5-beta03` 的发布构件编译通过。Android、iOS 和实际交互效果仍需在消费项目中验证。示例使用 `miuix-ui`、`miuix-preference` 和 Compose runtime / foundation。 [版本与来源](sources.md)
+下列设置页已在独立 Desktop JVM 工程中使用 `0.9.5-beta04` 的发布构件编译通过。Android、iOS 和实际交互效果仍需在消费项目中验证。示例使用 `miuix-ui`、`miuix-preference` 和 Compose runtime / foundation。 [版本与来源](sources.md)
 
 ## 一个可交互的设置页
 
@@ -91,3 +91,13 @@ fun SettingsPage(
 - `WindowDialog` 基于平台窗口显示，检查目标平台、焦点、输入法和返回行为，不能仅因省掉 Scaffold 就无条件替换所有 Overlay。
 
 来源：[主题](https://compose-miuix-ui.github.io/miuix/zh_CN/guide/theme)、[Scaffold](https://compose-miuix-ui.github.io/miuix/zh_CN/components/basic/scaffold)、[SwitchPreference](https://compose-miuix-ui.github.io/miuix/zh_CN/components/extended/switchpreference)、[OverlayDialog](https://compose-miuix-ui.github.io/miuix/zh_CN/components/basic/overlaydialog)、[WindowDialog](https://compose-miuix-ui.github.io/miuix/zh_CN/components/basic/windowdialog)。
+
+### Beta 04 显隐动效
+
+`DialogMotion` 和 `SheetMotion` 位于 `top.yukonga.miuix.kmp.layout`。
+
+- `OverlayDialog` 和 `WindowDialog` 接受 `motion = DialogMotion.Default` 或 `DialogMotion.Glass`。`GlassDialog` 内置玻璃预设。
+- `OverlayBottomSheet` 和 `WindowBottomSheet` 接受 `motion = SheetMotion.Default` 或 `SheetMotion.Glass`，影响进入、退出及拖动回弹。`GlassBottomSheet` 内置玻璃预设。
+- 为已有 Overlay 添加玻璃时，可保留其状态和宿主，给 `surface` 传 `glassDialogSurface(backdrop = ...)` 或 `glassBottomSheetSurface(backdrop = ...)`，并选择对应的 `Glass` 动效。背景采样需要排除弹层宿主与遮罩。
+
+[Beta 04 对话框](https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/docs/zh_CN/components/basic/overlaydialog.md#dialogmotion) · [Beta 04 底部抽屉](https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/docs/zh_CN/components/basic/overlaybottomsheet.md#sheetmotion)

@@ -78,4 +78,4 @@ button.onclick = async () => {
 
 常驻视图可在用户操作时调用 `bridge.chat.fill(text)` 追加至输入框，或用 `bridge.chat.send(text)` 请求发送，Promise 完成表示请求已接受。无会话、会话切换或正在生成时，发送可能被拒绝。
 
-来源：[视图总览、消息交互组件和工作台文档](https://github.com/AstrBotDevs/AstrBot/tree/90ba3270f09b857063da68908d80f742042067cd/docs/zh/dev/star/guides/plugin-views)、[Bridge 类型定义](https://github.com/AstrBotDevs/AstrBot/blob/90ba3270f09b857063da68908d80f742042067cd/docs/public/types/astrbot-plugin-view.d.ts)。
+来源：[视图总览、消息交互组件和工作台文档](https://github.com/AstrBotDevs/AstrBot/tree/39b2d718c3f2974af24a916913cc1d4e59c7af1b/docs/zh/dev/star/guides/plugin-views)、[Bridge 类型定义](https://github.com/AstrBotDevs/AstrBot/blob/39b2d718c3f2974af24a916913cc1d4e59c7af1b/docs/public/types/astrbot-plugin-view.d.ts)。

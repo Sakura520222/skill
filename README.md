@@ -10,7 +10,7 @@
 | --- | --- | --- |
 | `astrbot-plugin-dev` | 开发、修改和调试 AstrBot Python 插件 | [SKILL.md](skills/astrbot-plugin-dev/SKILL.md) |
 | `miuix-guidance` | 接入、使用、迁移和调试 Compose / KMP 的 Miuix UI | [SKILL.md](skills/miuix-guidance/SKILL.md) |
-| `napcat-api-dev` | 查阅 NapCat API，开发调试 OneBot 对接、NapCat 插件与 WebUI | [SKILL.md](skills/napcat-api-dev/SKILL.md) |
+| `napcat-api-dev`（历史快照） | 查阅旧版 NapCat API、OneBot 对接、NapCat 插件与 WebUI | [SKILL.md](skills/napcat-api-dev/SKILL.md) |
 
 当前收录上述技能。仓库可继续加入开发、工具使用及其他工作流相关技能。
 
@@ -65,9 +65,11 @@ Codex 中输入：
 
 ## astrbot-plugin-dev
 
-基于 AstrBot 官方插件开发文档，附带按需读取的参考资料、最小插件示例、固定来源提交和可复现打包工具。技能 **1.3.0** 的文档快照于 **2026-11-21** 核对，固定到 `v4.30.0-beta.1`。 [上游 90ba3270](https://github.com/AstrBotDevs/AstrBot/commit/90ba3270f09b857063da68908d80f742042067cd)
+基于 AstrBot 官方插件开发文档，附带按需读取的参考资料、最小插件示例、固定来源提交和可复现打包工具。技能 **1.4.0** 的文档快照于 **2026-11-25** 核对，固定到 `master` 提交 `39b2d718`。 [固定提交](https://github.com/AstrBotDevs/AstrBot/commit/39b2d718c3f2974af24a916913cc1d4e59c7af1b)
 
 Agent Runtime、对话事件存储和新版公开导入自 `v4.30.0-alpha.1` 起可用。`v4.30.0-beta.1` 包含 ChatUI 交互卡片、工作台和追加输入时将工具调用转入后台的能力。参考资料保留 `v4.29.4` 等旧版的兼容接口。 [Beta 发布记录](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.0-beta.1)
+
+Beta 1 发布后的主分支新增按指定对话运行 Agent 和异步查询插件语言的能力。相关调用示例标明了适用的构建。 [来源与版本](skills/astrbot-plugin-dev/references/sources.md)
 
 覆盖内容：
 
@@ -84,9 +86,9 @@ Agent Runtime、对话事件存储和新版公开导入自 `v4.30.0-alpha.1` 起
 
 ## miuix-guidance
 
-提供 Miuix 的依赖选择、主题、设置页、弹层、导航、图标及模糊 / 玻璃 / 连续圆角指导。技能 **1.2.0** 的快照于 **2026-11-21** 核对，固定到已发布的 `0.9.5-beta03`。 [上游 3526cfe2](https://github.com/compose-miuix-ui/miuix/commit/3526cfe2ca0779c5a2eab99af8737a96c9a8a885) · [Beta 发布记录](https://github.com/compose-miuix-ui/miuix/releases/tag/v0.9.5-beta03)
+提供 Miuix 的依赖选择、主题、设置页、弹层、导航、图标及模糊 / 玻璃 / 连续圆角指导。技能 **1.3.0** 的快照于 **2026-11-25** 核对，固定到已发布的 `0.9.5-beta04`。 [上游 3c560868](https://github.com/compose-miuix-ui/miuix/commit/3c560868758f80cd97bbdab2f8e53612ad1c56be) · [Beta 发布记录](https://github.com/compose-miuix-ui/miuix/releases/tag/v0.9.5-beta04)
 
-保留稳定版 `0.9.4` 的依赖选择，补充 Beta 的玻璃输入框与搜索浮层、滚动条和桌面窗口回调迁移，以及 Compose Multiplatform `1.13.0-rc01` 和 Android Blur 的 API 33 要求。
+保留稳定版 `0.9.4` 的依赖选择。Beta 04 指南覆盖 `GlassCard`、玻璃弹层对齐、路由绑定的展开转场、弹窗和底部面板动效，以及两个玻璃图标的重命名。Android Blur 仍要求 API 33。
 
 安装到两个客户端：
 
@@ -104,27 +106,11 @@ npx --yes skills add sakura520222/skill --skill miuix-guidance --agent claude-co
 
 Claude Code 可使用 `/miuix-guidance`。入口见 [SKILL.md](skills/miuix-guidance/SKILL.md)，来源与维护步骤见 [sources.md](skills/miuix-guidance/references/sources.md)。
 
-## napcat-api-dev
+## napcat-api-dev（历史快照）
 
-基于 [NapCatQQ 官方仓库](https://github.com/NapNeko/NapCatQQ)与[官方文档](https://napneko.github.io/guide/start-install)，提供按版本查询 API、HTTP / 正反向 WebSocket 对接、消息与事件、文件流、NapCat JS / TS 插件、WebUI 和源码定位指导。技能版本：**1.0.0**；资料整理日期：**2026-11-12**。
+截至 **2026-11-25**，NapCatQQ 官方仓库已宣布收尾，主分支仅保留 README，发布列表为空。原 NapCatDocs 仓库和 GitHub Pages 文档入口均已无法访问。Cloudflare 上的安装指南仍可查看，原版本化 OpenAPI 入口已失效。 [上游收尾提交](https://github.com/NapNeko/NapCatQQ/commit/105f38e3ecb1428c147e0f9165f65f854233d988) · [安装指南镜像](https://napneko.pages.dev/guide/start-install)
 
-文档固定到 NapCatDocs `90399c46`，实现核对固定到 NapCatQQ `72912f29`，另记录文档中的 `4.18.42` OpenAPI。三者不视为同一个发布版本；使用时以实际 NapCat 版本为准。包含文档与实现差异说明，不附带 NapCat 本体代码，也不安装或启动 QQ。
-
-安装到两个客户端：
-
-```bash
-npx --yes skills add sakura520222/skill --skill napcat-api-dev --agent claude-code codex --global --copy --yes
-```
-
-新技能尚未推送时，在仓库根目录将来源 `sakura520222/skill` 改为 `.` 可从本地安装。
-
-调用示例：
-
-```text
-使用 $napcat-api-dev，按当前 NapCat 版本实现反向 WebSocket 对接，正确分流 API 响应和消息事件，并验证断线恢复。
-```
-
-Claude Code 可使用 `/napcat-api-dev`。入口见 [SKILL.md](skills/napcat-api-dev/SKILL.md)，来源与维护步骤见 [sources.md](skills/napcat-api-dev/references/sources.md)。该技能涵盖 NapCat 内嵌插件；AstrBot Python 插件开发仍使用 `astrbot-plugin-dev`。
+本仓库保留 **1.0.0** 作为历史资料，供已有 NapCat 部署查阅旧接口。资料整理于 **2026-11-12**，记录 NapCatDocs `90399c46`、NapCatQQ `72912f29` 和 OpenAPI `4.18.42`。这些记录分别对应文档、实现和 API 定义，使用时以实际部署版本为准。部分固定来源链接已失效。 [技能入口](skills/napcat-api-dev/SKILL.md) · [快照来源](skills/napcat-api-dev/references/sources.md)
 
 ## 更新与卸载
 

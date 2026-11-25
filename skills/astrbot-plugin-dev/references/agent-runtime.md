@@ -1,6 +1,6 @@
 # 触发现有会话的 Agent
 
-`v4.30.0-alpha.1` 已提供 `self.context.agent.run_turn()`。内置 runtime 会沿用目标会话的人格、历史、工具、skills 和 Agent hooks。插件自行配置模型和工具时，见 [自定义 Agent 循环](ai-tools.md)。来源：[上游 Agent 指南](https://github.com/AstrBotDevs/AstrBot/blob/90ba3270f09b857063da68908d80f742042067cd/docs/zh/dev/star/guides/ai/agent.md)、[Alpha 发布记录](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.0-alpha.1)。
+`v4.30.0-alpha.1` 已提供 `self.context.agent.run_turn()`。内置 runtime 会沿用目标会话的人格、历史、工具、skills 和 Agent hooks。插件自行配置模型和工具时，见 [自定义 Agent 循环](ai-tools.md)。 [上游 Agent 指南](https://github.com/AstrBotDevs/AstrBot/blob/39b2d718c3f2974af24a916913cc1d4e59c7af1b/docs/zh/dev/star/guides/ai/agent.md) · [Alpha 发布记录](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.0-alpha.1)
 
 ## 提交、等待与取消
 
@@ -19,6 +19,11 @@ result = await run.result()
 - 默认由 AstrBot 投递回复，无需再发 `result.text`。取消等待不会停止 turn，终止执行需 `await run.cancel()`。
 - `source_event` 必须与目标 UMO 匹配。Core 也可从同 UMO 的活跃事件解析权限，后台无来源事件时按 member 权限执行。
 - `metadata` 使用插件命名空间和 JSON 兼容值。hooks 从 `event.get_extra("agent_metadata", {})` 读取，框架不会自动加入提示词、历史或后续 turn。
+
+## 指定对话与查询状态
+
+- 包含 [#11357](https://github.com/AstrBotDevs/AstrBot/pull/11357) 的构建可向 `run_turn()` 传 `conversation_id=cid`，其中 `cid` 必须是一段属于目标 `umo` 的已有对话。省略时使用当前对话。`v4.30.0-beta.1` 标签版使用 `session_id=cid`。新实现仍接受该旧参数作为弃用别名，同时传入两个不同值时抛出 `ValueError`。
+- 包含 [#11355](https://github.com/AstrBotDevs/AstrBot/pull/11355) 的构建使用 `session = await run.get_session()` 读取会话快照。`v4.30.0-beta.1` 标签版读取 `run.session`。快照包含 `ref`、`state`、`pending_turn_count` 和 `active_turn_id`，其中 `state` 可为 `idle`、`queued`、`running` 或 `closed`。
 
 ## 由插件处理待发送输出
 
@@ -48,6 +53,6 @@ if result.status == TurnStatus.COMPLETED:
 
 ## 继续对话
 
-`run.follow_up(input_message=...)` 在原 runtime 和 conversation 排队下一轮并继承投递策略。`run.steer(input_message=...)` 尝试给活跃 turn 追加输入，返回 `None` 表示拒绝，接受时等待回执可获知输入是否已被消费并保存。拒绝后由调用方决定是否排队。需要给后续轮设置 metadata 时，用目标 `session_id` 显式发起 `run_turn`。
+`run.follow_up(input_message=...)` 在原 runtime 和 conversation 排队下一轮并继承投递策略。`run.steer(input_message=...)` 尝试给活跃 turn 追加输入，返回 `None` 表示拒绝，接受时等待回执可获知输入是否已被消费并保存。拒绝后由调用方决定是否排队。需要给后续轮设置 metadata 时，按目标版本传入对话 ID，显式调用 `run_turn()`。
 
 从 `v4.30.0-beta.1` 起，内置执行器等待工具结果期间收到 steer，会将仍在执行的调用移交后台，前台继续处理新输入。同一个工具调用只执行一次。完成或失败后，框架唤醒原会话处理结果。停止会话会取消这些后台调用。自定义执行器若未实现后台移交，会继续等待工具完成。 [上游变更 #11142](https://github.com/AstrBotDevs/AstrBot/pull/11142)

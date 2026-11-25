@@ -1,7 +1,7 @@
 {
-  "snapshot_date": "2026-11-21",
+  "snapshot_date": "2026-11-25",
   "repository": "compose-miuix-ui/miuix",
-  "commit": "3526cfe2ca0779c5a2eab99af8737a96c9a8a885",
+  "commit": "3c560868758f80cd97bbdab2f8e53612ad1c56be",
   "upstream_version_field": "0.9.5",
   "release_verified": true,
   "license": "Apache-2.0",
@@ -10,7 +10,7 @@
     {
       "path": "docs/zh_CN/guide/getting-started.md",
       "blob_sha": "a2da98cc95308f6d72d7551aae102380a6ee4b39",
-      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3526cfe2ca0779c5a2eab99af8737a96c9a8a885/docs/zh_CN/guide/getting-started.md",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/docs/zh_CN/guide/getting-started.md",
       "references": [
         "setup.md",
         "ui-patterns.md",
@@ -22,7 +22,7 @@
     {
       "path": "docs/zh_CN/guide/theme.md",
       "blob_sha": "4722992db896a6e185f2e60af515a21956fd56d3",
-      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3526cfe2ca0779c5a2eab99af8737a96c9a8a885/docs/zh_CN/guide/theme.md",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/docs/zh_CN/guide/theme.md",
       "references": [
         "ui-patterns.md",
         "troubleshooting.md"
@@ -33,7 +33,7 @@
     {
       "path": "docs/zh_CN/guide/multiplatform.md",
       "blob_sha": "039572dfa4912dcb352dfd7af33a3cf8fc8cf5ee",
-      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3526cfe2ca0779c5a2eab99af8737a96c9a8a885/docs/zh_CN/guide/multiplatform.md",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/docs/zh_CN/guide/multiplatform.md",
       "references": [
         "setup.md"
       ],
@@ -42,19 +42,19 @@
     },
     {
       "path": "docs/zh_CN/guide/icons.md",
-      "blob_sha": "b6f5bb5b8a5d652409981b3c11c4087b3e4e2d66",
-      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3526cfe2ca0779c5a2eab99af8737a96c9a8a885/docs/zh_CN/guide/icons.md",
+      "blob_sha": "2a7e2cb39ab4ce68b5b5c024ca381cdc509de386",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/docs/zh_CN/guide/icons.md",
       "references": [
         "advanced.md",
         "troubleshooting.md"
       ],
-      "sha256": "10087fcb4cdac14a45c85707091770d0cc741fea1e6f0778480adc50296491ca",
+      "sha256": "c3cfc6b603c2193cfd98de264bc9f65f53f72c9be2b43e81a9f39227cfe9b56c",
       "url": ""
     },
     {
       "path": "docs/zh_CN/guide/blur.md",
       "blob_sha": "34f66039a779d50c29f7ede053e2d1395fc763f2",
-      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3526cfe2ca0779c5a2eab99af8737a96c9a8a885/docs/zh_CN/guide/blur.md",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/docs/zh_CN/guide/blur.md",
       "references": [
         "advanced.md",
         "troubleshooting.md"
@@ -64,19 +64,19 @@
     },
     {
       "path": "docs/zh_CN/guide/material.md",
-      "blob_sha": "a3387102243c363b33ecc3e29671ea93d0215ba2",
-      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3526cfe2ca0779c5a2eab99af8737a96c9a8a885/docs/zh_CN/guide/material.md",
+      "blob_sha": "d633760f274148810cfd67dc0531823279023c44",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/docs/zh_CN/guide/material.md",
       "references": [
         "setup.md",
         "advanced.md"
       ],
-      "sha256": "d50d7e9e82e89789579431dc9989b6aec866216a6ee889affbda4670ca634c2f",
+      "sha256": "c13a9f394b09c346b46381c100e1b872234bccf52bcc8ed44854e8e3ff1a84e2",
       "url": ""
     },
     {
       "path": "docs/zh_CN/guide/glass.md",
       "blob_sha": "676751ee8e96f306cd5132f1734992f6c05f94f2",
-      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3526cfe2ca0779c5a2eab99af8737a96c9a8a885/docs/zh_CN/guide/glass.md",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/docs/zh_CN/guide/glass.md",
       "references": [
         "setup.md",
         "advanced.md"
@@ -86,29 +86,29 @@
     },
     {
       "path": "docs/zh_CN/guide/squircle.md",
-      "blob_sha": "04182f0b431bbfe65d4b9feae2a3f20dc6b5affc",
-      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3526cfe2ca0779c5a2eab99af8737a96c9a8a885/docs/zh_CN/guide/squircle.md",
+      "blob_sha": "5d70fd6bf28b6c30eff0103f8ed46031580270c1",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/docs/zh_CN/guide/squircle.md",
       "references": [
         "advanced.md"
       ],
-      "sha256": "34eb700fa022a5626b79642f89b9c58b9ebcc79b087ff09f8cc46a25dde33ef0",
+      "sha256": "5fd0a85a9d74c6498312012cc4e94335b16cad9fe0fda11fa415831ec547fc23",
       "url": ""
     },
     {
       "path": "docs/zh_CN/guide/miuix-nav.md",
-      "blob_sha": "03bfe28f3d7498c6c623213be63754399c92cb54",
-      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3526cfe2ca0779c5a2eab99af8737a96c9a8a885/docs/zh_CN/guide/miuix-nav.md",
+      "blob_sha": "d3ab3a1ce360874c42764f04136ff7b2a08dbb84",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/docs/zh_CN/guide/miuix-nav.md",
       "references": [
         "advanced.md",
         "troubleshooting.md"
       ],
-      "sha256": "4ed6cc6fb9d260212049eb6c235a873611ad9e081d0ba253fcbe929d432de233",
+      "sha256": "e18817dff895965311aabd0755d360e2dcee380200b69b6860bdad7c82382d1e",
       "url": ""
     },
     {
       "path": "docs/zh_CN/components/basic/scaffold.md",
       "blob_sha": "605b92941fc339fcdbc0ccc92098474895e7b916",
-      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3526cfe2ca0779c5a2eab99af8737a96c9a8a885/docs/zh_CN/components/basic/scaffold.md",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/docs/zh_CN/components/basic/scaffold.md",
       "references": [
         "ui-patterns.md",
         "troubleshooting.md"
@@ -118,40 +118,40 @@
     },
     {
       "path": "docs/zh_CN/components/basic/topappbar.md",
-      "blob_sha": "1e2139c7b87f1da3407f4934ccdf659e9017c7d1",
-      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3526cfe2ca0779c5a2eab99af8737a96c9a8a885/docs/zh_CN/components/basic/topappbar.md",
+      "blob_sha": "6963c67f8f4d459ba99bcd73f7b8d61a9ab31c1c",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/docs/zh_CN/components/basic/topappbar.md",
       "references": [
         "advanced.md",
         "ui-patterns.md"
       ],
-      "sha256": "41ec3048a045970a5a5045eccd30c7eadd6ead7c9bd8a77bc6ce61be9df0f473",
+      "sha256": "86193eff39d2d7356ebf9021dfc5d07729ab67ddb2133d26bbb46b1ec1af3e7a",
       "url": ""
     },
     {
       "path": "docs/zh_CN/components/basic/overlaydialog.md",
-      "blob_sha": "cd4e2cc0d5164a805ae11f2d74085cbcc9baca67",
-      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3526cfe2ca0779c5a2eab99af8737a96c9a8a885/docs/zh_CN/components/basic/overlaydialog.md",
+      "blob_sha": "a8edbc6db6c1b1aa8ee5fc927cdafcce3832da60",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/docs/zh_CN/components/basic/overlaydialog.md",
       "references": [
         "ui-patterns.md",
         "troubleshooting.md"
       ],
-      "sha256": "092bf4430340c4c3cd5646efb5e49e3b67f95d398f0cf5f88ea73a652c1882c6",
+      "sha256": "8922fd7aa290d5b63baacee80dde4579992b32c03eac804ee940e78c74b6ff23",
       "url": ""
     },
     {
       "path": "docs/zh_CN/components/basic/windowdialog.md",
-      "blob_sha": "5eb91595b7a3a9597f113140b8a7c2778f948f65",
-      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3526cfe2ca0779c5a2eab99af8737a96c9a8a885/docs/zh_CN/components/basic/windowdialog.md",
+      "blob_sha": "a3fffe2432077b9529041b481e6bc4f184c82345",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/docs/zh_CN/components/basic/windowdialog.md",
       "references": [
         "ui-patterns.md"
       ],
-      "sha256": "d5dcce9a4a2ca144c0d00b68f6dbfb47a8e38f1eaeebadfa38285bcaad8bab6d",
+      "sha256": "668e6d78654d5fa13b53bdf12a53506dcc5c72bafab99031e752de1e4b41e772",
       "url": ""
     },
     {
       "path": "docs/zh_CN/components/extended/switchpreference.md",
       "blob_sha": "d7572dee74e2ae613799958f42a059a3abb2371f",
-      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3526cfe2ca0779c5a2eab99af8737a96c9a8a885/docs/zh_CN/components/extended/switchpreference.md",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/docs/zh_CN/components/extended/switchpreference.md",
       "references": [
         "ui-patterns.md"
       ],
@@ -161,7 +161,7 @@
     {
       "path": "miuix-ui/src/commonMain/kotlin/top/yukonga/miuix/kmp/basic/Scaffold.kt",
       "blob_sha": "f1e4455519a7bd3a76ca3b16105a219a10dd0f72",
-      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3526cfe2ca0779c5a2eab99af8737a96c9a8a885/miuix-ui/src/commonMain/kotlin/top/yukonga/miuix/kmp/basic/Scaffold.kt",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/miuix-ui/src/commonMain/kotlin/top/yukonga/miuix/kmp/basic/Scaffold.kt",
       "references": [
         "ui-patterns.md"
       ],
@@ -171,7 +171,7 @@
     {
       "path": "miuix-ui/src/commonMain/kotlin/top/yukonga/miuix/kmp/basic/Button.kt",
       "blob_sha": "28629abccf344cb649278cbf858ff2f3a82b10a1",
-      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3526cfe2ca0779c5a2eab99af8737a96c9a8a885/miuix-ui/src/commonMain/kotlin/top/yukonga/miuix/kmp/basic/Button.kt",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/miuix-ui/src/commonMain/kotlin/top/yukonga/miuix/kmp/basic/Button.kt",
       "references": [
         "ui-patterns.md"
       ],
@@ -181,7 +181,7 @@
     {
       "path": "miuix-ui/src/commonMain/kotlin/top/yukonga/miuix/kmp/theme/ThemeController.kt",
       "blob_sha": "96adfabd2de17a2091b87d91768370e77cfda798",
-      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3526cfe2ca0779c5a2eab99af8737a96c9a8a885/miuix-ui/src/commonMain/kotlin/top/yukonga/miuix/kmp/theme/ThemeController.kt",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/miuix-ui/src/commonMain/kotlin/top/yukonga/miuix/kmp/theme/ThemeController.kt",
       "references": [
         "ui-patterns.md",
         "troubleshooting.md"
@@ -191,38 +191,38 @@
     },
     {
       "path": "miuix-ui/src/commonMain/kotlin/top/yukonga/miuix/kmp/theme/MiuixTheme.kt",
-      "blob_sha": "8b4a7c90c106dcec04666697f5655688cbd17811",
-      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3526cfe2ca0779c5a2eab99af8737a96c9a8a885/miuix-ui/src/commonMain/kotlin/top/yukonga/miuix/kmp/theme/MiuixTheme.kt",
+      "blob_sha": "022cacc34d505968a963c87eb2e55b1f0bce0574",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/miuix-ui/src/commonMain/kotlin/top/yukonga/miuix/kmp/theme/MiuixTheme.kt",
       "references": [
         "ui-patterns.md"
       ],
-      "sha256": "4ff27049c7f096aa41e44ec58ef54b316ce40a5c01c7bf8663f82b51c6ae28d2",
+      "sha256": "2efbe43159f2f0e083a6f12c1ce318d5dbd22c686dde1831d6820176bf447b14",
       "url": ""
     },
     {
       "path": "miuix-ui/src/commonMain/kotlin/top/yukonga/miuix/kmp/overlay/OverlayDialog.kt",
-      "blob_sha": "a2f38fc47ef2a9644de2180d8e8b87a08e91d048",
-      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3526cfe2ca0779c5a2eab99af8737a96c9a8a885/miuix-ui/src/commonMain/kotlin/top/yukonga/miuix/kmp/overlay/OverlayDialog.kt",
+      "blob_sha": "2b6de63e482d0e5a0bf0359b619a52fbf6ead6ae",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/miuix-ui/src/commonMain/kotlin/top/yukonga/miuix/kmp/overlay/OverlayDialog.kt",
       "references": [
         "ui-patterns.md"
       ],
-      "sha256": "000e7b9ee1b275bf5392737fa1a0c0d6c218c6e385aac4bb557f63e03d37d4ae",
+      "sha256": "7665503cd2e88de92689e7cc9db3aa82b72d9617c68d7e317c2ad69b2054d0a9",
       "url": ""
     },
     {
       "path": "miuix-preference/src/commonMain/kotlin/top/yukonga/miuix/kmp/preference/SwitchPreference.kt",
-      "blob_sha": "13f3b03c2f0d8a839d23fe5943c769e264443ce2",
-      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3526cfe2ca0779c5a2eab99af8737a96c9a8a885/miuix-preference/src/commonMain/kotlin/top/yukonga/miuix/kmp/preference/SwitchPreference.kt",
+      "blob_sha": "5500458389e0fe80c8fdf6d879f6388f8ae3abf8",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/miuix-preference/src/commonMain/kotlin/top/yukonga/miuix/kmp/preference/SwitchPreference.kt",
       "references": [
         "ui-patterns.md"
       ],
-      "sha256": "6b0099b90e6b51577a744cd99c96172383b7cd7df0fc71f6ca93b28798657a51",
+      "sha256": "1fe0927c31f667e35c7fd370b940f1111e555f06192e900f5e1a6543a221e28e",
       "url": ""
     },
     {
       "path": "build-logic/src/main/kotlin/BuildConfig.kt",
       "blob_sha": "ac20933b18e4efab4f60e633a7d72265ca28e122",
-      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3526cfe2ca0779c5a2eab99af8737a96c9a8a885/build-logic/src/main/kotlin/BuildConfig.kt",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/build-logic/src/main/kotlin/BuildConfig.kt",
       "references": [
         "setup.md"
       ],
@@ -232,7 +232,7 @@
     {
       "path": "docs/zh_CN/guide/utils.md",
       "blob_sha": "d305d042881fb5a7a880c31fe2dd6aacb3033419",
-      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3526cfe2ca0779c5a2eab99af8737a96c9a8a885/docs/zh_CN/guide/utils.md",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/docs/zh_CN/guide/utils.md",
       "references": [
         "advanced.md"
       ],
@@ -242,7 +242,7 @@
     {
       "path": "docs/zh_CN/components/glass/glasstopappbar.md",
       "blob_sha": "6c485d61d51fa12f6799a338618c021fcd00dbba",
-      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3526cfe2ca0779c5a2eab99af8737a96c9a8a885/docs/zh_CN/components/glass/glasstopappbar.md",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/docs/zh_CN/components/glass/glasstopappbar.md",
       "references": [
         "advanced.md",
         "troubleshooting.md"
@@ -253,7 +253,7 @@
     {
       "path": "docs/zh_CN/components/glass/glassnavigationrail.md",
       "blob_sha": "be25d212cc5265ec12e2068ec188d06250b86422",
-      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3526cfe2ca0779c5a2eab99af8737a96c9a8a885/docs/zh_CN/components/glass/glassnavigationrail.md",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/docs/zh_CN/components/glass/glassnavigationrail.md",
       "references": [
         "advanced.md"
       ],
@@ -263,7 +263,7 @@
     {
       "path": "docs/zh_CN/components/glass/glassfloatingactionbutton.md",
       "blob_sha": "0d1a32823e14cf71f76330dfa329a6d54a7506fa",
-      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3526cfe2ca0779c5a2eab99af8737a96c9a8a885/docs/zh_CN/components/glass/glassfloatingactionbutton.md",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/docs/zh_CN/components/glass/glassfloatingactionbutton.md",
       "references": [
         "advanced.md"
       ],
@@ -273,7 +273,7 @@
     {
       "path": "docs/zh_CN/components/glass/glassfloatingtoolbar.md",
       "blob_sha": "fa00b3e2676c308f3110fb3ed7637727f58d8c63",
-      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3526cfe2ca0779c5a2eab99af8737a96c9a8a885/docs/zh_CN/components/glass/glassfloatingtoolbar.md",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/docs/zh_CN/components/glass/glassfloatingtoolbar.md",
       "references": [
         "advanced.md"
       ],
@@ -283,7 +283,7 @@
     {
       "path": "build-logic/src/main/kotlin/module.publication.gradle.kts",
       "blob_sha": "3278b86fef1c55babb569f761605a800a59b0ca3",
-      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3526cfe2ca0779c5a2eab99af8737a96c9a8a885/build-logic/src/main/kotlin/module.publication.gradle.kts",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/build-logic/src/main/kotlin/module.publication.gradle.kts",
       "references": [
         "setup.md"
       ],
@@ -293,7 +293,7 @@
     {
       "path": "miuix-glass/build.gradle.kts",
       "blob_sha": "bd2fb09a64d6d742ca0bdaf550adb9f1ff6ce1d7",
-      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3526cfe2ca0779c5a2eab99af8737a96c9a8a885/miuix-glass/build.gradle.kts",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/miuix-glass/build.gradle.kts",
       "references": [
         "setup.md",
         "troubleshooting.md"
@@ -304,7 +304,7 @@
     {
       "path": "miuix-blur/build.gradle.kts",
       "blob_sha": "1ac617fd3a0ef8230f563e5b0048afedc0a19d00",
-      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3526cfe2ca0779c5a2eab99af8737a96c9a8a885/miuix-blur/build.gradle.kts",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/miuix-blur/build.gradle.kts",
       "references": [
         "setup.md",
         "troubleshooting.md"
@@ -315,7 +315,7 @@
     {
       "path": "miuix-window/build.gradle.kts",
       "blob_sha": "7a66c976135c19189bfc1a5faa0e11ed56484a07",
-      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3526cfe2ca0779c5a2eab99af8737a96c9a8a885/miuix-window/build.gradle.kts",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/miuix-window/build.gradle.kts",
       "references": [
         "setup.md"
       ],
@@ -324,39 +324,39 @@
     },
     {
       "path": "miuix-ui/src/commonMain/kotlin/top/yukonga/miuix/kmp/basic/TopAppBar.kt",
-      "blob_sha": "0b23d2c6229701458e1eb87f32c9c59839b9b2c5",
-      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3526cfe2ca0779c5a2eab99af8737a96c9a8a885/miuix-ui/src/commonMain/kotlin/top/yukonga/miuix/kmp/basic/TopAppBar.kt",
+      "blob_sha": "185d35eef27a2c1b9d7b92cb9c95e72679643df1",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/miuix-ui/src/commonMain/kotlin/top/yukonga/miuix/kmp/basic/TopAppBar.kt",
       "references": [
         "ui-patterns.md",
         "advanced.md"
       ],
-      "sha256": "b2f0a89fb6abbdb686cb1823517e098b7490c324c81838974ddb4c4481081d4a",
+      "sha256": "262f4b003796e69950a5d4a5ad22f3ca22bebbbb0ab732625c7abaf40c92702b",
       "url": ""
     },
     {
       "path": "miuix-ui/src/commonMain/kotlin/top/yukonga/miuix/kmp/utils/Overscroll.kt",
-      "blob_sha": "d4dbb00d10bdbc3d7ce9f853cd5e2d42fdd871b4",
-      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3526cfe2ca0779c5a2eab99af8737a96c9a8a885/miuix-ui/src/commonMain/kotlin/top/yukonga/miuix/kmp/utils/Overscroll.kt",
+      "blob_sha": "a0df42422c6a50716118d7e11a79025e15b2f4c5",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/miuix-ui/src/commonMain/kotlin/top/yukonga/miuix/kmp/utils/Overscroll.kt",
       "references": [
         "advanced.md"
       ],
-      "sha256": "595d42f510038978fce974c3d2052e87016d0ab0c727be614754c438368ca947",
+      "sha256": "3ab576e8b791de801f35b30afb8d2e04633bb499fa764169e45396904ed78303",
       "url": ""
     },
     {
       "path": "miuix-glass/src/commonMain/kotlin/top/yukonga/miuix/kmp/glass/GlassPanel.kt",
-      "blob_sha": "97fb4e4e69523ddcad26b0d6b042f72a82f9748e",
-      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3526cfe2ca0779c5a2eab99af8737a96c9a8a885/miuix-glass/src/commonMain/kotlin/top/yukonga/miuix/kmp/glass/GlassPanel.kt",
+      "blob_sha": "ce92967cbeb95589173f2cdfc102aee75b43fcca",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/miuix-glass/src/commonMain/kotlin/top/yukonga/miuix/kmp/glass/GlassPanel.kt",
       "references": [
         "advanced.md"
       ],
-      "sha256": "400fedf214863a2eeffd97395429cf8775679f5b9c2a6847950be968c5bcb12f",
+      "sha256": "f5d7edd0218a9bbff6add02f4594d8c0d282a31c5c768b2d6e8fb9b1f7c036eb",
       "url": ""
     },
     {
       "path": "miuix-glass/src/commonMain/kotlin/top/yukonga/miuix/kmp/glass/GlassSurface.kt",
       "blob_sha": "d9dd4f50e981e134019e4ec0f5825cee6b77c57c",
-      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3526cfe2ca0779c5a2eab99af8737a96c9a8a885/miuix-glass/src/commonMain/kotlin/top/yukonga/miuix/kmp/glass/GlassSurface.kt",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/miuix-glass/src/commonMain/kotlin/top/yukonga/miuix/kmp/glass/GlassSurface.kt",
       "references": [
         "advanced.md"
       ],
@@ -366,59 +366,125 @@
     {
       "path": "gradle/libs.versions.toml",
       "blob_sha": "2c500a31886854cc0740696f97d187f45b15899f",
-      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3526cfe2ca0779c5a2eab99af8737a96c9a8a885/gradle/libs.versions.toml",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/gradle/libs.versions.toml",
       "references": [
         "setup.md"
       ],
-      "sha256": "7eb25bb5112a100a32b487d7d7f49e626465f501be124340db360a761687a059"
+      "sha256": "7eb25bb5112a100a32b487d7d7f49e626465f501be124340db360a761687a059",
+      "url": ""
     },
     {
       "path": "docs/zh_CN/guide/miuix-window.md",
       "blob_sha": "1e2acd46dc67a8eb32766857d3a9767a97bbe699",
-      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3526cfe2ca0779c5a2eab99af8737a96c9a8a885/docs/zh_CN/guide/miuix-window.md",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/docs/zh_CN/guide/miuix-window.md",
       "references": [
         "troubleshooting.md"
       ],
-      "sha256": "0c05d1645415cf9ef59ea98ee293016eef91caa5241d54ef695893aa4403de5b"
+      "sha256": "0c05d1645415cf9ef59ea98ee293016eef91caa5241d54ef695893aa4403de5b",
+      "url": ""
     },
     {
       "path": "docs/zh_CN/components/glass/glasstextfield.md",
       "blob_sha": "3019db8d0ba134b832e87cba016a7db354883d01",
-      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3526cfe2ca0779c5a2eab99af8737a96c9a8a885/docs/zh_CN/components/glass/glasstextfield.md",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/docs/zh_CN/components/glass/glasstextfield.md",
       "references": [
         "advanced.md"
       ],
-      "sha256": "57dd1ab4ab26a10fa302ef821083cf9c20a1d85e3b818bbb0dfbb55f20fb6368"
+      "sha256": "57dd1ab4ab26a10fa302ef821083cf9c20a1d85e3b818bbb0dfbb55f20fb6368",
+      "url": ""
     },
     {
       "path": "docs/zh_CN/components/glass/glasssearchoverlay.md",
-      "blob_sha": "3b1c9e84e2e26c1a1b66f92f5441050395c8f449",
-      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3526cfe2ca0779c5a2eab99af8737a96c9a8a885/docs/zh_CN/components/glass/glasssearchoverlay.md",
+      "blob_sha": "c3dea5ee1a59dd0414fa44c71dd7fc1a71eaf41f",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/docs/zh_CN/components/glass/glasssearchoverlay.md",
       "references": [
         "advanced.md"
       ],
-      "sha256": "ef82ebefa6e988646b2bccd0ff2b72db44b817decc39ae58de339a6c2e2875e5"
+      "sha256": "541fa864a639ae52a6d4e54b16714057eb3c379340e26366aa60cda8cd623b62",
+      "url": ""
     },
     {
       "path": "miuix-ui/src/commonMain/kotlin/top/yukonga/miuix/kmp/basic/ScrollBar.kt",
       "blob_sha": "7bae3ab33e95ffb0b241ad54e9f1bbb67d0e2d00",
-      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3526cfe2ca0779c5a2eab99af8737a96c9a8a885/miuix-ui/src/commonMain/kotlin/top/yukonga/miuix/kmp/basic/ScrollBar.kt",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/miuix-ui/src/commonMain/kotlin/top/yukonga/miuix/kmp/basic/ScrollBar.kt",
       "references": [
         "advanced.md",
         "troubleshooting.md"
       ],
-      "sha256": "b6ae8fee97e41939767b25ec16936d965b4afbd3b7892d0995dfaf86241af2e0"
+      "sha256": "b6ae8fee97e41939767b25ec16936d965b4afbd3b7892d0995dfaf86241af2e0",
+      "url": ""
     },
     {
       "path": "miuix-glass/src/commonMain/kotlin/top/yukonga/miuix/kmp/glass/GlassTopAppBar.kt",
-      "blob_sha": "0bcc87b3dd5c4f8bf48d52e3ab48809fe9eeb3b1",
-      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3526cfe2ca0779c5a2eab99af8737a96c9a8a885/miuix-glass/src/commonMain/kotlin/top/yukonga/miuix/kmp/glass/GlassTopAppBar.kt",
+      "blob_sha": "036d0c0b70c4b7baa627a469f77c22bdef62cc19",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/miuix-glass/src/commonMain/kotlin/top/yukonga/miuix/kmp/glass/GlassTopAppBar.kt",
       "references": [
         "advanced.md"
       ],
-      "sha256": "7085f619aa9cd902976bf7b6cbfe35c485332e1fba9f450e2839f72beeace1e3"
+      "sha256": "63c086039b200d7500a83ea190756a394c01cf4c68defb6fbe8a18d9a20ed717",
+      "url": ""
+    },
+    {
+      "path": "docs/zh_CN/components/glass/glasscard.md",
+      "blob_sha": "30f437bbff2df82b8db6017ee5153640ae00e8f1",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/docs/zh_CN/components/glass/glasscard.md",
+      "references": [
+        "advanced.md"
+      ],
+      "sha256": "adb0c6a28f3fdb03ec2b4f455e0361d366a5b6972547e57db99f9950af6545ee",
+      "url": ""
+    },
+    {
+      "path": "docs/zh_CN/components/glass/glasspopup.md",
+      "blob_sha": "65da1f2a5e6d7bf67d86d435ff0fae9508dc02ef",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/docs/zh_CN/components/glass/glasspopup.md",
+      "references": [
+        "advanced.md"
+      ],
+      "sha256": "0c44e2696b4eea4d4dc26af23968d4d980ff8c908e6a947dceceb4cb35540843",
+      "url": ""
+    },
+    {
+      "path": "docs/zh_CN/components/glass/glassdialog.md",
+      "blob_sha": "ae398395dc9a8df90492e17f7a14f8daaff8c420",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/docs/zh_CN/components/glass/glassdialog.md",
+      "references": [
+        "ui-patterns.md"
+      ],
+      "sha256": "f24bd5ebac6a306bf4a73c2ba7e1079b09b69544959f3d1f66fc0c4a973680f9",
+      "url": ""
+    },
+    {
+      "path": "docs/zh_CN/components/basic/overlaybottomsheet.md",
+      "blob_sha": "deffbde1ca9282186702e898ebeb143855423132",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/docs/zh_CN/components/basic/overlaybottomsheet.md",
+      "references": [
+        "ui-patterns.md"
+      ],
+      "sha256": "9abebf01878dada4ae50535090a07770e4325417cfcda46726ca79e4f3527f5e",
+      "url": ""
+    },
+    {
+      "path": "docs/zh_CN/components/basic/windowbottomsheet.md",
+      "blob_sha": "3e5c0c9efad5a9aff4f5728eccfaf676d5a42d08",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/docs/zh_CN/components/basic/windowbottomsheet.md",
+      "references": [
+        "ui-patterns.md"
+      ],
+      "sha256": "074cec6896a98c198fd120aca4e97019ce2da6330e4bdda180d0cf239a8cb362",
+      "url": ""
+    },
+    {
+      "path": "docs/zh_CN/components/glass/glassbottomsheet.md",
+      "blob_sha": "c09f0f3854c4af6a7bf7465ef57ca9d5cab5310d",
+      "source_url": "https://github.com/compose-miuix-ui/miuix/blob/3c560868758f80cd97bbdab2f8e53612ad1c56be/docs/zh_CN/components/glass/glassbottomsheet.md",
+      "references": [
+        "ui-patterns.md"
+      ],
+      "sha256": "030b302a39e8e7ab9a75896fcd086d0fb55e6ef741d9726e3d58c574fa4e297a",
+      "url": ""
     }
   ],
   "verified_release": "0.9.5-beta01",
-  "retrieved_at_utc": "2026-11-21T12:13:58.492059+00:00"
+  "retrieved_at_utc": "2026-11-25T09:10:23.617057+00:00"
 }

@@ -44,7 +44,7 @@ waiter 回调使用 `await reply.send(...)`，不可 `yield`。是否继续由 `
 
 - `controller.keep(timeout=60, reset_timeout=True)` 从当前时刻重新计时，timeout 必须大于 0。
 - `reset_timeout=False` 在剩余时间上追加 timeout；不要误当成重新设置总时长。
-- `controller.stop()` 立即结束等待；启用历史记录时可读 `get_history_chains()`。
+- `controller.stop()` 结束等待；启用历史记录时可读 `get_history_chains()`。包含 [#11349](https://github.com/AstrBotDevs/AstrBot/pull/11349) 的构建也会立即唤醒活动的超时任务，结束后再次调用 `keep()` 不会开启新计时。提前取消后仍有超时任务挂起时，检查实际构建是否包含该修复。
 - 默认会话区分依据为发送者 ID。涉及多平台、群与私聊同时交互时，按业务自定义 `SessionFilter`，避免串会话。
 
 ```python

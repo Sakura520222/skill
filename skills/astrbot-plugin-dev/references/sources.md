@@ -1,14 +1,15 @@
 # 来源与快照维护
 
-本技能首次于 **2026-10-23** 从 AstrBot 官方插件开发文档整理，最新核对日期为 **2026-11-21**。文档站和代码仓库的发布时间有差异，新增的 AI 子页和视图指南可直接查固定提交的 Markdown。 [官方文档入口](https://docs.astrbot.app/dev/star/plugin-new.html)
+本技能 **1.4.0** 于 **2026-11-25** 核对 AstrBot 官方插件开发文档与实现。文档站和代码仓库的发布时间有差异，可直接查固定提交的 Markdown。 [官方文档入口](https://docs.astrbot.app/dev/star/plugin-new.html)
 
-固定参考为 `AstrBotDevs/AstrBot` 的 **v4.30.0-beta.1** 标签提交 `90ba3270f09b857063da68908d80f742042067cd`，Python 要求为 **>=3.12**。 [固定提交](https://github.com/AstrBotDevs/AstrBot/commit/90ba3270f09b857063da68908d80f742042067cd)
+来源清单固定到 `AstrBotDevs/AstrBot` 的 `master` 提交 `39b2d718`，Python 要求为 **>=3.12**。该提交的版本字段仍为 `4.30.0-beta.1`。发布标签 `v4.30.0-beta.1` 指向更早的 `90ba3270`，安装包或容器沿用同一版本字符串时，应按实际提交判断接口。 [固定提交](https://github.com/AstrBotDevs/AstrBot/commit/39b2d718c3f2974af24a916913cc1d4e59c7af1b) · [发布基线](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.0-beta.1)
 
 | 上游版本 | 插件能力 |
 | --- | --- |
 | [v4.29.4](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.29.4) | 已有消息按钮、判断提供商和用户/会话选择器 |
 | [v4.30.0-alpha.1](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.0-alpha.1) | 包含 Agent Runtime、对话事件存储、新公开导入、分组默认折叠、SSE `onClose` 与主题色 |
 | [v4.30.0-beta.1](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.0-beta.1) | 包含 `view_result`、`ui_action`、消息卡片和工作台，内置执行器可在追加输入时将运行中的工具转入后台 |
+| [`master@39b2d718`](https://github.com/AstrBotDevs/AstrBot/commit/39b2d718c3f2974af24a916913cc1d4e59c7af1b) | `get_locale()` 与 `run.get_session()` 异步查询，`run_turn()` 接受 `conversation_id`，waiter 提前结束时立即唤醒超时任务 |
 
 ## 覆盖
 

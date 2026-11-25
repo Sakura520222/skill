@@ -3,15 +3,15 @@ name: astrbot-plugin-dev
 description: 开发、修改和调试 AstrBot Python 插件（Star），处理消息指令、事件钩子、插件配置、LLM 工具、存储及 WebUI 视图，并准备插件发布。Use for AstrBot plugin development; 不用于普通机器人使用问答或独立的 NapCat/OneBot 服务开发。
 license: AGPL-3.0-or-later
 metadata:
-  version: "1.3.0"
-  documentation_snapshot: "2026-11-21"
+  version: "1.4.0"
+  documentation_snapshot: "2026-11-25"
 ---
 
 # AstrBot 插件开发
 
 根据用户目标，在已有插件中完成改动，或创建可被 AstrBot 加载的新插件。先确认项目的 AstrBot 版本、目标消息平台、已有代码和依赖；只读取本次功能涉及的参考文件。
 
-本技能固定参考 `v4.30.0-beta.1`。该版包含 ChatUI 消息卡片、工作台，以及追加输入时将等待中的工具调用转入后台的能力。Agent Runtime、对话事件存储和新版公开导入自 `v4.30.0-alpha.1` 起可用。面向 `v4.29.4` 等旧版时，沿用参考页中的兼容接口。发布标签、固定提交和更新方法见 [references/sources.md](references/sources.md)。
+本技能以已发布的 `v4.30.0-beta.1` 为基线，并以 `master` 提交 `39b2d718` 核对后续变更。Agent 会话与消息语言的异步查询、`run_turn(conversation_id=...)` 仅用于包含相应提交的构建。发布标签、固定提交和旧版接口见 [references/sources.md](references/sources.md) 及各参考页。
 
 ## 按任务选读
 
@@ -26,7 +26,7 @@ metadata:
 | 多轮交互、等待下一条消息、超时和会话隔离 | [session-control.md](references/session-control.md) |
 | 独立插件页面、共享 bridge、Web API、上传及 SSE | [web-views.md](references/web-views.md) |
 | ChatUI 消息卡片、工作台、视图操作与文字回退 | [chatui-views.md](references/chatui-views.md) |
-| 插件元数据、配置及页面的多语言展示 | [i18n.md](references/i18n.md) |
+| 消息回复语言、插件元数据、配置及页面的多语言展示 | [i18n.md](references/i18n.md) |
 | 文转图、HTML 渲染、平台实例及 OneBot 专用 API | [rendering-platform.md](references/rendering-platform.md) |
 | 插件打包、版本声明、GitHub 和插件市场 | [publishing.md](references/publishing.md) |
 
