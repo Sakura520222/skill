@@ -14,9 +14,23 @@
 
 当前收录上述技能。仓库可继续加入开发、工具使用及其他工作流相关技能。
 
-## 一键安装到 Claude Code 和 Codex
+## 一键安装全部技能
 
-需要 **Node.js >=22.20**、npm/npx 和 Git。先查看可安装的技能：
+需要 **Node.js >=22.20**、npm/npx 和 Git。一条命令安装仓库内所有技能（用户级）：
+
+```bash
+npx --yes skills add sakura520222/skill --skill '*' --agent claude-code codex --global --yes
+```
+
+技能本体默认安装到 `~/.agents/skills/<技能名>/`（Codex 直接读取此目录）；其他智能体（如 Claude Code 的 `~/.claude/skills/<技能名>/`）通过软链指向该目录，更新一处即可全部生效。不要加 `--copy`，否则会改为各自复制一份。Windows 上由安装器创建目录链接，失败时自动回退为复制。
+
+接入更多智能体时，在 `--agent` 后追加其名称即可；也可用 `--agent '*'` 安装到所有已支持的智能体，名称见 [Skills CLI 支持的 Agent](https://github.com/vercel-labs/skills/blob/main/docs/agents.md)。
+
+后续新增的技能，重新执行同一条命令即可同步。
+
+## 一键安装到 Claude Code 和 Codex（按技能选择）
+
+先查看可安装的技能：
 
 ```bash
 npx --yes skills add sakura520222/skill --list
@@ -123,10 +137,19 @@ npx --yes skills update astrbot-plugin-dev --global --yes
 卸载两个客户端中的指定技能（用户级）：
 
 ```bash
-npx --yes skills remove astrbot-plugin-dev --agent claude-code codex --global --yes
+npx --yes skills remove astrbot-plugin-dev --global --yes
 ```
 
 其他技能使用对应名称替换命令中的 `astrbot-plugin-dev`。
+
+更新或卸载本仓库的全部技能时，显式列出技能名，只处理本仓库的技能，不影响 `~/.agents/skills/` 中的其他技能：
+
+```bash
+npx --yes skills update astrbot-plugin-dev miuix-guidance napcat-api-dev --global --yes
+npx --yes skills remove astrbot-plugin-dev miuix-guidance napcat-api-dev --global --yes
+```
+
+不带 `--agent` 的 `remove` 会同时清理 `~/.agents/skills/` 中的技能本体和各智能体的软链；不要使用 `update` 不带名称或 `remove --all`，它们会作用于所有已安装的技能。仓库新增技能后，把新名称追加到命令中。
 
 ## 仓库结构与新增技能
 
