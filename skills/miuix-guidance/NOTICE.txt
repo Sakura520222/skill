@@ -21,6 +21,8 @@ scrollbar, desktop window and glass component guidance.
 
 Modifications dated 2026-11-25: pinned 0.9.5-beta04 and documented GlassCard,
 popup alignment, expansion navigation, motion presets and glass icon renames.
+Modifications dated 2026-11-28: pinned 0.9.5-rc02 and updated glass tabs,
+progressive blur, backdrop recording and popup safe-area guidance.
 
 The upstream commit and source paths are recorded in references/sources.json.
 Upstream fonts, icon binaries and the complete source snapshot are not bundled.

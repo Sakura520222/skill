@@ -1,6 +1,6 @@
 # LLM、工具与对话
 
-聊天模型和自定义工具循环接口自 `v4.5.7` 起提供。需要复用现有会话的 Agent 配置时，见 [agent-runtime.md](agent-runtime.md)。来源：[模型、工具、会话与人格文档](https://github.com/AstrBotDevs/AstrBot/tree/39b2d718c3f2974af24a916913cc1d4e59c7af1b/docs/zh/dev/star/guides/ai)。
+聊天模型和自定义工具循环接口自 `v4.5.7` 起提供。需要复用现有会话的 Agent 配置时，见 [agent-runtime.md](agent-runtime.md)。来源：[模型、工具、会话与人格文档](https://github.com/AstrBotDevs/AstrBot/tree/6ee16ac19fdf3f181ac1a0ec83416108f1b74d81/docs/zh/dev/star/guides/ai)。
 
 ## 按当前会话选择模型
 

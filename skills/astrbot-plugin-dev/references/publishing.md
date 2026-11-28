@@ -1,6 +1,6 @@
 # 插件交付和市场发布
 
-来源：[插件开发](https://docs.astrbot.app/dev/star/plugin-new.html)、[发布插件](https://docs.astrbot.app/dev/star/plugin-publish.html)、[市场规范 2026-06-27](https://docs.astrbot.app/dev/plugin-market/2026-06-27.html)。整理日期：2026-10-23。
+来源：[插件开发](https://docs.astrbot.app/dev/star/plugin-new.html) · [发布插件](https://docs.astrbot.app/dev/star/plugin-publish.html) · [市场规范 2026-11-25](https://github.com/AstrBotDevs/AstrBot/blob/6ee16ac19fdf3f181ac1a0ec83416108f1b74d81/docs/zh/dev/plugin-market/2026-11-25.md)。
 
 ## 插件仓库
 
@@ -21,6 +21,8 @@ support_platforms:
 示例值需要替换，最低版本按实际使用 API 决定，平台按真实支持范围声明。`short_desc`、`social_link`、`tags` 等为可选项。多行描述用合法 YAML 的 `|` 或 `>`，不要照抄可能缩进不完整的网页片段。
 
 当前市场规范以 `author/name` 标识插件，展示名、安装目录名、repo URL 都不能替代身份；发布更新时保持身份稳定。版本与市场记录应一致。
+
+Beta 2 支持在 `metadata.yaml` 用可选的 `category` 声明分类 ID，例如 `category: utility`。按主要用途选一个 ID。市场源定义和收录该分类后，WebUI 才能按此分类筛选。安装链接使用 `market_plugin_id`，自定义市场源可附带 `registry_url`，打开 WebUI 后继续安装确认。 [插件市场分类](https://github.com/AstrBotDevs/AstrBot/blob/6ee16ac19fdf3f181ac1a0ec83416108f1b74d81/docs/zh/dev/star/plugin-new.md#推荐的插件市场分类) · [Beta 2 发布说明](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.0-beta.2)
 
 ## 文件与验收
 

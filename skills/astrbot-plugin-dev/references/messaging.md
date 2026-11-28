@@ -100,7 +100,9 @@ Satori 还受下游平台和客户端能力限制。需要兼容回退平台时�
 
 QQ 官方按钮回调回复含媒体时，`v4.30.0-alpha.1` 已包含适配器的媒体保留修复。旧实例出现纯文本回复时，先核对该修复是否存在，并分别验证群聊、私聊或频道等实际场景。 [上游修复 #10903](https://github.com/AstrBotDevs/AstrBot/pull/10903)
 
-在 `v4.30.0-beta.1`，QQ 官方消息列表私聊（C2C）支持原生流式。群聊和频道按实例配置发送实时分段消息或完整回复。排查分段被合并时，先确认消息来源及「不支持流式回复的平台」设置。 [QQ 官方适配器文档](https://docs.astrbot.app/platform/qqofficial.html)
+自 `v4.30.0-beta.1`，QQ 官方消息列表私聊（C2C）支持原生流式。群聊和频道按实例配置发送实时分段消息或完整回复。排查分段被合并时，先确认消息来源及「不支持流式回复的平台」设置。 [QQ 官方适配器文档](https://docs.astrbot.app/platform/qqofficial.html)
+
+`v4.30.0-beta.2` 移除了 QQ 官方适配器的「主动消息使用 Markdown」选项，加载时会清除旧 `use_markdown` 配置。主动发送默认用 Markdown，需发送纯文本时对消息链调用 `chain.use_markdown(False)`，再交给 `context.send_message(umo, chain)`。 [Beta 2 发布说明](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.0-beta.2) · [QQ 官方适配器源码](https://github.com/AstrBotDevs/AstrBot/blob/6ee16ac19fdf3f181ac1a0ec83416108f1b74d81/astrbot/core/platform/sources/qqofficial/qqofficial_platform_adapter.py)
 
 ## 媒体构造
 

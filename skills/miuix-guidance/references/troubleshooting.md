@@ -13,7 +13,7 @@
 | 顶栏不折叠 / 内容被栏遮挡 | 共享 scroll behavior、nestedScroll、padding | 将同一行为接到列表；只应用一次需要的 Insets |
 | 切换主题后无变化 | ThemeController 的 remember keys；实际读取哪套主题 | 重建带新输入的 controller；核对 Miuix / Material 主题边界 |
 | 扩展图标无法解析 | 图标模块、扩展属性 import、版本中的图标名称 | 查该版本图标定义，不靠名称自动补全猜测 |
-| 加 Blur 或 Glass 后 manifest 合并失败 | Android AAR 与传递依赖的 minSdk | Beta 的 Glass 自身是 24，传递 Blur 是 33。按 [接入指南](setup.md) 选择 Android 回退方案 |
+| 加 Blur 或 Glass 后 manifest 合并失败 | Android AAR 与传递依赖的 minSdk | Glass 自身是 24，传递 Blur 是 33。按 [接入指南](setup.md) 选择 Android 回退方案 |
 | 从旧快照升级后 Glass 顶栏参数失效 | `titleBlurRadius`、滚动行为及越界 API | 核对 [顶栏联动](advanced.md) 的新参数及位移来源 |
 | 模糊出现色块 / 玻璃看不到背景 | 捕获背景是否不透明、是否采样了自身 | 将背景与效果表面分离，检查 modifier 绘制顺序 |
 | 导航恢复失败 / 子路由无法序列化 | serialization 配置、路由层级、泛型推断 | 用超类型 `rememberNavBackStack<Route>`，验证实际恢复 |
@@ -24,13 +24,15 @@
 
 从 `0.9.4` 迁到 `0.9.5` 系列 Beta 时，使用 `miuix-shader` 的项目应核查 `miuix-material` 及包名变更。iOS 在移动内容和 Scaffold 嵌套时出现 Insets 崩溃，可对照 Beta 中 [Scaffold 的修复](https://github.com/compose-miuix-ui/miuix/commit/95948685)，并用目标导航路径复现验证。
 
-从 `beta01` 升到 `beta02` 或更新的 Beta 时，检查以下调用点。 [beta02 迁移说明](https://github.com/compose-miuix-ui/miuix/releases/tag/v0.9.5-beta02)
+从 `beta01` 升到 `beta02` 或后续 0.9.5 版本时，检查以下调用点。 [beta02 迁移说明](https://github.com/compose-miuix-ui/miuix/releases/tag/v0.9.5-beta02)
 
 - Compose Multiplatform 依赖对齐 `1.13.0-rc01` 系列，再重新编译。
 - 自定义滚动条从按状态类型区分的旧适配器迁移到统一的 `rememberScrollBarAdapter`，或使用 [滚动条修饰符](advanced.md#大标题与滚动)。旧的 `LazyLineContentAdapter` 和拖拽辅助方法已移除。
 - Desktop 的 `MiuixWindowProperties` 移除了窗口类型参数。将 `onVisibleChange` 和 `onResizeEdgeChange` 传给 `MiuixWindow` 或 `MiuixDialogWindow`，属性对象继续存放窗口配置。
 
 升级到 `0.9.5-beta04` 时，玻璃图标 `XiaominListen` 改为 `XiaomiListen`，`CeditSelection` 改为 `CheckSelection`。更新 `top.yukonga.miuix.kmp.icon.glass` 下的扩展属性 import 和 `MiuixIcons.Glass` 的使用处。弹窗和底部抽屉的默认动效已调整，界面测试如依赖固定动效时长，改为等待关闭完成。 [Beta 04 发布说明](https://github.com/compose-miuix-ui/miuix/releases/tag/v0.9.5-beta04)
+
+从 Beta 04 或 RC 1 升到 RC 2 时，检查 `GlassBottomSheet` 的内容 lambda 和覆盖式标题的内边距。依赖 RC 1 渐进模糊效果时显式传 `progressiveBlur = true`。弹窗和 Tooltip 会避让窗口安全区，窄窗及底部锚点可能出现重新定位。 [RC 1 发布说明](https://github.com/compose-miuix-ui/miuix/releases/tag/v0.9.5-rc01) · [RC 2 发布说明](https://github.com/compose-miuix-ui/miuix/releases/tag/v0.9.5-rc02)
 
 每完成一个相对独立的迁移，运行受影响模块编译。删除旧依赖之前检查剩余调用者；项目同时需要旧组件或 Material 组件时，保留必要边界。
 
