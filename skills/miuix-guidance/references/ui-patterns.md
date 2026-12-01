@@ -1,6 +1,6 @@
 # 主题、设置页与弹层
 
-下列设置页已在独立 Desktop JVM 工程中使用 `0.9.5-rc02` 的发布构件编译通过。Android、iOS 和实际交互效果仍需在消费项目中验证。示例使用 `miuix-ui`、`miuix-preference` 和 Compose runtime / foundation。 [版本与来源](sources.md)
+下列设置页已在独立 Desktop JVM 工程中使用 `0.9.5-rc03` 的发布构件编译通过。Android、iOS 和实际交互效果仍需在消费项目中验证。示例使用 `miuix-ui`、`miuix-preference` 和 Compose runtime / foundation。 [版本与来源](sources.md)
 
 ## 一个可交互的设置页
 
@@ -97,10 +97,10 @@ fun SettingsPage(
 `DialogMotion` 和 `SheetMotion` 位于 `top.yukonga.miuix.kmp.layout`。
 
 - `OverlayDialog` 和 `WindowDialog` 接受 `motion = DialogMotion.Default` 或 `DialogMotion.Glass`。`GlassDialog` 内置玻璃预设。
-- `OverlayBottomSheet` 和 `WindowBottomSheet` 接受 `motion = SheetMotion.Default` 或 `SheetMotion.Glass`，影响进入、退出及拖动回弹。`GlassBottomSheet` 内置玻璃预设。RC 2 默认关闭渐进模糊。传 `progressiveBlur = true` 时，标题覆盖主体，需使用内容 lambda 接收的 `innerPadding`，例如传给 `LazyColumn(contentPadding = innerPadding)`。用 `headerBottomContent` 固定标题下的操作或标签。外部控制滚动时可传以像素为单位的 `scrollOffset`，省略时跟踪嵌套滚动。 [GlassBottomSheet](https://github.com/compose-miuix-ui/miuix/blob/e636bd6c07f14d588fe084f0c3a5b57eafe20230/docs/zh_CN/components/glass/glassbottomsheet.md)
+- `OverlayBottomSheet` 和 `WindowBottomSheet` 接受 `motion = SheetMotion.Default` 或 `SheetMotion.Glass`，影响进入、退出及拖动回弹。`GlassBottomSheet` 内置玻璃预设。RC 2 默认关闭渐进模糊。传 `progressiveBlur = true` 时，标题覆盖主体，需使用内容 lambda 接收的 `innerPadding`，例如传给 `LazyColumn(contentPadding = innerPadding)`。用 `headerBottomContent` 固定标题下的操作或标签。外部控制滚动时可传以像素为单位的 `scrollOffset`，省略时跟踪嵌套滚动。 [GlassBottomSheet](https://github.com/compose-miuix-ui/miuix/blob/9620ddbad3d8d23e25eb3bfc314545ba7bad595e/docs/zh_CN/components/glass/glassbottomsheet.md)
 - 为已有 Overlay 添加玻璃时，可保留其状态和宿主，给 `surface` 传 `glassDialogSurface(backdrop = ...)` 或 `glassBottomSheetSurface(backdrop = ...)`，并选择对应的 `Glass` 动效。背景采样需要排除弹层宿主与遮罩。
 
-动效参数见上游组件文档。 [OverlayDialog](https://github.com/compose-miuix-ui/miuix/blob/e636bd6c07f14d588fe084f0c3a5b57eafe20230/docs/zh_CN/components/basic/overlaydialog.md#dialogmotion) · [OverlayBottomSheet](https://github.com/compose-miuix-ui/miuix/blob/e636bd6c07f14d588fe084f0c3a5b57eafe20230/docs/zh_CN/components/basic/overlaybottomsheet.md#sheetmotion)
+动效参数见上游组件文档。 [OverlayDialog](https://github.com/compose-miuix-ui/miuix/blob/9620ddbad3d8d23e25eb3bfc314545ba7bad595e/docs/zh_CN/components/basic/overlaydialog.md#dialogmotion) · [OverlayBottomSheet](https://github.com/compose-miuix-ui/miuix/blob/9620ddbad3d8d23e25eb3bfc314545ba7bad595e/docs/zh_CN/components/basic/overlaybottomsheet.md#sheetmotion)
 
 ## 可滚动玻璃标签栏
 
@@ -115,4 +115,4 @@ GlassScrollableTabRow(
 )
 ```
 
-`minTabWidth`（默认 `GlassTabRowDefaults.MinTabWidth`）限制单个胶囊的最小宽度。等宽标签用 `GlassTabRow`。已有采样背景的顶栏或抽屉标题可在 `bottomContent` 或 `headerBottomContent` 放标签栏，复用标题区域提供的背景。 [玻璃标签栏文档](https://github.com/compose-miuix-ui/miuix/blob/e636bd6c07f14d588fe084f0c3a5b57eafe20230/docs/zh_CN/components/glass/glasstabrow.md)
+`minTabWidth`（默认 `GlassTabRowDefaults.MinTabWidth`）限制单个胶囊的最小宽度。等宽标签用 `GlassTabRow`。已有采样背景的顶栏或抽屉标题可在 `bottomContent` 或 `headerBottomContent` 放标签栏，复用标题区域提供的背景。 [玻璃标签栏文档](https://github.com/compose-miuix-ui/miuix/blob/9620ddbad3d8d23e25eb3bfc314545ba7bad595e/docs/zh_CN/components/glass/glasstabrow.md)

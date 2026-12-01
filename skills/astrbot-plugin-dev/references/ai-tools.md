@@ -119,6 +119,10 @@ class AddTool(FunctionTool[AstrAgentContext]):
 
 注册后还需核对模型工具调用能力、当前人格允许的工具和插件启用状态。
 
+### 主分支的 MCP 工具名称
+
+在 `master@e2d7806`，MCP 工具注册为 `mcp__<server>__<tool>`，例如 `mcp__github__list_issues`。中文服务器名会生成稳定的六字母命名空间。插件、自定义人格或权限规则引用 MCP 工具时，读取实例显示的完整名称。服务器改名后检查保存的选择、禁用状态和权限是否仍匹配。Beta 2 发布版应按实例原有的工具名配置。插件自身注册的 `FunctionTool` 继续使用它声明的名称。 [固定 MCP 文档](https://github.com/AstrBotDevs/AstrBot/blob/e2d780627d3c425884415d40413d642f199df303/docs/zh/use/mcp.md)
+
 ## Agent 循环（>=4.5.7）
 
 用此接口自行指定模型、提示和工具。复用前节的 `AddTool`，按当前会话选择 `provider_id`：

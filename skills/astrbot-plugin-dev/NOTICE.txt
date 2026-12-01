@@ -21,6 +21,8 @@ Modifications dated 2026-11-25: refreshed the master snapshot and documented
 Agent conversation targeting, async lookups, and session waiter cleanup.
 Modifications dated 2026-11-28: pinned v4.30.0-beta.2 and updated interactive
 views, Agent steering, marketplace categories, and QQ proactive message guidance.
+Modifications dated 2026-12-01: refreshed the master snapshot and documented
+plugin contributors, project links, update previews, and MCP tool namespaces.
 This adapted work is distributed under AGPL-3.0-or-later, without warranty.
 All bundled instructions and executable helpers are provided in source form.
 

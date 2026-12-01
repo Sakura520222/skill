@@ -1,8 +1,8 @@
 # 来源与快照维护
 
-本技能 **1.5.0** 于 **2026-11-28** 核对 AstrBot 官方插件开发文档与实现。文档站和代码仓库的发布时间有差异，可直接查固定提交的 Markdown。 [官方文档入口](https://docs.astrbot.app/dev/star/plugin-new.html)
+本技能 **1.6.0** 于 **2026-12-01** 核对 AstrBot 官方插件开发文档与实现。文档站和代码仓库的发布时间有差异，可直接查固定提交的 Markdown。 [官方文档入口](https://docs.astrbot.app/dev/star/plugin-new.html)
 
-来源清单固定到 `AstrBotDevs/AstrBot` 的 `v4.30.0-beta.2` 发布提交 `6ee16ac1`，Python 要求为 **>=3.12**。安装包或容器沿用同一版本字符串时，按实际提交判断接口。 [固定提交](https://github.com/AstrBotDevs/AstrBot/commit/6ee16ac19fdf3f181ac1a0ec83416108f1b74d81) · [发布基线](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.0-beta.2)
+来源清单固定到 `AstrBotDevs/AstrBot` 的 `master@e2d7806`。该提交的项目版本仍是 `4.30.0-beta.2`，Python 要求为 **>=3.12**。发布基线 `v4.30.0-beta.2` 指向 `6ee16ac1`。使用同一版本字符串的安装包或容器时，按实际提交判断接口。 [固定快照](https://github.com/AstrBotDevs/AstrBot/commit/e2d780627d3c425884415d40413d642f199df303) · [发布基线](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.0-beta.2)
 
 | 上游版本 | 插件能力 |
 | --- | --- |
@@ -10,6 +10,7 @@
 | [v4.30.0-alpha.1](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.0-alpha.1) | 包含 Agent Runtime、对话事件存储、新公开导入、分组默认折叠、SSE `onClose` 与主题色 |
 | [v4.30.0-beta.1](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.0-beta.1) | 包含 `view_result`、`ui_action`、消息卡片和工作台，内置执行器可在追加输入时将运行中的工具转入后台 |
 | [v4.30.0-beta.2](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.0-beta.2) | `interactive_ui` 公开模块、Agent 追加输入重请求、异步会话和语言查询、`conversation_id`、会话等待提前退出修复、市场分类、QQ 官方主动消息默认为 Markdown |
+| [`master@e2d7806`](https://github.com/AstrBotDevs/AstrBot/commit/e2d780627d3c425884415d40413d642f199df303) | 插件详情支持 `contributors` 和 `links`，更新确认可预览 Changelog，MCP 工具以服务器命名空间注册 |
 
 ## 覆盖
 

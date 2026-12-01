@@ -3,15 +3,15 @@ name: astrbot-plugin-dev
 description: 开发、修改和调试 AstrBot Python 插件（Star），处理消息指令、事件钩子、插件配置、LLM 工具、存储及 WebUI 视图，并准备插件发布。Use for AstrBot plugin development; 不用于普通机器人使用问答或独立的 NapCat/OneBot 服务开发。
 license: AGPL-3.0-or-later
 metadata:
-  version: "1.5.0"
-  documentation_snapshot: "2026-11-28"
+  version: "1.6.0"
+  documentation_snapshot: "2026-12-01"
 ---
 
 # AstrBot 插件开发
 
 根据用户目标，在已有插件中完成改动，或创建可被 AstrBot 加载的新插件。先确认项目的 AstrBot 版本、目标消息平台、已有代码和依赖；只读取本次功能涉及的参考文件。
 
-本技能以已发布的 `v4.30.0-beta.2` 为基线。涉及交互视图、Agent 追加输入、会话语言或 QQ 官方主动消息时，核对目标版本的行为及 API。发布标签、固定提交和旧版接口见 [references/sources.md](references/sources.md) 及各参考页。
+发布基线是 `v4.30.0-beta.2`，资料另核对到 `master@e2d7806`。插件贡献者和项目链接、更新日志预览及 MCP 工具命名空间属于该主分支快照。遇到同名版本的容器或开发构建，按实际提交确认这些能力。 [版本与来源](references/sources.md)
 
 ## 按任务选读
 

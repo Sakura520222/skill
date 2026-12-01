@@ -1,6 +1,6 @@
 # 插件交付和市场发布
 
-来源：[插件开发](https://docs.astrbot.app/dev/star/plugin-new.html) · [发布插件](https://docs.astrbot.app/dev/star/plugin-publish.html) · [市场规范 2026-11-25](https://github.com/AstrBotDevs/AstrBot/blob/6ee16ac19fdf3f181ac1a0ec83416108f1b74d81/docs/zh/dev/plugin-market/2026-11-25.md)。
+来源：[插件开发](https://docs.astrbot.app/dev/star/plugin-new.html) · [发布插件](https://docs.astrbot.app/dev/star/plugin-publish.html) · [市场规范 2026-11-25](https://github.com/AstrBotDevs/AstrBot/blob/e2d780627d3c425884415d40413d642f199df303/docs/zh/dev/plugin-market/2026-11-25.md)。
 
 ## 插件仓库
 
@@ -23,6 +23,26 @@ support_platforms:
 当前市场规范以 `author/name` 标识插件，展示名、安装目录名、repo URL 都不能替代身份；发布更新时保持身份稳定。版本与市场记录应一致。
 
 Beta 2 支持在 `metadata.yaml` 用可选的 `category` 声明分类 ID，例如 `category: utility`。按主要用途选一个 ID。市场源定义和收录该分类后，WebUI 才能按此分类筛选。安装链接使用 `market_plugin_id`，自定义市场源可附带 `registry_url`，打开 WebUI 后继续安装确认。 [插件市场分类](https://github.com/AstrBotDevs/AstrBot/blob/6ee16ac19fdf3f181ac1a0ec83416108f1b74d81/docs/zh/dev/star/plugin-new.md#推荐的插件市场分类) · [Beta 2 发布说明](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.0-beta.2)
+
+### 主分支新增的详情字段
+
+在 `master@e2d7806`，可为已有元数据添加以下可选字段，继续保留原来的 `author` 与 `name`：
+
+```yaml
+contributors:
+  - name: Alice
+    contact:
+      email: plugins@example.org
+      homepage: https://alice.example.org
+links:
+  homepage: https://example.org/plugin
+  issues: https://github.com/example-author/astrbot_plugin_example/issues
+  documentation: https://example.org/docs
+```
+
+详情页按列表顺序展示有效贡献者，列表为空时回退到 `author`。联系邮箱和主页可以省略，项目链接用 HTTPS。已安装插件从 `metadata.yaml` 读取这些字段，市场详情还需要市场索引提供这些字段。Beta 2 发布版的详情页仍使用原有字段。 [固定发布指南](https://github.com/AstrBotDevs/AstrBot/blob/e2d780627d3c425884415d40413d642f199df303/docs/zh/dev/star/plugin-publish.md)
+
+该主分支也可在插件更新确认时预览变更日志。发布后可以用实际安装来源检查预览是否取到对应版本的日志。 [更新预览](https://github.com/AstrBotDevs/AstrBot/pull/11481)
 
 ## 文件与验收
 

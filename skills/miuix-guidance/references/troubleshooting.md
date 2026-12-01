@@ -34,6 +34,8 @@
 
 从 Beta 04 或 RC 1 升到 RC 2 时，检查 `GlassBottomSheet` 的内容 lambda 和覆盖式标题的内边距。依赖 RC 1 渐进模糊效果时显式传 `progressiveBlur = true`。弹窗和 Tooltip 会避让窗口安全区，窄窗及底部锚点可能出现重新定位。 [RC 1 发布说明](https://github.com/compose-miuix-ui/miuix/releases/tag/v0.9.5-rc01) · [RC 2 发布说明](https://github.com/compose-miuix-ui/miuix/releases/tag/v0.9.5-rc02)
 
+升到 RC 3 时，将 `miuix-icons` 和 `miuix-glass-icons` 替换为 `miuix-icons-symbol`。将旧的 `icon.extended`、`icon.glass` 导入迁至 `icon.symbol`，逐个核对图标名称，再用 `MiuixIcons.Symbol` 访问。遇到要求 `Painter` 或 `ImageVector` 的现有接口，按 [图标示例](advanced.md#图标) 转换类型。仍使用 RC 2 或更早发行版的项目，按该版本的构件和包名维护。 [RC 3 发布说明](https://github.com/compose-miuix-ui/miuix/releases/tag/v0.9.5-rc03)
+
 每完成一个相对独立的迁移，运行受影响模块编译。删除旧依赖之前检查剩余调用者；项目同时需要旧组件或 Material 组件时，保留必要边界。
 
 ## 验证层级

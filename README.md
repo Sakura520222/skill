@@ -79,9 +79,9 @@ Codex 中输入：
 
 ## astrbot-plugin-dev
 
-基于 AstrBot 官方插件开发文档，附带按需读取的参考资料、最小插件示例、固定来源提交和可复现打包工具。技能 **1.5.0** 的快照于 **2026-11-28** 核对，固定到已发布的 `v4.30.0-beta.2`。 [固定提交](https://github.com/AstrBotDevs/AstrBot/commit/6ee16ac19fdf3f181ac1a0ec83416108f1b74d81)
+基于 AstrBot 官方插件开发文档，附带按需读取的参考资料、最小插件示例、固定来源提交和可复现打包工具。技能 **1.6.0** 的快照于 **2026-12-01** 核对，固定到 `master@e2d7806`。发布基线为 `v4.30.0-beta.2`。 [固定提交](https://github.com/AstrBotDevs/AstrBot/commit/e2d780627d3c425884415d40413d642f199df303)
 
-Beta 2 指南覆盖交互视图 API 迁移、Agent 追加输入行为、异步查询会话和系统语言、市场分类及 QQ 官方主动消息的 Markdown 默认行为。参考资料保留旧版本的接口边界。 [Beta 2 发布说明](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.0-beta.2) · [来源与版本](skills/astrbot-plugin-dev/references/sources.md)
+Beta 2 指南覆盖交互视图 API 迁移、Agent 追加输入行为、异步查询会话与系统语言。主分支快照补充贡献者与项目链接元数据、插件更新日志预览和 MCP 工具命名空间。 [Beta 2 发布说明](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.0-beta.2) · [来源与版本](skills/astrbot-plugin-dev/references/sources.md)
 
 覆盖内容：
 
@@ -98,9 +98,9 @@ Beta 2 指南覆盖交互视图 API 迁移、Agent 追加输入行为、异步�
 
 ## miuix-guidance
 
-提供 Miuix 的依赖选择、主题、设置页、弹层、导航、图标及模糊 / 玻璃 / 连续圆角指导。技能 **1.4.0** 的快照于 **2026-11-28** 核对，固定到已发布的 `0.9.5-rc02`。 [固定提交](https://github.com/compose-miuix-ui/miuix/commit/e636bd6c07f14d588fe084f0c3a5b57eafe20230) · [RC 2 发布说明](https://github.com/compose-miuix-ui/miuix/releases/tag/v0.9.5-rc02)
+提供 Miuix 的依赖选择、主题、设置页、弹层、导航、图标及模糊 / 玻璃 / 连续圆角指导。技能 **1.5.0** 的快照于 **2026-12-01** 核对，固定到已发布的 `0.9.5-rc03`。 [固定提交](https://github.com/compose-miuix-ui/miuix/commit/9620ddbad3d8d23e25eb3bfc314545ba7bad595e) · [RC 3 发布说明](https://github.com/compose-miuix-ui/miuix/releases/tag/v0.9.5-rc03)
 
-RC 2 指南覆盖可滚动玻璃标签栏、底部抽屉渐进模糊、弹窗安全区域和背景采样。稳定版 `0.9.4` 的依赖选择仍可查阅，Android Blur 要求 API 33。
+RC 3 指南覆盖两个旧图标模块迁移到 `miuix-icons-symbol`、可变字重、渐进模糊和主题切换时的展开转场。稳定版 `0.9.4` 的依赖选择仍可查阅，Android Blur 要求 API 33。
 
 安装到两个客户端：
 
