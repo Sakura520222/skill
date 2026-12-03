@@ -12,9 +12,9 @@
 
 迁移较早的 Glass 示例时，将 `largeTitleBlurRadius` 改为 `titleBlurRadius`。当前 `GlassTopAppBar` 通过滚动行为和 `isContentScrolled` 获取滚动状态，`visualContentOffset` 仍可用于 `GlassTopAppBarDefaults.collapseRamp`。
 
-RC 2 的 `GlassTopAppBar` 开启 `progressiveBlur` 时，渐进模糊会覆盖非空的 `bottomContent`，并随插槽高度和标题折叠变化。模糊半径默认 `32.dp`，背景带默认向下延伸 `10.dp`。 [TopAppBar](https://compose-miuix-ui.github.io/miuix/zh_CN/components/basic/topappbar) · [GlassTopAppBar](https://github.com/compose-miuix-ui/miuix/blob/9620ddbad3d8d23e25eb3bfc314545ba7bad595e/docs/zh_CN/components/glass/glasstopappbar.md) · [越界回弹](https://github.com/compose-miuix-ui/miuix/blob/9620ddbad3d8d23e25eb3bfc314545ba7bad595e/docs/zh_CN/guide/utils.md)
+RC 2 的 `GlassTopAppBar` 开启 `progressiveBlur` 时，渐进模糊会覆盖非空的 `bottomContent`，并随插槽高度和标题折叠变化。模糊半径默认 `32.dp`，背景带默认向下延伸 `10.dp`。 [TopAppBar](https://compose-miuix-ui.github.io/miuix/zh_CN/components/basic/topappbar) · [GlassTopAppBar](https://github.com/compose-miuix-ui/miuix/blob/02da384033196e9e26cf1e2c663634e848383c5a/docs/zh_CN/components/glass/glasstopappbar.md) · [越界回弹](https://github.com/compose-miuix-ui/miuix/blob/02da384033196e9e26cf1e2c663634e848383c5a/docs/zh_CN/guide/utils.md)
 
-`0.9.5-beta02` 起可给滚动容器加 `Modifier.verticalScrollBar(state = listState, topAppBarScrollBehavior = scrollBehavior)`，确保拖动滚动条时也联动顶栏。横向容器用 `Modifier.horizontalScrollBar(state = ...)`。迁移旧适配器时，使用接受 `ScrollableState` 的 `rememberScrollBarAdapter`。 [滚动条源码](https://github.com/compose-miuix-ui/miuix/blob/9620ddbad3d8d23e25eb3bfc314545ba7bad595e/miuix-ui/src/commonMain/kotlin/top/yukonga/miuix/kmp/basic/ScrollBar.kt)
+`0.9.5-beta02` 起可给滚动容器加 `Modifier.verticalScrollBar(state = listState, topAppBarScrollBehavior = scrollBehavior)`，确保拖动滚动条时也联动顶栏。横向容器用 `Modifier.horizontalScrollBar(state = ...)`。迁移旧适配器时，使用接受 `ScrollableState` 的 `rememberScrollBarAdapter`。 [滚动条源码](https://github.com/compose-miuix-ui/miuix/blob/02da384033196e9e26cf1e2c663634e848383c5a/miuix-ui/src/commonMain/kotlin/top/yukonga/miuix/kmp/basic/ScrollBar.kt)
 
 ## 图标
 
@@ -33,7 +33,7 @@ fun SearchSymbol() {
 }
 ```
 
-接入只收 `Painter` 的 API 时，用 `rememberSymbolPainter(MiuixIcons.Symbol.Search, weight = 420f)`。需要 `ImageVector` 时调用 `MiuixIcons.Symbol.Search.toImageVector(weight = SymbolWeights.Regular)`。两个函数都从 `top.yukonga.miuix.kmp.symbol` 导入。交互图标提供有意义的 `contentDescription`，装饰图标可传 `null`。 [RC 3 图标系统](https://github.com/compose-miuix-ui/miuix/blob/9620ddbad3d8d23e25eb3bfc314545ba7bad595e/docs/zh_CN/guide/icons.md)
+接入只收 `Painter` 的 API 时，用 `rememberSymbolPainter(MiuixIcons.Symbol.Search, weight = 420f)`。需要 `ImageVector` 时调用 `MiuixIcons.Symbol.Search.toImageVector(weight = SymbolWeights.Regular)`。两个函数都从 `top.yukonga.miuix.kmp.symbol` 导入。交互图标提供有意义的 `contentDescription`，装饰图标可传 `null`。 [RC 3 图标系统](https://github.com/compose-miuix-ui/miuix/blob/02da384033196e9e26cf1e2c663634e848383c5a/docs/zh_CN/guide/icons.md)
 
 ## 导航
 
@@ -57,7 +57,7 @@ fun SearchSymbol() {
 - 来源无法捕获或没有不透明容器色时，打开页面回退到 `MiuixDefault`。已展开的页面返回时，来源需仍有可见区域才能缩回。来源可能重建时，为同一目标的各个入口分别传稳定的 `sourceKey`。
 - RC 3 在主题切换后会更新展开转场的来源色。使用主题色的页面可验证展开后切换主题、再返回来源卡片的过渡。
 
-来源：[导航指南](https://github.com/compose-miuix-ui/miuix/blob/9620ddbad3d8d23e25eb3bfc314545ba7bad595e/docs/zh_CN/guide/miuix-nav.md)。
+来源：[导航指南](https://github.com/compose-miuix-ui/miuix/blob/02da384033196e9e26cf1e2c663634e848383c5a/docs/zh_CN/guide/miuix-nav.md)。
 
 ## 模糊与玻璃
 
@@ -75,15 +75,17 @@ Beta 将 `GlassStyle`、`GlassMaterial`、`GlassShape` 等定义放在 `top.yuko
 
 宽屏玻璃侧栏可用 `GlassNavigationRail`。父容器已处理安全区时，传 `defaultWindowInsetsPadding = false`。展开动画中可在布局阶段读取 `railState.progress` 给内容让出空间，同时保持采样背景铺满。工具栏和主操作分别见 `GlassFloatingToolbar` 与 `GlassFloatingActionButton`。这些组件属于 `top.yukonga.miuix.kmp.glass`。
 
-`0.9.5-beta02` 起，玻璃弹层的输入框可使用 `GlassTextField`，支持 `TextFieldState` 和受控值重载。全屏搜索可用同属 `miuix-glass` 的 `GlassSearchOverlay`，在需要关闭模糊时传 `blurEnabled = false`。 [输入框](https://github.com/compose-miuix-ui/miuix/blob/9620ddbad3d8d23e25eb3bfc314545ba7bad595e/docs/zh_CN/components/glass/glasstextfield.md) · [搜索浮层](https://github.com/compose-miuix-ui/miuix/blob/9620ddbad3d8d23e25eb3bfc314545ba7bad595e/docs/zh_CN/components/glass/glasssearchoverlay.md)
+`0.9.5-beta02` 起，玻璃弹层的输入框可使用 `GlassTextField`，支持 `TextFieldState` 和受控值重载。全屏搜索可用同属 `miuix-glass` 的 `GlassSearchOverlay`，在需要关闭模糊时传 `blurEnabled = false`。 [输入框](https://github.com/compose-miuix-ui/miuix/blob/02da384033196e9e26cf1e2c663634e848383c5a/docs/zh_CN/components/glass/glasstextfield.md) · [搜索浮层](https://github.com/compose-miuix-ui/miuix/blob/02da384033196e9e26cf1e2c663634e848383c5a/docs/zh_CN/components/glass/glasssearchoverlay.md)
 
-`0.9.5-beta04` 新增 `GlassCard`。把它放在 `GlassDialog` 或 `GlassBottomSheet` 等玻璃表面内部用于内容分组。玻璃表面持有 `backdrop`，卡片只绘制半透明填充，可用 `GlassCardDefaults.colors()` 调整颜色。 [GlassCard](https://github.com/compose-miuix-ui/miuix/blob/9620ddbad3d8d23e25eb3bfc314545ba7bad595e/docs/zh_CN/components/glass/glasscard.md)
+`0.9.5-beta04` 新增 `GlassCard`。把它放在 `GlassDialog` 或 `GlassBottomSheet` 等玻璃表面内部用于内容分组。玻璃表面持有 `backdrop`，卡片只绘制半透明填充，可用 `GlassCardDefaults.colors()` 调整颜色。 [GlassCard](https://github.com/compose-miuix-ui/miuix/blob/02da384033196e9e26cf1e2c663634e848383c5a/docs/zh_CN/components/glass/glasscard.md)
 
-`GlassPopup`、`GlassTransformPopup` 和 `GlassIconDropdownMenu` 可用 `horizontalAlignment` 控制相对锚点的水平对齐，默认 `Alignment.End`。`GlassPopup` 在 `BoxScope` 内调用，`anchorBounds` 使用触发控件的窗口坐标，例如 `boundsInWindow()`。RC 2 会将弹窗和 Tooltip 限制在窗口安全区。 [GlassPopup](https://github.com/compose-miuix-ui/miuix/blob/9620ddbad3d8d23e25eb3bfc314545ba7bad595e/docs/zh_CN/components/glass/glasspopup.md) · [RC 2 发布说明](https://github.com/compose-miuix-ui/miuix/releases/tag/v0.9.5-rc02)
+`GlassPopup`、`GlassTransformPopup` 和 `GlassIconDropdownMenu` 可用 `horizontalAlignment` 控制相对锚点的水平对齐，默认 `Alignment.End`。`GlassPopup` 在 `BoxScope` 内调用，`anchorBounds` 使用触发控件的窗口坐标，例如 `boundsInWindow()`。RC 2 会将弹窗和 Tooltip 限制在窗口安全区。 [GlassPopup](https://github.com/compose-miuix-ui/miuix/blob/02da384033196e9e26cf1e2c663634e848383c5a/docs/zh_CN/components/glass/glasspopup.md) · [RC 2 发布说明](https://github.com/compose-miuix-ui/miuix/releases/tag/v0.9.5-rc02)
 
 RC 3 将渐进模糊裁剪到可见范围，并回收离屏的背景效果分块。按实际滚动表现调整渐进模糊面积和层数。`BlurDefaults.MaxBlurRadius` 是 `100f`（dp）。各接口参数仍要区分 `Dp` 与像素。 [RC 3 发布说明](https://github.com/compose-miuix-ui/miuix/releases/tag/v0.9.5-rc03)
 
-来源：[模糊、玻璃与材质指南](https://github.com/compose-miuix-ui/miuix/tree/9620ddbad3d8d23e25eb3bfc314545ba7bad595e/docs/zh_CN/guide) · [Glass 组件](https://github.com/compose-miuix-ui/miuix/tree/9620ddbad3d8d23e25eb3bfc314545ba7bad595e/docs/zh_CN/components/glass)。
+RC 4 修正背景模糊的采样边界与残留内边距，并让玻璃着色器与裁剪后的背景纹理对齐；浅色和深色背景的按压、悬停、焦点反馈强度分别取默认值。排查旧版本的模糊偏移或反馈观感问题时，先对齐该版本再观察。 [RC 4 发布说明](https://github.com/compose-miuix-ui/miuix/releases/tag/v0.9.5-rc04)
+
+来源：[模糊、玻璃与材质指南](https://github.com/compose-miuix-ui/miuix/tree/02da384033196e9e26cf1e2c663634e848383c5a/docs/zh_CN/guide) · [Glass 组件](https://github.com/compose-miuix-ui/miuix/tree/02da384033196e9e26cf1e2c663634e848383c5a/docs/zh_CN/components/glass)。
 
 ## 连续圆角
 

@@ -92,7 +92,7 @@ enabled = await self.get_kv_data("enabled", False)
 await self.delete_kv_data("enabled")
 ```
 
-KV 空间按插件隔离。会话/用户数据仍需在 key 中包含相应来源，例如 `f"preferences:{event.unified_msg_origin}"`，否则同插件的各会话会共享同一个值。读改写计数等操作需要考虑并发，不能假定三个独立异步调用组成事务。
+KV 空间按插件隔离。会话/用户数据仍需在 key 中包含相应来源，例如 `f"preferences:{event.unified_msg_origin}"`，否则同插件的各会话会共享同一个值。开启隔离对话后群消息的 `unified_msg_origin` 会变化，群级数据改用 `event.get_group_id()` 作 key（见 [指令、事件与钩子](events.md)）。读改写计数等操作需要考虑并发，不能假定三个独立异步调用组成事务。
 
 ## 文件
 

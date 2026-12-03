@@ -1,10 +1,10 @@
 # 插件可视化视图与 Web API
 
-先核对目标版本的 `astrbot.api.web` 和 bridge。ChatUI 消息和工作台宿主见 [chatui-views.md](chatui-views.md)。来源：[独立插件页面、共享 Bridge 和 Web API 文档](https://github.com/AstrBotDevs/AstrBot/tree/6ee16ac19fdf3f181ac1a0ec83416108f1b74d81/docs/zh/dev/star/guides/plugin-views)。
+先核对目标版本的 `astrbot.api.web` 和 bridge。ChatUI 消息和工作台宿主见 [chatui-views.md](chatui-views.md)。来源：[独立插件页面、共享 Bridge 和 Web API 文档](https://github.com/AstrBotDevs/AstrBot/tree/1d4373430fe6e7eefb8033485f6df511c048dbc8/docs/zh/dev/star/guides/plugin-views)。
 
 ## 结构和连接
 
-简单设置优先 `_conf_schema.json`。独立页面入口是 `views/<view_name>/index.html`，兼容旧的 `pages/`。只扫描一级子目录的 `index.html`。支持新版视图声明的版本可在 `metadata.yaml` 填 `views`，默认 `target` 为 `plugin_page`，未声明的目录仍可自动发现。
+简单设置优先 `_conf_schema.json`。独立页面入口是 `views/<view_name>/index.html`，兼容旧的 `pages/`。只扫描一级子目录的 `index.html`。支持新版视图声明的版本可在 `metadata.yaml` 填 `views`，条目可以是仅含视图名的字符串或完整声明，默认 `target` 为 `plugin_page`，未声明的目录仍可自动发现。
 
 后端在构造函数注册带插件名前缀的路由：
 

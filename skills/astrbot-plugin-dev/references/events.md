@@ -8,6 +8,8 @@
 
 常用方法：`get_sender_id()`、`get_sender_name()`、`get_group_id()`、`get_platform_name()`、`get_platform_id()`。跨平台定位会话保存 `event.unified_msg_origin`，不要仅用群号/用户号替代它。
 
+开启隔离对话（`platform_settings.unique_session`）后，群消息的 `event.session_id` 会被改写为平台相关的复合 ID（`event.message_obj.session_id` 仍是适配器原始值），`unified_msg_origin` 随之变化。格式并不统一：QQ（aiocqhttp）、Slack、Matrix 为 `发送者ID_群ID`，飞书为 `发送者ID%群ID`，Misskey 为 `会话ID_发送者ID`，钉钉只返回 `发送者ID` 不含群号；Telegram、Discord 等未注册构造器的平台保持不变。以群为单位存储或查询数据时用 `event.get_group_id()` 取原始群号，不要解析 `session_id` 或 `unified_msg_origin`，否则同一群在隔离开关前后对不上。
+
 ## 命令与过滤
 
 以下片段放在 `Star` 子类内：

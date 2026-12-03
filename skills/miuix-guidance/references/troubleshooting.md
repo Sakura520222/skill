@@ -4,7 +4,7 @@
 
 | 现象 | 优先核查 | 处理方向 |
 | --- | --- | --- |
-| 找不到构件 / 无匹配变体 | 坐标、已发布版本、source set 与目标平台 | KMP 共享代码用多平台坐标；单平台后缀核对 Maven；桌面 window 不放 commonMain |
+| 找不到构件 / 无匹配变体 | 坐标、已发布版本、source set 与目标平台 | KMP 共享代码用根坐标（RC 4 起 iOS/macOS/js/wasmJs 的后缀坐标不再单独发布）；Android `-android` 与桌面 `-desktop` 后缀核对 Maven；桌面 window 不放 commonMain |
 | Kotlin 元数据或 Compose 编译错误 | 实际解析版本及项目插件兼容性 | 查看依赖报告和对应 release 要求，避免复制主分支整套工具链 |
 | `SwitchPreference` 无法解析 | 是否有 preference 模块与正确 import | 查 `top.yukonga.miuix.kmp.preference`；不要只加 ui 或盲改成旧 `Super*` |
 | `TextButton` / `Scaffold` 参数不匹配 | import 是否误指向 Material；文档版本 | 显式 import / 别名，再核对该版本真实函数签名 |
@@ -26,7 +26,7 @@
 
 从 `beta01` 升到 `beta02` 或后续 0.9.5 版本时，检查以下调用点。 [beta02 迁移说明](https://github.com/compose-miuix-ui/miuix/releases/tag/v0.9.5-beta02)
 
-- Compose Multiplatform 依赖对齐 `1.13.0-rc01` 系列，再重新编译。
+- Compose Multiplatform 依赖对齐 `1.13.0` 系列，再重新编译。
 - 自定义滚动条从按状态类型区分的旧适配器迁移到统一的 `rememberScrollBarAdapter`，或使用 [滚动条修饰符](advanced.md#大标题与滚动)。旧的 `LazyLineContentAdapter` 和拖拽辅助方法已移除。
 - Desktop 的 `MiuixWindowProperties` 移除了窗口类型参数。将 `onVisibleChange` 和 `onResizeEdgeChange` 传给 `MiuixWindow` 或 `MiuixDialogWindow`，属性对象继续存放窗口配置。
 
@@ -35,6 +35,8 @@
 从 Beta 04 或 RC 1 升到 RC 2 时，检查 `GlassBottomSheet` 的内容 lambda 和覆盖式标题的内边距。依赖 RC 1 渐进模糊效果时显式传 `progressiveBlur = true`。弹窗和 Tooltip 会避让窗口安全区，窄窗及底部锚点可能出现重新定位。 [RC 1 发布说明](https://github.com/compose-miuix-ui/miuix/releases/tag/v0.9.5-rc01) · [RC 2 发布说明](https://github.com/compose-miuix-ui/miuix/releases/tag/v0.9.5-rc02)
 
 升到 RC 3 时，将 `miuix-icons` 和 `miuix-glass-icons` 替换为 `miuix-icons-symbol`。将旧的 `icon.extended`、`icon.glass` 导入迁至 `icon.symbol`，逐个核对图标名称，再用 `MiuixIcons.Symbol` 访问。遇到要求 `Painter` 或 `ImageVector` 的现有接口，按 [图标示例](advanced.md#图标) 转换类型。仍使用 RC 2 或更早发行版的项目，按该版本的构件和包名维护。 [RC 3 发布说明](https://github.com/compose-miuix-ui/miuix/releases/tag/v0.9.5-rc03)
+
+升到 RC 4 时有两处破坏性变化。各模块的 iOS、macOS、js 和 wasmJs 构件并入根坐标的 Kotlin Archive（`.kar.xz`），删除 `-iosarm64`、`-iossimulatorarm64`、`-macosarm64`、`-js`、`-wasm-js` 后缀坐标，改用无后缀坐标，由 Gradle 选择目标变体；Android AAR 与 Desktop JAR 仍单独发布。图标 Symbol 改名两个：`KeyboardMouseKeyboardMouseSharing` 改为 `KeyboardMouseSharing`，`SusceptibleVerySusceptibleToCold` 改为 `VerySusceptibleToCold`，字形和字重不变，更新对应 import 与引用。工具链为 Kotlin `2.5.0` 与 Compose Multiplatform `1.13.0`，对齐后重新编译。背景模糊采样边界、玻璃着色器与裁剪背景纹理的对齐已修复，浅色与深色背景的按压、悬停、焦点反馈强度分开取默认值，均无需迁移动作。 [RC 4 发布说明](https://github.com/compose-miuix-ui/miuix/releases/tag/v0.9.5-rc04)
 
 每完成一个相对独立的迁移，运行受影响模块编译。删除旧依赖之前检查剩余调用者；项目同时需要旧组件或 Material 组件时，保留必要边界。
 

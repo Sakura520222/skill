@@ -1,8 +1,8 @@
 # 来源与快照维护
 
-本技能 **1.6.0** 于 **2026-12-01** 核对 AstrBot 官方插件开发文档与实现。文档站和代码仓库的发布时间有差异，可直接查固定提交的 Markdown。 [官方文档入口](https://docs.astrbot.app/dev/star/plugin-new.html)
+本技能 **1.7.0** 于 **2026-12-03** 核对 AstrBot 官方插件开发文档与实现。文档站和代码仓库的发布时间有差异，可直接查固定提交的 Markdown。 [官方文档入口](https://docs.astrbot.app/dev/star/plugin-new.html)
 
-来源清单固定到 `AstrBotDevs/AstrBot` 的 `master@e2d7806`。该提交的项目版本仍是 `4.30.0-beta.2`，Python 要求为 **>=3.12**。发布基线 `v4.30.0-beta.2` 指向 `6ee16ac1`。使用同一版本字符串的安装包或容器时，按实际提交判断接口。 [固定快照](https://github.com/AstrBotDevs/AstrBot/commit/e2d780627d3c425884415d40413d642f199df303) · [发布基线](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.0-beta.2)
+来源清单固定到 `AstrBotDevs/AstrBot` 的 `master@1d437343`。该提交的项目版本为 `4.30.2`，Python 要求为 **>=3.12**。发布基线 `v4.30.2` 指向 `f58fa287`。使用同一版本字符串的安装包或容器时，按实际提交判断接口。 [固定快照](https://github.com/AstrBotDevs/AstrBot/commit/1d4373430fe6e7eefb8033485f6df511c048dbc8) · [发布基线](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.2)
 
 | 上游版本 | 插件能力 |
 | --- | --- |
@@ -10,7 +10,9 @@
 | [v4.30.0-alpha.1](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.0-alpha.1) | 包含 Agent Runtime、对话事件存储、新公开导入、分组默认折叠、SSE `onClose` 与主题色 |
 | [v4.30.0-beta.1](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.0-beta.1) | 包含 `view_result`、`ui_action`、消息卡片和工作台，内置执行器可在追加输入时将运行中的工具转入后台 |
 | [v4.30.0-beta.2](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.0-beta.2) | `interactive_ui` 公开模块、Agent 追加输入重请求、异步会话和语言查询、`conversation_id`、会话等待提前退出修复、市场分类、QQ 官方主动消息默认为 Markdown |
-| [`master@e2d7806`](https://github.com/AstrBotDevs/AstrBot/commit/e2d780627d3c425884415d40413d642f199df303) | 插件详情支持 `contributors` 和 `links`，更新确认可预览 Changelog，MCP 工具以服务器命名空间注册 |
+| [v4.30.0](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.0) | 稳定版发布，包含 Beta 系列全部能力：插件详情 `contributors`/`links`、更新 Changelog 预览、MCP 工具命名空间、隔离对话的 `session_id`/`unified_msg_origin` 改写说明、视图声明接受纯字符串条目、`update_conversation_title`/`update_conversation_persona_id` 成为弃用包装、提供商健康检查快速失败并遵循 `request_max_retries`、知识库向量库资源复用 |
+| [v4.30.2](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.2) | 加载失败的插件保留在已安装页并可原地修复更新，安装、上传和更新目录前校验 `astrbot_version` 兼容性，更新后重载失败会报错，Telegram 轮询恢复、仪表盘 JWT 校验收紧、Provider 错误脱敏 bearer token、QQ 官方群唤醒修复 |
+| [`master@1d437343`](https://github.com/AstrBotDevs/AstrBot/commit/1d4373430fe6e7eefb8033485f6df511c048dbc8) | QQ 官方群聊发送支持 @全体（`allow_at_everyone`），群 `AT_MESSAGE_CREATE` 事件在平台未带内联标记时补发机器人 `At` 组件 |
 
 ## 覆盖
 

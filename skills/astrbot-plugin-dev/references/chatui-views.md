@@ -1,6 +1,6 @@
 # ChatUI 消息卡片与工作台
 
-消息卡片和工作台自 `v4.30.0-beta.1` 随 AstrBot ChatUI 提供。Beta 2 中需要显式导入 `ViewSpec` 或 `ViewResult` 时，使用 `astrbot.api.interactive_ui`，Beta 1 使用 `astrbot.api.chatui`。基于 `event.view_result()` 和 `filter.ui_action()` 的插件可继续使用以下写法。 [Beta 2 发布说明](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.0-beta.2) · [交互视图迁移 #11380](https://github.com/AstrBotDevs/AstrBot/pull/11380)
+消息卡片和工作台自 `v4.30.0-beta.1` 随 AstrBot ChatUI 提供，`v4.30.0` 起为发布能力。需要显式导入 `ViewSpec` 或 `ViewResult` 时使用 `astrbot.api.interactive_ui`（Beta 2 之前是 `astrbot.api.chatui`）。基于 `event.view_result()` 和 `filter.ui_action()` 的插件可继续使用以下写法。 [Beta 2 发布说明](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.0-beta.2) · [交互视图迁移 #11380](https://github.com/AstrBotDevs/AstrBot/pull/11380)
 
 ## 声明视图和交互方式
 
@@ -44,7 +44,7 @@ async def increment(self, event: AstrMessageEvent):
 
 创建时传名称及非空 `text`，用于平台不支持视图或加载失败时的文字回退。判断平台能力使用 `event.platform_meta.support_ui_interaction`。工具可以直接返回 `event.view_result()`，其中 `text` 提供给模型。UI 回调省略 `name` 会完整替换当前卡片的数据。`interaction.view.data` 是服务端快照，`interaction.data` 是本次客户端输入。业务上仍需校验操作者和输入。
 
-Beta 2 核心把新卡片转为出站 `InteractiveView`，把点击传入插件的适配器使用入站 `UIInteraction`，两者都从 `astrbot.api.message_components` 导入。普通插件通过上面的事件接口即可收发。自定义适配器实现卡片渲染和操作转换后，才启用 `support_ui_interaction`。 [上游消息交互文档](https://github.com/AstrBotDevs/AstrBot/blob/6ee16ac19fdf3f181ac1a0ec83416108f1b74d81/docs/zh/dev/star/guides/plugin-views/chat-message.md)
+当前版本核心把新卡片转为出站 `InteractiveView`，把点击传入插件的适配器使用入站 `UIInteraction`，两者都从 `astrbot.api.message_components` 导入。普通插件通过上面的事件接口即可收发。自定义适配器实现卡片渲染和操作转换后，才启用 `support_ui_interaction`。 [上游消息交互文档](https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/docs/zh/dev/star/guides/plugin-views/chat-message.md)
 
 在 `views/counter/app.js` 中订阅初始及后续快照，HTML 需包含 `#count`、`#increment`、`#error` 和模块脚本：
 
@@ -80,4 +80,4 @@ button.onclick = async () => {
 
 常驻视图可在用户操作时调用 `bridge.chat.fill(text)` 追加至输入框，或用 `bridge.chat.send(text)` 请求发送，Promise 完成表示请求已接受。无会话、会话切换或正在生成时，发送可能被拒绝。
 
-来源：[视图总览、消息交互组件和工作台文档](https://github.com/AstrBotDevs/AstrBot/tree/6ee16ac19fdf3f181ac1a0ec83416108f1b74d81/docs/zh/dev/star/guides/plugin-views)、[Bridge 类型定义](https://github.com/AstrBotDevs/AstrBot/blob/6ee16ac19fdf3f181ac1a0ec83416108f1b74d81/docs/public/types/astrbot-plugin-view.d.ts)。
+来源：[视图总览、消息交互组件和工作台文档](https://github.com/AstrBotDevs/AstrBot/tree/1d4373430fe6e7eefb8033485f6df511c048dbc8/docs/zh/dev/star/guides/plugin-views)、[Bridge 类型定义](https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/docs/public/types/astrbot-plugin-view.d.ts)。

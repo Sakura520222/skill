@@ -1,6 +1,6 @@
 # LLM、工具与对话
 
-聊天模型和自定义工具循环接口自 `v4.5.7` 起提供。需要复用现有会话的 Agent 配置时，见 [agent-runtime.md](agent-runtime.md)。来源：[模型、工具、会话与人格文档](https://github.com/AstrBotDevs/AstrBot/tree/6ee16ac19fdf3f181ac1a0ec83416108f1b74d81/docs/zh/dev/star/guides/ai)。
+聊天模型和自定义工具循环接口自 `v4.5.7` 起提供。需要复用现有会话的 Agent 配置时，见 [agent-runtime.md](agent-runtime.md)。来源：[模型、工具、会话与人格文档](https://github.com/AstrBotDevs/AstrBot/tree/1d4373430fe6e7eefb8033485f6df511c048dbc8/docs/zh/dev/star/guides/ai)。
 
 ## 按当前会话选择模型
 
@@ -119,9 +119,9 @@ class AddTool(FunctionTool[AstrAgentContext]):
 
 注册后还需核对模型工具调用能力、当前人格允许的工具和插件启用状态。
 
-### 主分支的 MCP 工具名称
+### MCP 工具名称
 
-在 `master@e2d7806`，MCP 工具注册为 `mcp__<server>__<tool>`，例如 `mcp__github__list_issues`。中文服务器名会生成稳定的六字母命名空间。插件、自定义人格或权限规则引用 MCP 工具时，读取实例显示的完整名称。服务器改名后检查保存的选择、禁用状态和权限是否仍匹配。Beta 2 发布版应按实例原有的工具名配置。插件自身注册的 `FunctionTool` 继续使用它声明的名称。 [固定 MCP 文档](https://github.com/AstrBotDevs/AstrBot/blob/e2d780627d3c425884415d40413d642f199df303/docs/zh/use/mcp.md)
+自 `v4.30.0` 起，MCP 工具注册为 `mcp__<server>__<tool>`，例如 `mcp__github__list_issues`。中文服务器名会生成稳定的六字母命名空间。插件、自定义人格或权限规则引用 MCP 工具时，读取实例显示的完整名称。服务器改名后检查保存的选择、禁用状态和权限是否仍匹配。插件自身注册的 `FunctionTool` 继续使用它声明的名称。 [固定 MCP 文档](https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/docs/zh/use/mcp.md)
 
 ## Agent 循环（>=4.5.7）
 
@@ -145,12 +145,12 @@ yield event.plain_result(response.completion_text)
 
 ## 对话历史和人格
 
-新版使用 `self.context.conversations`。`self.context.conversation_manager` 在新版仍是兼容别名，也适用于 `v4.29.4`。UMO 标识会话，`cid` 标识该会话中的一组对话历史。
+新版使用 `self.context.conversations`。`self.context.conversation_manager` 在新版仍是兼容别名，也适用于 `v4.29.4`。UMO 标识会话，`cid` 标识该会话中的一组对话历史；群消息的 UMO 会随隔离对话开关变化，自建历史键需要跨开关稳定时以 `event.get_group_id()` 之类为键，见 [指令与事件](events.md)。
 
 - `get_curr_conversation_id(umo)` 返回当前 ID 或 `None`。
 - `get_conversation(umo, cid, create_if_not_exists=False)` 返回对象或 `None`，历史字段为 JSON 字符串。
 - `new_conversation(umo, ...)` 创建并切换；`switch_conversation(umo, cid)` 显式切换。
-- `update_conversation(umo, cid, history=..., title=..., persona_id=...)` 更新指定字段。
+- `update_conversation(umo, cid, history=..., title=..., persona_id=...)` 更新指定字段。旧的 `update_conversation_title` / `update_conversation_persona_id` 在当前快照是弃用包装，新代码统一走本方法。
 - `add_message_pair(cid=..., user_message=..., assistant_message=...)` 追加成对消息。
 - `delete_conversation(umo, cid)` 删除目标，`cid=None` 表示当前对话。
 

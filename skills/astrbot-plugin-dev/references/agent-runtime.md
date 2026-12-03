@@ -1,6 +1,6 @@
 # 触发现有会话的 Agent
 
-`v4.30.0-alpha.1` 已提供 `self.context.agent.run_turn()`。内置 runtime 会沿用目标会话的人格、历史、工具、skills 和 Agent hooks。插件自行配置模型和工具时，见 [自定义 Agent 循环](ai-tools.md)。 [上游 Agent 指南](https://github.com/AstrBotDevs/AstrBot/blob/6ee16ac19fdf3f181ac1a0ec83416108f1b74d81/docs/zh/dev/star/guides/ai/agent.md) · [Alpha 发布记录](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.0-alpha.1)
+`v4.30.0-alpha.1` 已提供 `self.context.agent.run_turn()`。内置 runtime 会沿用目标会话的人格、历史、工具、skills 和 Agent hooks。插件自行配置模型和工具时，见 [自定义 Agent 循环](ai-tools.md)。 [上游 Agent 指南](https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/docs/zh/dev/star/guides/ai/agent.md) · [Alpha 发布记录](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.0-alpha.1)
 
 ## 提交、等待与取消
 
