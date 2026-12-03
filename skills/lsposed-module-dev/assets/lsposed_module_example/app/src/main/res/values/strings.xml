@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LSPosed Example Module</string>
+    <string name="module_description">Minimal modern libxposed API 101/102 module example</string>
+</resources>

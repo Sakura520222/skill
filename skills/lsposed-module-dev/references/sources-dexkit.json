@@ -1,0 +1,65 @@
+{
+  "snapshot_date": "2026-12-03",
+  "repository": "LuckyPray/DexKit",
+  "commit": "57701b7fb0c1d2c20e71c0e8d93ffadac393f145",
+  "published_version": "2.3.1",
+  "release_verified": true,
+  "license": "Apache-2.0 (docs/client); LGPL-3.0 (Core/)",
+  "sources": [
+    {
+      "path": "README_zh.md",
+      "blob_sha": "e7412ff51655d18aa4e85c040104b87655aa1540",
+      "source_url": "https://github.com/LuckyPray/DexKit/blob/57701b7fb0c1d2c20e71c0e8d93ffadac393f145/README_zh.md",
+      "references": [
+        "reflection-dexkit.md"
+      ],
+      "sha256": "4ef49bc92a7806a07ae3dfbd625c1b48db0abb86c4bc1a62b7077720a09977f4"
+    },
+    {
+      "path": "doc-source/src/zh-cn/guide/quick-start.md",
+      "blob_sha": "2f042e82feccef66e399caecaaf850a7f7cbaa5a",
+      "source_url": "https://github.com/LuckyPray/DexKit/blob/57701b7fb0c1d2c20e71c0e8d93ffadac393f145/doc-source/src/zh-cn/guide/quick-start.md",
+      "references": [
+        "reflection-dexkit.md",
+        "troubleshooting.md"
+      ],
+      "sha256": "2bd60c4b26b479aa3082935529f14721fa0f94b66fd37bb7c5e8b2ca7b7cf9ed"
+    },
+    {
+      "path": "doc-source/src/zh-cn/guide/cache-bridge.md",
+      "blob_sha": "3f88ef002ba73001c6e36d58860929653b6b519f",
+      "source_url": "https://github.com/LuckyPray/DexKit/blob/57701b7fb0c1d2c20e71c0e8d93ffadac393f145/doc-source/src/zh-cn/guide/cache-bridge.md",
+      "references": [
+        "reflection-dexkit.md"
+      ],
+      "sha256": "8386e90aa8b8368d0d76e7a801b8dc04da02378600f58bd967e72872efb67576"
+    },
+    {
+      "path": "doc-source/src/zh-cn/guide/performance-optimization.md",
+      "blob_sha": "8e43223883d2681d51b4dbc00176a426d2302b52",
+      "source_url": "https://github.com/LuckyPray/DexKit/blob/57701b7fb0c1d2c20e71c0e8d93ffadac393f145/doc-source/src/zh-cn/guide/performance-optimization.md",
+      "references": [
+        "reflection-dexkit.md"
+      ],
+      "sha256": "90925f73f585d1e19d5b847e1d72d018ad7df1c7407c93777e0bd7b5900e0f61"
+    },
+    {
+      "path": "doc-source/src/zh-cn/guide/example.md",
+      "blob_sha": "34d62b9526c02690a34b6c243f4086ffa72e8321",
+      "source_url": "https://github.com/LuckyPray/DexKit/blob/57701b7fb0c1d2c20e71c0e8d93ffadac393f145/doc-source/src/zh-cn/guide/example.md",
+      "references": [
+        "reflection-dexkit.md"
+      ],
+      "sha256": "85dd9a91644db499f4bc74b21e7ddf1015d07ea2d9c7954e4c4c6ff8350ab47c"
+    },
+    {
+      "path": "doc-source/src/zh-cn/guide/knowledge.md",
+      "blob_sha": "25f27c6d7093fa356710220cc20f347fb1caebeb",
+      "source_url": "https://github.com/LuckyPray/DexKit/blob/57701b7fb0c1d2c20e71c0e8d93ffadac393f145/doc-source/src/zh-cn/guide/knowledge.md",
+      "references": [
+        "reflection-dexkit.md"
+      ],
+      "sha256": "93b69dddd8c17e19afd84a48d3e6459cad1bbbda51b5c538fcc4d766c15336b9"
+    }
+  ]
+}

@@ -21,6 +21,64 @@ from validate_skill import SKILL, validate  # noqa: E402
 
 
 class DistributionTests(unittest.TestCase):
+    def test_lsposed_distribution_covers_pinned_upstreams(self):
+        skill = ROOT / "skills/lsposed-module-dev"
+        result = validate(skill)
+        manifests = [
+            json.loads(path.read_text(encoding="utf-8"))
+            for path in (skill / "references").glob("sources*.json")
+        ]
+        self.assertEqual(
+            {manifest["repository"] for manifest in manifests},
+            {
+                "libxposed/api",
+                "libxposed/service",
+                "libxposed/example",
+                "LuckyPray/DexKit",
+                "JingMatrix/Vector",
+            },
+        )
+        self.assertEqual(
+            result["sources"], sum(len(item["sources"]) for item in manifests)
+        )
+        content = archive_bytes(skill)
+        self.assertEqual(content, archive_bytes(skill))
+        with zipfile.ZipFile(io.BytesIO(content)) as archive:
+            self.assertIsNone(archive.testzip())
+            expected = {
+                "lsposed-module-dev/" + path.relative_to(skill).as_posix()
+                for path in skill.rglob("*")
+                if path.is_file()
+            }
+            self.assertEqual(set(archive.namelist()), expected)
+
+    def test_lsposed_sources_fetch_from_each_pinned_repository(self):
+        data = b"# Official libxposed source\n"
+        for repository in (
+            "libxposed/api",
+            "libxposed/service",
+            "libxposed/example",
+            "LuckyPray/DexKit",
+            "JingMatrix/Vector",
+        ):
+            with self.subTest(repository=repository):
+                manifest = {
+                    "repository": repository,
+                    "commit": "e" * 40,
+                    "sources": [{"path": "README.md", "blob_sha": blob_sha(data)}],
+                }
+                with tempfile.TemporaryDirectory(
+                    prefix="lsposed-source-test-"
+                ) as directory:
+                    with patch("fetch_sources.download", return_value=data) as fetch:
+                        fetch_sources(manifest, Path(directory) / "sources")
+                    self.assertEqual(
+                        fetch.call_args.args[0],
+                        f"https://raw.githubusercontent.com/{repository}/"
+                        + "e" * 40
+                        + "/README.md",
+                    )
+
     def test_napcat_distribution_covers_both_upstreams(self):
         skill = ROOT / "skills/napcat-api-dev"
         result = validate(skill)

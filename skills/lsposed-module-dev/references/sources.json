@@ -1,0 +1,128 @@
+{
+  "snapshot_date": "2026-12-03",
+  "repository": "libxposed/api",
+  "commit": "79b75b49255a257d38f67bce2e928649dc2fc6c9",
+  "published_version": "102.0.0",
+  "published_commit": "45e7c5cfe54725b6d828d8b7be65e22ce60c67e4",
+  "release_verified": true,
+  "license": "Apache-2.0",
+  "sources": [
+    {
+      "path": "LICENSE",
+      "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "source_url": "https://github.com/libxposed/api/blob/79b75b49255a257d38f67bce2e928649dc2fc6c9/LICENSE",
+      "references": [],
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "README.md",
+      "blob_sha": "081f36b309a74936c45e68bc717976a43b127440",
+      "source_url": "https://github.com/libxposed/api/blob/79b75b49255a257d38f67bce2e928649dc2fc6c9/README.md",
+      "references": [
+        "quick-start.md"
+      ],
+      "sha256": "b1f3f968b33a75572450acc802b73e807f00eabf89ee45893aec39d1b19e8f2c"
+    },
+    {
+      "path": "gradle/libs.versions.toml",
+      "blob_sha": "55849fcb0c9f3772acaa821c5bec4b48c8adaef4",
+      "source_url": "https://github.com/libxposed/api/blob/79b75b49255a257d38f67bce2e928649dc2fc6c9/gradle/libs.versions.toml",
+      "references": [
+        "quick-start.md"
+      ],
+      "sha256": "f94451537b326b8064603e3984f51b5eeafd25218aafe3ead94a5e917bc4f579"
+    },
+    {
+      "path": "api/build.gradle.kts",
+      "blob_sha": "8f9ea18a7c97f1b01e3c76d03550c173907dfd49",
+      "source_url": "https://github.com/libxposed/api/blob/79b75b49255a257d38f67bce2e928649dc2fc6c9/api/build.gradle.kts",
+      "references": [
+        "quick-start.md"
+      ],
+      "sha256": "f0ab54043f45a9fb73325486a4281a657b046dfb4aa4981353b209fa4bf48230"
+    },
+    {
+      "path": "api/proguard-rules.pro",
+      "blob_sha": "c49bb8d4bc40065694c4083bc25e2a42eb0e5d73",
+      "source_url": "https://github.com/libxposed/api/blob/79b75b49255a257d38f67bce2e928649dc2fc6c9/api/proguard-rules.pro",
+      "references": [
+        "quick-start.md"
+      ],
+      "sha256": "88ec60a588272b10ee469a94e0061fab7bb279f70d41b351cb1dbd97767bdd43"
+    },
+    {
+      "path": "api/src/main/java/io/github/libxposed/api/package-info.java",
+      "blob_sha": "74a07ca8d8e887b5203dc7ffdeea4bf9035757fa",
+      "source_url": "https://github.com/libxposed/api/blob/79b75b49255a257d38f67bce2e928649dc2fc6c9/api/src/main/java/io/github/libxposed/api/package-info.java",
+      "references": [
+        "quick-start.md",
+        "lifecycle-hooks.md",
+        "native-zygisk.md",
+        "reflection-dexkit.md"
+      ],
+      "sha256": "62ee5e6f7f7184fc5846db1218447877c22bc77832a12320d599d006d6e060e6"
+    },
+    {
+      "path": "api/src/main/java/io/github/libxposed/api/XposedInterface.java",
+      "blob_sha": "9f886b4fb9eee9a45fc757d80872f3832b41ec55",
+      "source_url": "https://github.com/libxposed/api/blob/79b75b49255a257d38f67bce2e928649dc2fc6c9/api/src/main/java/io/github/libxposed/api/XposedInterface.java",
+      "references": [
+        "lifecycle-hooks.md",
+        "service-ipc.md",
+        "troubleshooting.md"
+      ],
+      "sha256": "69c41dc3a42e51f1dd71638fb09039dd3ac7af02ba8eea0527d2ea44f568fe87"
+    },
+    {
+      "path": "api/src/main/java/io/github/libxposed/api/XposedModule.java",
+      "blob_sha": "8542ef24fd543bf666ccd7299beabc335e7cf6ea",
+      "source_url": "https://github.com/libxposed/api/blob/79b75b49255a257d38f67bce2e928649dc2fc6c9/api/src/main/java/io/github/libxposed/api/XposedModule.java",
+      "references": [
+        "quick-start.md",
+        "lifecycle-hooks.md"
+      ],
+      "sha256": "c843e75ee90e994aee48135ae0a0ef0107a52a0212834762a2e43f2272587d71"
+    },
+    {
+      "path": "api/src/main/java/io/github/libxposed/api/XposedModuleInterface.java",
+      "blob_sha": "b07bc69c05fa563052b55fd6ea5a94555325f8b4",
+      "source_url": "https://github.com/libxposed/api/blob/79b75b49255a257d38f67bce2e928649dc2fc6c9/api/src/main/java/io/github/libxposed/api/XposedModuleInterface.java",
+      "references": [
+        "lifecycle-hooks.md",
+        "native-zygisk.md",
+        "troubleshooting.md"
+      ],
+      "sha256": "ce800c651ba8c0b7b847569b0de8225fcf261078c6e6ef6a478a6fba6150b530"
+    },
+    {
+      "path": "api/src/main/java/io/github/libxposed/api/XposedInterfaceWrapper.java",
+      "blob_sha": "fdfc9ae103dba17b3ea0b8063971d6366568fce5",
+      "source_url": "https://github.com/libxposed/api/blob/79b75b49255a257d38f67bce2e928649dc2fc6c9/api/src/main/java/io/github/libxposed/api/XposedInterfaceWrapper.java",
+      "references": [
+        "lifecycle-hooks.md",
+        "troubleshooting.md"
+      ],
+      "sha256": "59956c1a629cdd3d695adb776bd3260cc23f8bc7aea62640264bb47381507723"
+    },
+    {
+      "path": "api/src/main/java/io/github/libxposed/api/error/HookFailedError.java",
+      "blob_sha": "5e049cec0b4629e727fdbf5f6d747dd672cf80d6",
+      "source_url": "https://github.com/libxposed/api/blob/79b75b49255a257d38f67bce2e928649dc2fc6c9/api/src/main/java/io/github/libxposed/api/error/HookFailedError.java",
+      "references": [
+        "lifecycle-hooks.md",
+        "troubleshooting.md"
+      ],
+      "sha256": "0d97ef1984ce16051a325ed0913e44b133c07fb70f579db2eb387ebc11208fa4"
+    },
+    {
+      "path": "api/src/main/java/io/github/libxposed/api/error/XposedFrameworkError.java",
+      "blob_sha": "39651e1f48dc1b9406e1f2917c3687efb04faa6e",
+      "source_url": "https://github.com/libxposed/api/blob/79b75b49255a257d38f67bce2e928649dc2fc6c9/api/src/main/java/io/github/libxposed/api/error/XposedFrameworkError.java",
+      "references": [
+        "lifecycle-hooks.md",
+        "troubleshooting.md"
+      ],
+      "sha256": "8833f1e331609cc520d653bbbc4051fdcfcac829bcd1c8283f8851d795c93af5"
+    }
+  ]
+}

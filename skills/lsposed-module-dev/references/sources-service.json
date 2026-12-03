@@ -1,0 +1,118 @@
+{
+  "snapshot_date": "2026-12-03",
+  "repository": "libxposed/service",
+  "commit": "0cfe0a4cd099f030f47251a6d5b35e259ec219c8",
+  "published_version": "102.0.0",
+  "published_commit": "3318940876192e29cf6ab07637e899e22a87ebf0",
+  "upstream_version_field": "102.0.1",
+  "release_verified": true,
+  "license": "Apache-2.0",
+  "sources": [
+    {
+      "path": "LICENSE",
+      "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "source_url": "https://github.com/libxposed/service/blob/0cfe0a4cd099f030f47251a6d5b35e259ec219c8/LICENSE",
+      "references": [],
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "README.md",
+      "blob_sha": "204527531939a823b4b175497bdbf9d9923f0b06",
+      "source_url": "https://github.com/libxposed/service/blob/0cfe0a4cd099f030f47251a6d5b35e259ec219c8/README.md",
+      "references": [
+        "service-ipc.md",
+        "quick-start.md"
+      ],
+      "sha256": "78f89d178b1ebb59ce91a5ee691e96997ea661425b159c8b03623dae91ad450b"
+    },
+    {
+      "path": "service/build.gradle.kts",
+      "blob_sha": "66022bd8ef9f1f9fc6fbf5340bb6e78c4246bcb5",
+      "source_url": "https://github.com/libxposed/service/blob/0cfe0a4cd099f030f47251a6d5b35e259ec219c8/service/build.gradle.kts",
+      "references": [
+        "quick-start.md",
+        "service-ipc.md"
+      ],
+      "sha256": "f1b7a51ff4238f5ad9cf591d18bef3a991a106d42bb2b9998be9dc2d5057a1a0"
+    },
+    {
+      "path": "service/src/main/AndroidManifest.xml",
+      "blob_sha": "88d0b8c7b74436f57281656c0c6982f90872d844",
+      "source_url": "https://github.com/libxposed/service/blob/0cfe0a4cd099f030f47251a6d5b35e259ec219c8/service/src/main/AndroidManifest.xml",
+      "references": [
+        "service-ipc.md",
+        "troubleshooting.md"
+      ],
+      "sha256": "3da1853236d075f19103d1a2c63f24d6ba0f6ef0224e91c27c8433caeeea7760"
+    },
+    {
+      "path": "service/src/main/java/io/github/libxposed/service/XposedService.java",
+      "blob_sha": "703bb8f6bafd603bf67d2248fe23ef7d7e2dc46b",
+      "source_url": "https://github.com/libxposed/service/blob/0cfe0a4cd099f030f47251a6d5b35e259ec219c8/service/src/main/java/io/github/libxposed/service/XposedService.java",
+      "references": [
+        "service-ipc.md",
+        "lifecycle-hooks.md"
+      ],
+      "sha256": "71c185286041fa69e7a6e8ec5f67284756ee47a2bcaecc5e11204f73f754a680"
+    },
+    {
+      "path": "service/src/main/java/io/github/libxposed/service/XposedServiceHelper.java",
+      "blob_sha": "401f4184bf7aa56d7018292ca591df5f12d69181",
+      "source_url": "https://github.com/libxposed/service/blob/0cfe0a4cd099f030f47251a6d5b35e259ec219c8/service/src/main/java/io/github/libxposed/service/XposedServiceHelper.java",
+      "references": [
+        "service-ipc.md"
+      ],
+      "sha256": "5024a3610e60c98d7d4af3080b2a96790500d36ebf854a5d33ef20178a9d8a6f"
+    },
+    {
+      "path": "service/src/main/java/io/github/libxposed/service/XposedProvider.java",
+      "blob_sha": "be87f8e773f47df8ecf6257ea7a80785c114442e",
+      "source_url": "https://github.com/libxposed/service/blob/0cfe0a4cd099f030f47251a6d5b35e259ec219c8/service/src/main/java/io/github/libxposed/service/XposedProvider.java",
+      "references": [
+        "service-ipc.md",
+        "troubleshooting.md"
+      ],
+      "sha256": "5a88745b36ec6698ab490b5fe92b82aa4338288db31cd6898070b981d8afe6ea"
+    },
+    {
+      "path": "service/src/main/java/io/github/libxposed/service/RemotePreferences.java",
+      "blob_sha": "b08dfd7cf0152e055f07c9964688f78afb0e5f95",
+      "source_url": "https://github.com/libxposed/service/blob/0cfe0a4cd099f030f47251a6d5b35e259ec219c8/service/src/main/java/io/github/libxposed/service/RemotePreferences.java",
+      "references": [
+        "service-ipc.md",
+        "troubleshooting.md"
+      ],
+      "sha256": "06f5514f8cefceb881b11d4f94fccb92a0fdd8a100b128f43a7efdfa1d0396b2"
+    },
+    {
+      "path": "service/src/main/java/io/github/libxposed/service/HookedTarget.java",
+      "blob_sha": "633aacc4c7c4bbc4f591a1a91de4488c588fa0f9",
+      "source_url": "https://github.com/libxposed/service/blob/0cfe0a4cd099f030f47251a6d5b35e259ec219c8/service/src/main/java/io/github/libxposed/service/HookedTarget.java",
+      "references": [
+        "service-ipc.md",
+        "lifecycle-hooks.md"
+      ],
+      "sha256": "ae6e8d75bacbdea3296b2fea591e28ae7755ada232db72b792b7868843bf6eed"
+    },
+    {
+      "path": "service/src/main/java/io/github/libxposed/service/HotReloadResult.java",
+      "blob_sha": "01f2d10a676f40358b7f2d6173d0cc6246f6a569",
+      "source_url": "https://github.com/libxposed/service/blob/0cfe0a4cd099f030f47251a6d5b35e259ec219c8/service/src/main/java/io/github/libxposed/service/HotReloadResult.java",
+      "references": [
+        "service-ipc.md",
+        "lifecycle-hooks.md",
+        "troubleshooting.md"
+      ],
+      "sha256": "423f3452b19ffe2ed386171ebf7cd43deb720c20f801ee3e42a299478bceb1a1"
+    },
+    {
+      "path": "interface/src/main/aidl/io/github/libxposed/service/IXposedService.aidl",
+      "blob_sha": "6b64cb0fc0d247599c347a101fd5de75bacaa7fd",
+      "source_url": "https://github.com/libxposed/service/blob/0cfe0a4cd099f030f47251a6d5b35e259ec219c8/interface/src/main/aidl/io/github/libxposed/service/IXposedService.aidl",
+      "references": [
+        "service-ipc.md"
+      ],
+      "sha256": "41d543a403ce8c843291efab72384e832e15b24e8ca164900a2a0ac270c8b8d0"
+    }
+  ]
+}

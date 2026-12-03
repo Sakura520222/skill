@@ -9,6 +9,7 @@
 | 技能 | 用途 | 入口 |
 | --- | --- | --- |
 | `astrbot-plugin-dev` | 开发、修改和调试 AstrBot Python 插件 | [SKILL.md](skills/astrbot-plugin-dev/SKILL.md) |
+| `lsposed-module-dev` | 开发、改造和调试基于现代 `libxposed` API 的 LSPosed 模块 | [SKILL.md](skills/lsposed-module-dev/SKILL.md) |
 | `miuix-guidance` | 接入、使用、迁移和调试 Compose / KMP 的 Miuix UI | [SKILL.md](skills/miuix-guidance/SKILL.md) |
 | `napcat-api-dev`（历史快照） | 查阅旧版 NapCat API、OneBot 对接、NapCat 插件与 WebUI | [SKILL.md](skills/napcat-api-dev/SKILL.md) |
 
@@ -118,6 +119,32 @@ npx --yes skills add sakura520222/skill --skill miuix-guidance --agent claude-co
 
 Claude Code 可使用 `/miuix-guidance`。入口见 [SKILL.md](skills/miuix-guidance/SKILL.md)，来源与维护步骤见 [sources.md](skills/miuix-guidance/references/sources.md)。
 
+## lsposed-module-dev
+
+聚焦基于现代 `libxposed` API（API 101 / 102+）与 `libxposed/service` 的 Android LSPosed 模块开发，附带按需读取的专题参考资料与可编译的最小示例工程。技能 **1.0.0** 的快照于 **2026-12-03** 核对，Maven Central 发布基线为 `io.github.libxposed:api:102.0.0`、`io.github.libxposed:service:102.0.0` 与 `org.luckypray:dexkit:2.3.1`。 [来源与版本](skills/lsposed-module-dev/references/sources.md)
+
+覆盖内容：
+
+- 模块结构、`compileOnly` vs `implementation` 依赖边界、`META-INF/xposed/`（`module.prop`、`java_init.list`、`scope.list`）与 R8 规则。
+- `XposedModule` 生命周期、OkHttp 风格 `Chain` 拦截链、`Invoker`、`deoptimize`、`<clinit>` Hook、API 102 热重载与 `detach`。
+- ClassLoader 隔离与混淆适配、DexKit 2.3.1 查找与缓存、以及无 `XResources` 时的现代替代方案。
+- `XposedServiceHelper`、Direct Boot 安全规范、`RemotePreferences`、`RemoteFile`、动态 Scope 与热重载触发。
+- `native_init.list`、`NativeAPIEntries`、`JNI_OnLoad`、`system_server` native staging 与 Zygisk 边界。
+
+安装到两个客户端：
+
+```bash
+npx --yes skills add sakura520222/skill --skill lsposed-module-dev --agent claude-code codex --global --copy --yes
+```
+
+调用示例：
+
+```text
+使用 $lsposed-module-dev，基于现代 libxposed API 为目标应用编写带 RemotePreferences 与热重载支持的模块。
+```
+
+Claude Code 可使用 `/lsposed-module-dev`。入口见 [SKILL.md](skills/lsposed-module-dev/SKILL.md)，最小示例工程见 [lsposed_module_example](skills/lsposed-module-dev/assets/lsposed_module_example/)。
+
 ## napcat-api-dev（历史快照）
 
 截至 **2026-11-25**，NapCatQQ 官方仓库已宣布收尾，主分支仅保留 README，发布列表为空。原 NapCatDocs 仓库和 GitHub Pages 文档入口均已无法访问。Cloudflare 上的安装指南仍可查看，原版本化 OpenAPI 入口已失效。 [上游收尾提交](https://github.com/NapNeko/NapCatQQ/commit/105f38e3ecb1428c147e0f9165f65f854233d988) · [安装指南镜像](https://napneko.pages.dev/guide/start-install)
@@ -143,8 +170,8 @@ npx --yes skills remove astrbot-plugin-dev --global --yes
 更新或卸载本仓库的全部技能时，显式列出技能名，只处理本仓库的技能，不影响 `~/.agents/skills/` 中的其他技能：
 
 ```bash
-npx --yes skills update astrbot-plugin-dev miuix-guidance napcat-api-dev --global --yes
-npx --yes skills remove astrbot-plugin-dev miuix-guidance napcat-api-dev --global --yes
+npx --yes skills update astrbot-plugin-dev lsposed-module-dev miuix-guidance napcat-api-dev --global --yes
+npx --yes skills remove astrbot-plugin-dev lsposed-module-dev miuix-guidance napcat-api-dev --global --yes
 ```
 
 不带 `--agent` 的 `remove` 会同时清理 `~/.agents/skills/` 中的技能本体和各智能体的软链；不要使用 `update` 不带名称或 `remove --all`，它们会作用于所有已安装的技能。仓库新增技能后，把新名称追加到命令中。
@@ -172,7 +199,7 @@ tests/             # 维护工具的测试
 
 ## 源码维护与分发包
 
-维护脚本保留 `astrbot-plugin-dev` 为默认目标，也支持显式选择技能。CI 在 Windows 和 Linux 分别校验、安装及打包三个技能；Python 示例会做语法检查，Kotlin 示例仍需在实际消费项目中编译验证。NapCat 技能的资料校验不代表完成真实 QQ 收发验证。
+维护脚本保留 `astrbot-plugin-dev` 为默认目标，也支持显式选择技能。CI 在 Windows 和 Linux 分别校验、安装及打包四个技能；Python 示例会做语法检查，Kotlin 示例仍需在实际消费项目中编译验证，LSPosed 示例工程已在离线 Android SDK 环境完成 Gradle 编译与 Lint 检查（真机注入需在 Root/Zygisk 设备验证）。NapCat 技能的资料校验不代表完成真实 QQ 收发验证。
 
 ```bash
 python -m pip install -r requirements-dev.txt
@@ -190,6 +217,14 @@ python scripts/smoke_install.py
 python scripts/validate_skill.py skills/miuix-guidance
 python scripts/build.py --skill skills/miuix-guidance --output dist/miuix-guidance
 python scripts/smoke_install.py --skill skills/miuix-guidance
+```
+
+校验和打包 LSPosed 技能：
+
+```bash
+python scripts/validate_skill.py skills/lsposed-module-dev
+python scripts/build.py --skill skills/lsposed-module-dev --output dist/lsposed-module-dev
+python scripts/smoke_install.py --skill skills/lsposed-module-dev
 ```
 
 校验和打包 NapCat 技能：
@@ -215,3 +250,5 @@ python scripts/smoke_install.py --skill skills/napcat-api-dev
 `miuix-guidance` 保留 Miuix 的 Apache-2.0 来源归属和许可正文，改写说明见 [NOTICE.txt](skills/miuix-guidance/NOTICE.txt)。重新整理的技能遵循本仓库许可，不包含上游字体或图标二进制。
 
 `napcat-api-dev` 保留 NapCatDocs 的 MIT 来源归属和许可正文，说明见 [NOTICE.txt](skills/napcat-api-dev/NOTICE.txt)。NapCatQQ 本体使用自定义及混合许可，技能未复制其实现，不能将本仓库许可视为上游源码的许可。
+
+`lsposed-module-dev` 保留 `libxposed/*` 与 `LuckyPray/DexKit`（文档/客户端）的 Apache-2.0 来源归属和许可正文（见 [LICENSE-APACHE-2.0.txt](skills/lsposed-module-dev/LICENSE-APACHE-2.0.txt)），并以 `JingMatrix/Vector`（GPL-3.0）公开实现核对底层机制，未复制其源码；说明见 [NOTICE.txt](skills/lsposed-module-dev/NOTICE.txt)。

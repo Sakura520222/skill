@@ -1,0 +1,87 @@
+{
+  "snapshot_date": "2026-12-03",
+  "repository": "JingMatrix/Vector",
+  "commit": "7afa2b83a37c53403fb06b95045e5875344dd52c",
+  "release_verified": false,
+  "license": "GPL-3.0",
+  "sources": [
+    {
+      "path": "LICENSE",
+      "blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "source_url": "https://github.com/JingMatrix/Vector/blob/7afa2b83a37c53403fb06b95045e5875344dd52c/LICENSE",
+      "references": [],
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "path": "README.md",
+      "blob_sha": "4db56b2809750f3979ed4b9a2e3060ace4e3cffc",
+      "source_url": "https://github.com/JingMatrix/Vector/blob/7afa2b83a37c53403fb06b95045e5875344dd52c/README.md",
+      "references": [
+        "native-zygisk.md"
+      ],
+      "sha256": "34ca619df53b6b5a567950747c7bf396117cb04bec75361119ac1d5bbf837165"
+    },
+    {
+      "path": "native/include/core/native_api.h",
+      "blob_sha": "1a97e82ded67dca76e0ff6e0686055470b4bf457",
+      "source_url": "https://github.com/JingMatrix/Vector/blob/7afa2b83a37c53403fb06b95045e5875344dd52c/native/include/core/native_api.h",
+      "references": [
+        "native-zygisk.md"
+      ],
+      "sha256": "dd7185cb1ee6e32a41867ed1bbe8c534227b33213e346f61b8aa0987159ea7ed"
+    },
+    {
+      "path": "native/src/core/native_api.cpp",
+      "blob_sha": "308b5a5e988fc952742ccf5403a281fecbe927f9",
+      "source_url": "https://github.com/JingMatrix/Vector/blob/7afa2b83a37c53403fb06b95045e5875344dd52c/native/src/core/native_api.cpp",
+      "references": [
+        "native-zygisk.md",
+        "troubleshooting.md"
+      ],
+      "sha256": "e74310e59bbf90c2cbf5ea7e02233d4fb506ead38abe4a90d07f285c610cd414"
+    },
+    {
+      "path": "daemon/src/main/kotlin/org/matrix/vector/daemon/data/FileSystem.kt",
+      "blob_sha": "215e3f6b9ff64af8c36dcd0b78b446896a629d22",
+      "source_url": "https://github.com/JingMatrix/Vector/blob/7afa2b83a37c53403fb06b95045e5875344dd52c/daemon/src/main/kotlin/org/matrix/vector/daemon/data/FileSystem.kt",
+      "references": [
+        "quick-start.md",
+        "native-zygisk.md",
+        "troubleshooting.md"
+      ],
+      "sha256": "346e51045c314f59dadc96560f8a3bca64c656d404d1bdc21b20be62ec9f3f28"
+    },
+    {
+      "path": "xposed/src/main/kotlin/org/matrix/vector/impl/core/VectorModuleManager.kt",
+      "blob_sha": "ae03bf278a6d8bc52b490c5bd64f23e8acccd22b",
+      "source_url": "https://github.com/JingMatrix/Vector/blob/7afa2b83a37c53403fb06b95045e5875344dd52c/xposed/src/main/kotlin/org/matrix/vector/impl/core/VectorModuleManager.kt",
+      "references": [
+        "quick-start.md",
+        "lifecycle-hooks.md",
+        "native-zygisk.md",
+        "troubleshooting.md"
+      ],
+      "sha256": "f5b2b0f213ae8870a0d62c5ffd0e34e67b18c55aae5e19e748084a4bd274aed0"
+    },
+    {
+      "path": "xposed/src/main/kotlin/org/matrix/vector/impl/hookers/LoadedApkHookers.kt",
+      "blob_sha": "24760e350be6451bd46db7caaf48485861558151",
+      "source_url": "https://github.com/JingMatrix/Vector/blob/7afa2b83a37c53403fb06b95045e5875344dd52c/xposed/src/main/kotlin/org/matrix/vector/impl/hookers/LoadedApkHookers.kt",
+      "references": [
+        "lifecycle-hooks.md",
+        "troubleshooting.md"
+      ],
+      "sha256": "01d03d38ff4cd812ea33200caac1e4cc329b9696d16fb396fb473b56c0dbcd87"
+    },
+    {
+      "path": "xposed/src/main/kotlin/org/matrix/vector/impl/utils/VectorModuleClassLoader.kt",
+      "blob_sha": "7b93af393226e7bc614efca1239b8e5e12f7aaa1",
+      "source_url": "https://github.com/JingMatrix/Vector/blob/7afa2b83a37c53403fb06b95045e5875344dd52c/xposed/src/main/kotlin/org/matrix/vector/impl/utils/VectorModuleClassLoader.kt",
+      "references": [
+        "reflection-dexkit.md",
+        "troubleshooting.md"
+      ],
+      "sha256": "9da1733e2f4a1c1436f8a02d45b0b2f52ff6ab47ae78d5e635e4520d8ea094f6"
+    }
+  ]
+}

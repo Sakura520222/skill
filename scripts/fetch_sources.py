@@ -51,6 +51,11 @@ def fetch_sources(manifest: dict, output: Path, ref: str | None = None) -> dict:
     if repository not in {
         "AstrBotDevs/AstrBot",
         "compose-miuix-ui/miuix",
+        "JingMatrix/Vector",
+        "libxposed/api",
+        "libxposed/example",
+        "libxposed/service",
+        "LuckyPray/DexKit",
         "NapNeko/NapCatDocs",
         "NapNeko/NapCatQQ",
     }:

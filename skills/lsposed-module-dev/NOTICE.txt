@@ -1,0 +1,36 @@
+LSPosed Module Development Skill
+https://github.com/sakura520222/skill
+
+This independent community skill provides condensed, reorganized and adapted
+guidance and a minimal example project for developing Android Xposed modules
+with the modern libxposed API and service interfaces. It is not an official
+libxposed, LSPosed, Vector or DexKit product.
+
+Upstream API, Service and Example sources:
+- https://github.com/libxposed/api (Apache-2.0; see LICENSE-APACHE-2.0.txt)
+- https://github.com/libxposed/service (Apache-2.0; see LICENSE-APACHE-2.0.txt)
+- https://github.com/libxposed/example (Apache-2.0; see LICENSE-APACHE-2.0.txt)
+Copyright: libxposed contributors. Original authors retain their rights.
+
+Obfuscation-resilient Dex analysis guidance:
+- https://github.com/LuckyPray/DexKit
+Copyright: LuckyPray contributors.
+Documentation and client API are licensed under Apache-2.0 (see
+LICENSE-APACHE-2.0.txt); DexKit Core/ C++ code is licensed under LGPL-3.0 and
+is not bundled in this skill.
+
+Framework implementation consulted (not bundled):
+- https://github.com/JingMatrix/Vector (GPL-3.0)
+Consulted only to verify module loading, API 101/102 enforcement,
+native_init.list ABI and system_server native staging behavior. No upstream
+GPL-3.0 implementation code is copied or relicensed here.
+
+Modifications dated 2026-12-03: task-based modern libxposed guidance covering
+module metadata, interceptor-chain hooks, hot reload, DexKit integration,
+libxposed service IPC, native_init hooks, troubleshooting, a minimal Gradle
+example project and pinned provenance manifests.
+
+This adapted skill is distributed under AGPL-3.0-or-later; see LICENSE.txt.
+Original authors retain their rights. No warranty is provided.
+Exact upstream commits, source paths and Git blob hashes are recorded in
+references/sources.json and references/sources-*.json.

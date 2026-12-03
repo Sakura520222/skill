@@ -1,0 +1,4 @@
+interface:
+  display_name: "LSPosed 模块开发"
+  short_description: "基于现代 libxposed API 开发和调试 LSPosed 模块，覆盖 Hook、Service 与 Native"
+  default_prompt: "使用 $lsposed-module-dev，基于现代 libxposed API 实现并验证这个 LSPosed 模块需求。"
