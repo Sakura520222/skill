@@ -13,23 +13,17 @@
 | `miuix-guidance` | 接入、使用、迁移和调试 Compose / KMP 的 Miuix UI | [SKILL.md](skills/miuix-guidance/SKILL.md) |
 | `napcat-api-dev`（历史快照） | 查阅旧版 NapCat API、OneBot 对接、NapCat 插件与 WebUI | [SKILL.md](skills/napcat-api-dev/SKILL.md) |
 
-当前收录上述技能。仓库可继续加入开发、工具使用及其他工作流相关技能。
+## 安装
 
-## 一键安装全部技能
+需要 **Node.js >=22.20**、npm/npx 和 Git。下列命令通过 [Vercel Skills CLI](https://github.com/vercel-labs/skills) 安装到用户级共享目录 `~/.agents/skills/`，其中 `~` 是当前用户目录。
 
-需要 **Node.js >=22.20**、npm/npx 和 Git。一条命令安装仓库内所有技能（用户级）：
+### 安装全部技能
 
 ```bash
-npx --yes skills add sakura520222/skill --skill '*' --agent claude-code codex --global --yes
+npx --yes skills add sakura520222/skill --skill '*' --agent universal --global --yes
 ```
 
-技能本体默认安装到 `~/.agents/skills/<技能名>/`（Codex 直接读取此目录）；其他智能体（如 Claude Code 的 `~/.claude/skills/<技能名>/`）通过软链指向该目录，更新一处即可全部生效。不要加 `--copy`，否则会改为各自复制一份。Windows 上由安装器创建目录链接，失败时自动回退为复制。
-
-接入更多智能体时，在 `--agent` 后追加其名称即可；也可用 `--agent '*'` 安装到所有已支持的智能体，名称见 [Skills CLI 支持的 Agent](https://github.com/vercel-labs/skills/blob/main/docs/agents.md)。
-
-后续新增的技能，重新执行同一条命令即可同步。
-
-## 一键安装到 Claude Code 和 Codex（按技能选择）
+### 按名称安装
 
 先查看可安装的技能：
 
@@ -40,27 +34,10 @@ npx --yes skills add sakura520222/skill --list
 按名称安装所需技能，以下以 `astrbot-plugin-dev` 为例；安装其他技能时，将 `--skill` 后的名称替换为技能目录中的对应名称：
 
 ```bash
-npx --yes skills add sakura520222/skill --skill astrbot-plugin-dev --agent claude-code codex --global --copy --yes
+npx --yes skills add sakura520222/skill --skill astrbot-plugin-dev --agent universal --global --yes
 ```
 
-一条命令为两个客户端安装用户级技能。`--copy` 使用复制模式，Windows 无需开启符号链接权限。安装器是 [Vercel Skills CLI](https://github.com/vercel-labs/skills)，技能内容直接从本 GitHub 仓库取得，无需单独发布 npm 包。
-
-Skills CLI 的默认安装位置（`<技能名>` 对应所选技能）：
-
-| 客户端 | 用户级（`--global`） | 项目级（省略 `--global`） |
-| --- | --- | --- |
-| Claude Code | `~/.claude/skills/<技能名>/` | `.claude/skills/<技能名>/` |
-| Codex | `~/.agents/skills/<技能名>/` | `.agents/skills/<技能名>/` |
-
-`~` 指当前用户目录；具体路径遵循安装器与客户端的配置。规则参考 [Skills CLI 支持的 Agent](https://github.com/vercel-labs/skills/blob/main/docs/agents.md)、[Claude Code Skills](https://code.claude.com/docs/en/skills) 和 [Codex Skills](https://learn.chatgpt.com/docs/build-skills)。
-
-仅为当前项目安装两个客户端：
-
-```bash
-npx --yes skills add sakura520222/skill --skill astrbot-plugin-dev --agent claude-code codex --copy --yes
-```
-
-只装一个客户端时，`--agent` 后保留 `claude-code` 或 `codex`。
+`--agent universal` 只使用共享目录。需要接入其他智能体时，可自行将 `universal` 换成所选客户端的标识。 [Skills CLI 支持的智能体及安装路径](https://github.com/vercel-labs/skills/blob/main/docs/agents.md)
 
 ## 使用
 
@@ -103,10 +80,10 @@ Beta 2 指南覆盖交互视图 API 迁移、Agent 追加输入行为、异步�
 
 RC 3 指南覆盖两个旧图标模块迁移到 `miuix-icons-symbol`、可变字重、渐进模糊和主题切换时的展开转场。稳定版 `0.9.4` 的依赖选择仍可查阅，Android Blur 要求 API 33。
 
-安装到两个客户端：
+安装命令：
 
 ```bash
-npx --yes skills add sakura520222/skill --skill miuix-guidance --agent claude-code codex --global --copy --yes
+npx --yes skills add sakura520222/skill --skill miuix-guidance --agent universal --global --yes
 ```
 
 在本仓库尚未推送新技能时，先在仓库根目录把上述来源改为 `.`，即可从本地安装。
@@ -131,10 +108,10 @@ Claude Code 可使用 `/miuix-guidance`。入口见 [SKILL.md](skills/miuix-guid
 - `XposedServiceHelper`、Direct Boot 安全规范、`RemotePreferences`、`RemoteFile`、动态 Scope 与热重载触发。
 - `native_init.list`、`NativeAPIEntries`、`JNI_OnLoad`、`system_server` native staging 与 Zygisk 边界。
 
-安装到两个客户端：
+安装命令：
 
 ```bash
-npx --yes skills add sakura520222/skill --skill lsposed-module-dev --agent claude-code codex --global --copy --yes
+npx --yes skills add sakura520222/skill --skill lsposed-module-dev --agent universal --global --yes
 ```
 
 调用示例：
@@ -159,7 +136,7 @@ Claude Code 可使用 `/lsposed-module-dev`。入口见 [SKILL.md](skills/lspose
 npx --yes skills update astrbot-plugin-dev --global --yes
 ```
 
-卸载两个客户端中的指定技能（用户级）：
+卸载指定技能（用户级）：
 
 ```bash
 npx --yes skills remove astrbot-plugin-dev --global --yes
