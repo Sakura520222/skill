@@ -1,0 +1,328 @@
+{
+  "snapshot_date": "2026-12-05",
+  "repository": "suqi8/coui",
+  "commit": "b279caa210000b00ff011fe935cf3808d5147853",
+  "upstream_version_field": "2.1.0",
+  "release_verified": true,
+  "license": "Apache-2.0",
+  "requested_url": "https://suqi8.github.io/coui/",
+  "sources": [
+    {
+      "path": "README.md",
+      "blob_sha": "80eb37bf10225559750ed506a52733c2e1dc6c20",
+      "source_url": "https://github.com/suqi8/coui/blob/b279caa210000b00ff011fe935cf3808d5147853/README.md",
+      "references": [
+        "setup.md"
+      ],
+      "sha256": "4d705517283de7847963dc370b4b7d705ed8fa46ce6d90a649ccc1e5c53dffa9"
+    },
+    {
+      "path": "build-plugins/src/main/kotlin/BuildConfig.kt",
+      "blob_sha": "f143a0ab7a7c6baa167370afb2cc26f2418fcaec",
+      "source_url": "https://github.com/suqi8/coui/blob/b279caa210000b00ff011fe935cf3808d5147853/build-plugins/src/main/kotlin/BuildConfig.kt",
+      "references": [
+        "setup.md"
+      ],
+      "sha256": "371ac916edab2902ed7d75149a318f76f662423f7759d08a1c5a5b966264d1cf"
+    },
+    {
+      "path": "gradle/libs.versions.toml",
+      "blob_sha": "42fbf1e06c278a77c44f71f76b1194a04e82cc5e",
+      "source_url": "https://github.com/suqi8/coui/blob/b279caa210000b00ff011fe935cf3808d5147853/gradle/libs.versions.toml",
+      "references": [
+        "setup.md"
+      ],
+      "sha256": "78d6b9fe038d602965a14fb2459f60eae6ce7803c314c17b8193e18fc998a66e"
+    },
+    {
+      "path": "docs/zh_CN/guide/getting-started.md",
+      "blob_sha": "35c1ac115e4d66cbcd26ba797dd9390cabd860d4",
+      "source_url": "https://github.com/suqi8/coui/blob/b279caa210000b00ff011fe935cf3808d5147853/docs/zh_CN/guide/getting-started.md",
+      "references": [
+        "setup.md"
+      ],
+      "sha256": "f6b6915f606f9f61fddf7005d6a7912039fde6d96d47af7f04942c69b8a02d91"
+    },
+    {
+      "path": "docs/zh_CN/guide/multiplatform.md",
+      "blob_sha": "9d969108bcc1fedc52596ec5dc12ecbaeac77335",
+      "source_url": "https://github.com/suqi8/coui/blob/b279caa210000b00ff011fe935cf3808d5147853/docs/zh_CN/guide/multiplatform.md",
+      "references": [
+        "setup.md"
+      ],
+      "sha256": "09c6d1a541f18bee2c1313364714376f28e9e17565a29b47e1ffe78de739965a"
+    },
+    {
+      "path": "coui-ui/build.gradle.kts",
+      "blob_sha": "c2cfa243d6db2b4b73bba091cb40586c3ef426b3",
+      "source_url": "https://github.com/suqi8/coui/blob/b279caa210000b00ff011fe935cf3808d5147853/coui-ui/build.gradle.kts",
+      "references": [
+        "setup.md"
+      ],
+      "sha256": "abd5f13186e04b209014be9d2b7409df436c0cfec6731e1a42d7b33cb784846a"
+    },
+    {
+      "path": "coui-blur/build.gradle.kts",
+      "blob_sha": "96ae5ab719fd6320144bb34ed2c73bd924917bbc",
+      "source_url": "https://github.com/suqi8/coui/blob/b279caa210000b00ff011fe935cf3808d5147853/coui-blur/build.gradle.kts",
+      "references": [
+        "setup.md"
+      ],
+      "sha256": "a7b3a7df777999309c59fddd7de3147eadbda5b6dd71522b9c82b345a1942808"
+    },
+    {
+      "path": "coui-shader/build.gradle.kts",
+      "blob_sha": "cde93026ed641594cd3ad9fd7612ceece8e60024",
+      "source_url": "https://github.com/suqi8/coui/blob/b279caa210000b00ff011fe935cf3808d5147853/coui-shader/build.gradle.kts",
+      "references": [
+        "setup.md"
+      ],
+      "sha256": "6388bf08a95cb5bdc5b623f99708703f886452f03800e914ea53f7dca707edbe"
+    },
+    {
+      "path": "coui-navigation3-ui/build.gradle.kts",
+      "blob_sha": "3b0d1678ae985f63e1639b9e791cc2dbe1fd1bc9",
+      "source_url": "https://github.com/suqi8/coui/blob/b279caa210000b00ff011fe935cf3808d5147853/coui-navigation3-ui/build.gradle.kts",
+      "references": [
+        "setup.md",
+        "advanced.md"
+      ],
+      "sha256": "6f32a94234af7937b9b63d4b6945926a0010f3149900f6aa74999539091afa49"
+    },
+    {
+      "path": "coui-nav/build.gradle.kts",
+      "blob_sha": "0f728afb4853afb22078bff8ed8f48addef449c7",
+      "source_url": "https://github.com/suqi8/coui/blob/b279caa210000b00ff011fe935cf3808d5147853/coui-nav/build.gradle.kts",
+      "references": [
+        "setup.md"
+      ],
+      "sha256": "4e51388bb79290544f3d6cb72897cc3de22d9971e5c40b9afbf565a2710366f0"
+    },
+    {
+      "path": "coui-preference/build.gradle.kts",
+      "blob_sha": "74fc12f0d72bc00458d478193d79ba864c6f5b76",
+      "source_url": "https://github.com/suqi8/coui/blob/b279caa210000b00ff011fe935cf3808d5147853/coui-preference/build.gradle.kts",
+      "references": [
+        "setup.md"
+      ],
+      "sha256": "b4323701fd62f5db1eb25e1b16ae48fba2d7e3c77abf980af29d0ff7ba2a2150"
+    },
+    {
+      "path": "coui-icons/build.gradle.kts",
+      "blob_sha": "23915ea439f1016658b9d3c439667692dbf3a958",
+      "source_url": "https://github.com/suqi8/coui/blob/b279caa210000b00ff011fe935cf3808d5147853/coui-icons/build.gradle.kts",
+      "references": [
+        "setup.md"
+      ],
+      "sha256": "f9689593221acee7ad052225113de95c16d5bbc0100625d0cd48ad1912d4a0b5"
+    },
+    {
+      "path": "coui-squircle/build.gradle.kts",
+      "blob_sha": "e0fd9a4814d8dede1d76cdf8719c887141e85517",
+      "source_url": "https://github.com/suqi8/coui/blob/b279caa210000b00ff011fe935cf3808d5147853/coui-squircle/build.gradle.kts",
+      "references": [
+        "setup.md"
+      ],
+      "sha256": "85a68122cb79b46de090a9368af224e9dc4a8955410fdb2c55978b14774ee78a"
+    },
+    {
+      "path": "docs/zh_CN/guide/theme.md",
+      "blob_sha": "137dffb5cd7a6cd391214bba0d44a49dff131ddf",
+      "source_url": "https://github.com/suqi8/coui/blob/b279caa210000b00ff011fe935cf3808d5147853/docs/zh_CN/guide/theme.md",
+      "references": [
+        "ui-patterns.md"
+      ],
+      "sha256": "7c15b7c7c4929af89dfb86ddd6fc85ab4c0f8c2cdd48c95045a3c06bf0cdcd12"
+    },
+    {
+      "path": "docs/zh_CN/guide/colors.md",
+      "blob_sha": "9bf9dc9c3851a8781ebbce1626287c1f27086a2a",
+      "source_url": "https://github.com/suqi8/coui/blob/b279caa210000b00ff011fe935cf3808d5147853/docs/zh_CN/guide/colors.md",
+      "references": [
+        "ui-patterns.md"
+      ],
+      "sha256": "858dd9ebe19a841a84642cd5a9625f7f853788e3bb903027277c0beb0c66f6e3"
+    },
+    {
+      "path": "docs/zh_CN/components/topappbar.md",
+      "blob_sha": "25d7058736107ceea56d7bd1c066b112674ca5f2",
+      "source_url": "https://github.com/suqi8/coui/blob/b279caa210000b00ff011fe935cf3808d5147853/docs/zh_CN/components/topappbar.md",
+      "references": [
+        "ui-patterns.md"
+      ],
+      "sha256": "f79f6cc12b4dc44c0de1c0d0012cfbbe3bb666c668274a5f9a2fdf3c3dc63763"
+    },
+    {
+      "path": "docs/zh_CN/components/cardlistgroup.md",
+      "blob_sha": "799d044beb41a25302ce04f61400589514e893eb",
+      "source_url": "https://github.com/suqi8/coui/blob/b279caa210000b00ff011fe935cf3808d5147853/docs/zh_CN/components/cardlistgroup.md",
+      "references": [
+        "ui-patterns.md"
+      ],
+      "sha256": "76860798b0ca8e8cc4f91cb735ae0fa1305a49c4776f566c75fed3b80daa056c"
+    },
+    {
+      "path": ".claude/skills/coui-app/references/pitfalls.md",
+      "blob_sha": "a8758c76b25ae9536fa44caa632f631cd5cb4827",
+      "source_url": "https://github.com/suqi8/coui/blob/b279caa210000b00ff011fe935cf3808d5147853/.claude/skills/coui-app/references/pitfalls.md",
+      "references": [
+        "ui-patterns.md",
+        "migration.md"
+      ],
+      "sha256": "ac3d2147919f86205988c3b69ce6eb9241ab0e828ae7ac57476da516ebd5056e"
+    },
+    {
+      "path": "coui-ui/src/commonMain/kotlin/io/github/suqi8/coui/kmp/basic/Scaffold.kt",
+      "blob_sha": "50f9852652e87c4fdf5ccc842199fce8a7e20fbd",
+      "source_url": "https://github.com/suqi8/coui/blob/b279caa210000b00ff011fe935cf3808d5147853/coui-ui/src/commonMain/kotlin/io/github/suqi8/coui/kmp/basic/Scaffold.kt",
+      "references": [
+        "ui-patterns.md"
+      ],
+      "sha256": "50d790bf239b1505837154d6fc9f9182549ccd2e7314273da1d348dd5d65dfa4"
+    },
+    {
+      "path": "coui-ui/src/commonMain/kotlin/io/github/suqi8/coui/kmp/basic/TopAppBar.kt",
+      "blob_sha": "ef193c9d75d82c7e7b3354199227a85118707f1f",
+      "source_url": "https://github.com/suqi8/coui/blob/b279caa210000b00ff011fe935cf3808d5147853/coui-ui/src/commonMain/kotlin/io/github/suqi8/coui/kmp/basic/TopAppBar.kt",
+      "references": [
+        "ui-patterns.md"
+      ],
+      "sha256": "e7d3580b48f93f62a31309658c60057d50d33aec50eb5e934f1cbe1424621a41"
+    },
+    {
+      "path": "coui-ui/src/commonMain/kotlin/io/github/suqi8/coui/kmp/basic/Card.kt",
+      "blob_sha": "e66843fe705b714b74d4f09e439a94794471bd7d",
+      "source_url": "https://github.com/suqi8/coui/blob/b279caa210000b00ff011fe935cf3808d5147853/coui-ui/src/commonMain/kotlin/io/github/suqi8/coui/kmp/basic/Card.kt",
+      "references": [
+        "ui-patterns.md"
+      ],
+      "sha256": "cd5101b99f110b2d01990f04898ed6fffa619a1b97e71e876dc462f2e56173ad"
+    },
+    {
+      "path": "coui-ui/src/commonMain/kotlin/io/github/suqi8/coui/kmp/overlay/OverlayDialog.kt",
+      "blob_sha": "e74017fdd7677adf16de32d1b54ea08f9f1922d7",
+      "source_url": "https://github.com/suqi8/coui/blob/b279caa210000b00ff011fe935cf3808d5147853/coui-ui/src/commonMain/kotlin/io/github/suqi8/coui/kmp/overlay/OverlayDialog.kt",
+      "references": [
+        "ui-patterns.md"
+      ],
+      "sha256": "37899067d65853897697ada26ee93aadd8f042724fbefb626a7da86ce340b589"
+    },
+    {
+      "path": "coui-ui/src/commonMain/kotlin/io/github/suqi8/coui/kmp/layout/DialogButtonBar.kt",
+      "blob_sha": "4a0b4caf6ef254fabe51eb858300d9217f601598",
+      "source_url": "https://github.com/suqi8/coui/blob/b279caa210000b00ff011fe935cf3808d5147853/coui-ui/src/commonMain/kotlin/io/github/suqi8/coui/kmp/layout/DialogButtonBar.kt",
+      "references": [
+        "ui-patterns.md"
+      ],
+      "sha256": "ba8da92234e38a31ec980d48877944458a7384e22131c5759719fa38f31b4ce1"
+    },
+    {
+      "path": "coui-ui/src/commonMain/kotlin/io/github/suqi8/coui/kmp/theme/COUITheme.kt",
+      "blob_sha": "d4caa723e9ab47d66e3e0955666680ab7bb227c0",
+      "source_url": "https://github.com/suqi8/coui/blob/b279caa210000b00ff011fe935cf3808d5147853/coui-ui/src/commonMain/kotlin/io/github/suqi8/coui/kmp/theme/COUITheme.kt",
+      "references": [
+        "ui-patterns.md"
+      ],
+      "sha256": "090d46010e617bc9b2f602f17a5a4bb0aee8fe4790e49afe4bdc37788313042c"
+    },
+    {
+      "path": "coui-ui/src/commonMain/kotlin/io/github/suqi8/coui/kmp/theme/ThemeController.kt",
+      "blob_sha": "d14e895a3301c63a138a74c52545d3d4160f5852",
+      "source_url": "https://github.com/suqi8/coui/blob/b279caa210000b00ff011fe935cf3808d5147853/coui-ui/src/commonMain/kotlin/io/github/suqi8/coui/kmp/theme/ThemeController.kt",
+      "references": [
+        "ui-patterns.md"
+      ],
+      "sha256": "2a45108c459177f3cfa605e62be03d5aeb56a6a54b071f6c11dc93ad04bdd262"
+    },
+    {
+      "path": "coui-preference/src/commonMain/kotlin/io/github/suqi8/coui/kmp/preference/SwitchPreference.kt",
+      "blob_sha": "aa3d5c8c0ea5b6c81475a245c8e79bba4f32a704",
+      "source_url": "https://github.com/suqi8/coui/blob/b279caa210000b00ff011fe935cf3808d5147853/coui-preference/src/commonMain/kotlin/io/github/suqi8/coui/kmp/preference/SwitchPreference.kt",
+      "references": [
+        "ui-patterns.md"
+      ],
+      "sha256": "d1902fac4e29c2fb53d047b506d57906dd2240df3c00816a2fbda55a36d32cb5"
+    },
+    {
+      "path": "docs/zh_CN/guide/blur.md",
+      "blob_sha": "1160bad991fdf0dddc33e58a0a5ecbd16f08da91",
+      "source_url": "https://github.com/suqi8/coui/blob/b279caa210000b00ff011fe935cf3808d5147853/docs/zh_CN/guide/blur.md",
+      "references": [
+        "advanced.md"
+      ],
+      "sha256": "872a664eea0fc7c08c2d2406a7812a46a9b70054a53bee0b6daf989d753952d0"
+    },
+    {
+      "path": "docs/zh_CN/guide/icons.md",
+      "blob_sha": "283c5075de625c58e359b1d5eeea7b31bf0d4bdf",
+      "source_url": "https://github.com/suqi8/coui/blob/b279caa210000b00ff011fe935cf3808d5147853/docs/zh_CN/guide/icons.md",
+      "references": [
+        "advanced.md"
+      ],
+      "sha256": "6b6073a9d4157d06a4a426f7d04704aed463380cd7f1580e30c5095235071a1b"
+    },
+    {
+      "path": "docs/zh_CN/guide/squircle.md",
+      "blob_sha": "61eb7d90c01a99d4f018a8a4dec0fd4122f80478",
+      "source_url": "https://github.com/suqi8/coui/blob/b279caa210000b00ff011fe935cf3808d5147853/docs/zh_CN/guide/squircle.md",
+      "references": [
+        "advanced.md"
+      ],
+      "sha256": "e19b9e3a3d796bca5a284fa93898e77d12277dac9f0e9403dbc1a6ade548fb16"
+    },
+    {
+      "path": "docs/zh_CN/guide/coui-nav.md",
+      "blob_sha": "0a1f1828896f1e59abd379b61ccd01b9e5c2c050",
+      "source_url": "https://github.com/suqi8/coui/blob/b279caa210000b00ff011fe935cf3808d5147853/docs/zh_CN/guide/coui-nav.md",
+      "references": [
+        "advanced.md"
+      ],
+      "sha256": "f5e74eaf02fc9ad9c965da9505cb3641b8a1d820df518cd1aad821bffb27e338"
+    },
+    {
+      "path": "coui-navigation3-ui/src/commonMain/kotlin/androidx/navigation3/ui/NavDisplay.kt",
+      "blob_sha": "bf232218884f79488e70c3440df8928a97223e7d",
+      "source_url": "https://github.com/suqi8/coui/blob/b279caa210000b00ff011fe935cf3808d5147853/coui-navigation3-ui/src/commonMain/kotlin/androidx/navigation3/ui/NavDisplay.kt",
+      "references": [
+        "advanced.md"
+      ],
+      "sha256": "9a4bef4306ae117e1271a8a02691ac07e4cab7d899379468e0d42fd870c5d8c1"
+    },
+    {
+      "path": "coui-ui/src/commonMain/kotlin/io/github/suqi8/coui/kmp/effect/MaterialBackdrop.kt",
+      "blob_sha": "3b05372f1fb4f315ddbe82552ba1f6563ea654d8",
+      "source_url": "https://github.com/suqi8/coui/blob/b279caa210000b00ff011fe935cf3808d5147853/coui-ui/src/commonMain/kotlin/io/github/suqi8/coui/kmp/effect/MaterialBackdrop.kt",
+      "references": [
+        "advanced.md"
+      ],
+      "sha256": "9a85716d469eb20ccd746aee14e2143e3cd4cbc9c1c5396fe03886bbd2df3e2f"
+    },
+    {
+      "path": ".claude/skills/coui-app/references/scaffold.md",
+      "blob_sha": "61764a0b758bd46c44e0b8f210b831d6d528771b",
+      "source_url": "https://github.com/suqi8/coui/blob/b279caa210000b00ff011fe935cf3808d5147853/.claude/skills/coui-app/references/scaffold.md",
+      "references": [
+        "advanced.md"
+      ],
+      "sha256": "9f78b0cf779ac98a02549520fbd117c1eeeaa3d26413965936049c52ad78c37a"
+    },
+    {
+      "path": "docs/zh_CN/guide/migration.md",
+      "blob_sha": "7f29fafdbd3345aa76d89e2ac39367b4917d1102",
+      "source_url": "https://github.com/suqi8/coui/blob/b279caa210000b00ff011fe935cf3808d5147853/docs/zh_CN/guide/migration.md",
+      "references": [
+        "migration.md"
+      ],
+      "sha256": "1cd20916d08ff773b65014678682c706230d7c428ac2c98ed976653dd646b2a6"
+    },
+    {
+      "path": "docs/zh_CN/guide/upgrading.md",
+      "blob_sha": "0b703847f776549e3f035ed8ab878337eed40392",
+      "source_url": "https://github.com/suqi8/coui/blob/b279caa210000b00ff011fe935cf3808d5147853/docs/zh_CN/guide/upgrading.md",
+      "references": [
+        "migration.md"
+      ],
+      "sha256": "77e9a853a2b88041dbbe546c67eaaf18fa9f739ba09ab2d245eb4c73793a414a"
+    }
+  ]
+}

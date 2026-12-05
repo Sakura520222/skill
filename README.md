@@ -9,7 +9,9 @@
 | 技能 | 用途 | 入口 |
 | --- | --- | --- |
 | `astrbot-plugin-dev` | 开发、修改和调试 AstrBot Python 插件 | [SKILL.md](skills/astrbot-plugin-dev/SKILL.md) |
+| `coui-guidance` | 接入和迁移 Compose / KMP 的 COUI，开发设置页、弹层和导航 | [SKILL.md](skills/coui-guidance/SKILL.md) |
 | `lsposed-module-dev` | 开发、改造和调试基于现代 `libxposed` API 的 LSPosed 模块 | [SKILL.md](skills/lsposed-module-dev/SKILL.md) |
+| `material3-expressive` | 接入与迁移 Android Compose 的 Material 3 Expressive，开发主题、动效和组件 | [SKILL.md](skills/material3-expressive/SKILL.md) |
 | `miuix-guidance` | 接入、使用、迁移和调试 Compose / KMP 的 Miuix UI | [SKILL.md](skills/miuix-guidance/SKILL.md) |
 | `napcat-api-dev`（历史快照） | 查阅旧版 NapCat API、OneBot 对接、NapCat 插件与 WebUI | [SKILL.md](skills/napcat-api-dev/SKILL.md) |
 
@@ -73,6 +75,30 @@ Beta 2 指南覆盖交互视图 API 迁移、Agent 追加输入行为、异步�
 - 文转图、平台专用接口及插件发布。
 
 入口见 [SKILL.md](skills/astrbot-plugin-dev/SKILL.md)。资料包含 API 的版本边界、官方来源和运行验证要求；技能不会安装 AstrBot 本体或模型服务。
+
+## coui-guidance
+
+COUI 开发指南覆盖 Compose / KMP 依赖接入、主题、设置页、弹层、导航、模糊效果，以及从 Miuix 或旧版 COUI 迁移。技能 **1.0.0** 以已发布的 COUI `2.1.0` 为基线，附有设置页示例和可校验的来源清单。 [COUI 发布说明](https://github.com/suqi8/coui/releases/tag/v2.1.0) · [官方文档](https://suqi8.github.io/coui/) · [来源与版本](skills/coui-guidance/references/sources.md)
+
+在仓库根目录从本地安装：
+
+```bash
+npx --yes skills add . --skill coui-guidance --agent universal --global --yes
+```
+
+在 Codex 中可以输入「使用 `$coui-guidance`，给现有 COUI 项目添加支持深色模式的通知设置页」。Claude Code 可使用 `/coui-guidance`。 [技能入口](skills/coui-guidance/SKILL.md)
+
+## material3-expressive
+
+面向 Android Jetpack Compose 的 Material 3 Expressive 开发指南，涵盖 BOM 和 SDK 兼容、动态配色、排版与动效、Expressive 组件、自适应布局及迁移。技能 **1.0.0** 以已发布的 AndroidX Material 3 `1.5.0` 为基线，附有同步状态页示例。 [官方发布说明](https://developer.android.com/jetpack/androidx/releases/compose-material3) · [来源与版本](skills/material3-expressive/references/sources.md)
+
+在仓库根目录从本地安装：
+
+```bash
+npx --yes skills add . --skill material3-expressive --agent universal --global --yes
+```
+
+在 Codex 中可以输入「使用 `$material3-expressive`，把现有同步状态页迁移到 Material 3 Expressive，保留主题和同步逻辑」。Claude Code 可使用 `/material3-expressive`。 [技能入口](skills/material3-expressive/SKILL.md)
 
 ## miuix-guidance
 
@@ -147,8 +173,8 @@ npx --yes skills remove astrbot-plugin-dev --global --yes
 更新或卸载本仓库的全部技能时，显式列出技能名，只处理本仓库的技能，不影响 `~/.agents/skills/` 中的其他技能：
 
 ```bash
-npx --yes skills update astrbot-plugin-dev lsposed-module-dev miuix-guidance napcat-api-dev --global --yes
-npx --yes skills remove astrbot-plugin-dev lsposed-module-dev miuix-guidance napcat-api-dev --global --yes
+npx --yes skills update astrbot-plugin-dev coui-guidance lsposed-module-dev material3-expressive miuix-guidance napcat-api-dev --global --yes
+npx --yes skills remove astrbot-plugin-dev coui-guidance lsposed-module-dev material3-expressive miuix-guidance napcat-api-dev --global --yes
 ```
 
 不带 `--agent` 的 `remove` 会同时清理 `~/.agents/skills/` 中的技能本体和各智能体的软链；不要使用 `update` 不带名称或 `remove --all`，它们会作用于所有已安装的技能。仓库新增技能后，把新名称追加到命令中。
@@ -176,7 +202,7 @@ tests/             # 维护工具的测试
 
 ## 源码维护与分发包
 
-维护脚本保留 `astrbot-plugin-dev` 为默认目标，也支持显式选择技能。CI 在 Windows 和 Linux 分别校验、安装及打包四个技能；Python 示例会做语法检查，Kotlin 示例仍需在实际消费项目中编译验证，LSPosed 示例工程已在离线 Android SDK 环境完成 Gradle 编译与 Lint 检查（真机注入需在 Root/Zygisk 设备验证）。NapCat 技能的资料校验不代表完成真实 QQ 收发验证。
+维护脚本保留 `astrbot-plugin-dev` 为默认目标，也支持显式选择技能。CI 在 Windows 和 Linux 分别校验、安装及打包六个技能。Python 示例会做语法检查，Kotlin 示例的验证情况见各技能的来源说明。LSPosed 示例工程已在离线 Android SDK 环境完成 Gradle 编译与 Lint 检查（真机注入需在 Root/Zygisk 设备验证）。NapCat 技能的资料校验不代表完成真实 QQ 收发验证。
 
 ```bash
 python -m pip install -r requirements-dev.txt
@@ -186,6 +212,22 @@ ruff format --check scripts tests skills/astrbot-plugin-dev/assets
 python -m unittest discover -s tests -v
 python scripts/build.py
 python scripts/smoke_install.py
+```
+
+校验和打包 COUI 技能：
+
+```bash
+python scripts/validate_skill.py skills/coui-guidance
+python scripts/build.py --skill skills/coui-guidance --output dist/coui-guidance
+python scripts/smoke_install.py --skill skills/coui-guidance
+```
+
+校验和打包 Material 3 Expressive 技能：
+
+```bash
+python scripts/validate_skill.py skills/material3-expressive
+python scripts/build.py --skill skills/material3-expressive --output dist/material3-expressive
+python scripts/smoke_install.py --skill skills/material3-expressive
 ```
 
 校验和打包 Miuix 技能：
@@ -223,6 +265,10 @@ python scripts/smoke_install.py --skill skills/napcat-api-dev
 本仓库采用 **AGPL-3.0-or-later**，许可正文见 [LICENSE](LICENSE)。各技能引用或改写第三方资料时须保留原有来源归属和许可声明。
 
 `astrbot-plugin-dev` 保留 AstrBot 原文及示例的来源归属，改写说明见 [NOTICE.txt](skills/astrbot-plugin-dev/NOTICE.txt)。这是社区整理的独立技能。
+
+`coui-guidance` 保留 COUI 的 Apache-2.0 来源归属和许可正文，改写说明见 [NOTICE.txt](skills/coui-guidance/NOTICE.txt)。
+
+`material3-expressive` 保留 AndroidX Compose Material 3 的 Apache-2.0 来源归属和许可正文，说明见 [NOTICE.txt](skills/material3-expressive/NOTICE.txt)。
 
 `miuix-guidance` 保留 Miuix 的 Apache-2.0 来源归属和许可正文，改写说明见 [NOTICE.txt](skills/miuix-guidance/NOTICE.txt)。重新整理的技能遵循本仓库许可，不包含上游字体或图标二进制。
 

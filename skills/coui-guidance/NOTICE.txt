@@ -1,0 +1,15 @@
+COUI Development Guide
+https://github.com/sakura520222/skill
+
+This community skill summarizes and adapts documentation from suqi8/coui
+and uses its published Kotlin APIs as references for original examples.
+COUI is based on Miuix by YuKongA and the compose-miuix-ui contributors.
+Copyright (c) 2024-2026 compose-coui-ui and the respective contributors.
+Upstream license: Apache-2.0. See LICENSE-APACHE-2.0.txt.
+Upstream: https://github.com/suqi8/coui
+Upstream documentation: https://suqi8.github.io/coui/
+
+Adaptation dated 2026-12-05: reorganized guidance for dependency selection,
+app UI, migrations and troubleshooting, with a settings page example and
+an immutable source manifest. The adaptations are offered under
+AGPL-3.0-or-later. See LICENSE.txt.

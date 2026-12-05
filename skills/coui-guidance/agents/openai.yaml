@@ -1,0 +1,4 @@
+interface:
+  display_name: "COUI 开发指南"
+  short_description: "为 Compose 项目接入和迁移 COUI，开发主题、设置页、弹层及导航"
+  default_prompt: "使用 $coui-guidance，根据项目的 COUI 版本实现当前界面需求，并验证受影响的平台。"

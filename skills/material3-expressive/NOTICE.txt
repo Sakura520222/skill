@@ -1,0 +1,17 @@
+Material 3 Expressive Development Guide
+https://github.com/sakura520222/skill
+
+This community skill summarizes Android Developers documentation and uses
+published AndroidX Compose Material 3 Kotlin APIs as references for original
+examples. The upstream source code is copyright The Android Open Source
+Project and its contributors, under the Apache License, Version 2.0.
+See LICENSE-APACHE-2.0.txt.
+
+Android Developers release documentation:
+https://developer.android.com/jetpack/androidx/releases/compose-material3
+AndroidX source: https://android.googlesource.com/platform/frameworks/support/
+GitHub mirror: https://github.com/androidx/androidx
+
+Adaptation dated 2026-12-05: dependency and SDK guidance, API migration notes,
+theming and component guidance, and a new Android Compose example.
+The adaptations are offered under AGPL-3.0-or-later. See LICENSE.txt.

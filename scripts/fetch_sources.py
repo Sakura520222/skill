@@ -49,6 +49,7 @@ def fetch_sources(manifest: dict, output: Path, ref: str | None = None) -> dict:
         raise ValueError(f"Output must be a new or empty directory: {output}")
     repository = manifest["repository"]
     if repository not in {
+        "androidx/androidx",
         "AstrBotDevs/AstrBot",
         "compose-miuix-ui/miuix",
         "JingMatrix/Vector",
@@ -58,6 +59,7 @@ def fetch_sources(manifest: dict, output: Path, ref: str | None = None) -> dict:
         "LuckyPray/DexKit",
         "NapNeko/NapCatDocs",
         "NapNeko/NapCatQQ",
+        "suqi8/coui",
     }:
         raise ValueError("This fetcher only retrieves recorded official repositories")
     commit = ref or manifest["commit"]

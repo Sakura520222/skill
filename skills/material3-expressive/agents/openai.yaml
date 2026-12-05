@@ -1,0 +1,4 @@
+interface:
+  display_name: "Material 3 Expressive 开发指南"
+  short_description: "为 Android Compose 接入 Material 3 Expressive，处理主题、动效和组件迁移"
+  default_prompt: "使用 $material3-expressive，根据项目的 AndroidX Material 3 版本实现本次界面需求，并验证兼容性。"
