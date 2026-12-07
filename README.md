@@ -10,6 +10,7 @@
 | --- | --- | --- |
 | `astrbot-plugin-dev` | 开发、修改和调试 AstrBot Python 插件 | [SKILL.md](skills/astrbot-plugin-dev/SKILL.md) |
 | `coui-guidance` | 接入和迁移 Compose / KMP 的 COUI，开发设置页、弹层和导航 | [SKILL.md](skills/coui-guidance/SKILL.md) |
+| `liquid-glass-ui` | 接入和使用 React 19 / Tailwind CSS v4 的 Liquid Glass UI WebGL2 组件与动效 | [SKILL.md](skills/liquid-glass-ui/SKILL.md) |
 | `lsposed-module-dev` | 开发、改造和调试基于现代 `libxposed` API 的 LSPosed 模块 | [SKILL.md](skills/lsposed-module-dev/SKILL.md) |
 | `material3-expressive` | 接入与迁移 Android Compose 的 Material 3 Expressive，开发主题、动效和组件 | [SKILL.md](skills/material3-expressive/SKILL.md) |
 | `miuix-guidance` | 接入、使用、迁移和调试 Compose / KMP 的 Miuix UI | [SKILL.md](skills/miuix-guidance/SKILL.md) |
@@ -87,6 +88,18 @@ npx --yes skills add . --skill coui-guidance --agent universal --global --yes
 ```
 
 在 Codex 中可以输入「使用 `$coui-guidance`，给现有 COUI 项目添加支持深色模式的通知设置页」。Claude Code 可使用 `/coui-guidance`。 [技能入口](skills/coui-guidance/SKILL.md)
+
+## liquid-glass-ui
+
+Liquid Glass UI 开发指南面向 React 19 与 Tailwind CSS v4 项目，涵盖 19 个玻璃组件与底层原语（`GlassButton`、`GlassTabs`、`GlassInput`、`GlassSearch`、`GlassDialog`、`GlassAccordion`、`GlassToaster`、`RangeSlider`/`Switch`/`Checkbox`、`sweepPage`、`GlassLayer`）的 Registry 安装、导入路径分离、光学定制、`dom-snapshot` 限制及排查。技能 **1.0.0** 以固定于 `6dedc5d` 的上游 `3.1.5` 为基线，附带可校验的来源清单。 [固定源码](https://github.com/bilalgursen/liquid-glass/tree/6dedc5d0e7f54b04740bf250d82dab23f9f0a72e) · [官方文档](https://liquidglass.onemorethink.dev/docs) · [来源与版本](skills/liquid-glass-ui/references/sources.md)
+
+在仓库根目录从本地安装：
+
+```bash
+npx --yes skills add . --skill liquid-glass-ui --agent universal --global --yes
+```
+
+在 Codex 中可以输入「使用 `$liquid-glass-ui`，为当前 React 19 与 Tailwind CSS v4 应用接入 `GlassButton`、`GlassInput` 与 `GlassDialog` 并核对清晰的暗色背景对比度」。Claude Code 可使用 `/liquid-glass-ui`。 [技能入口](skills/liquid-glass-ui/SKILL.md)
 
 ## material3-expressive
 
@@ -173,8 +186,8 @@ npx --yes skills remove astrbot-plugin-dev --global --yes
 更新或卸载本仓库的全部技能时，显式列出技能名，只处理本仓库的技能，不影响 `~/.agents/skills/` 中的其他技能：
 
 ```bash
-npx --yes skills update astrbot-plugin-dev coui-guidance lsposed-module-dev material3-expressive miuix-guidance napcat-api-dev --global --yes
-npx --yes skills remove astrbot-plugin-dev coui-guidance lsposed-module-dev material3-expressive miuix-guidance napcat-api-dev --global --yes
+npx --yes skills update astrbot-plugin-dev coui-guidance liquid-glass-ui lsposed-module-dev material3-expressive miuix-guidance napcat-api-dev --global --yes
+npx --yes skills remove astrbot-plugin-dev coui-guidance liquid-glass-ui lsposed-module-dev material3-expressive miuix-guidance napcat-api-dev --global --yes
 ```
 
 不带 `--agent` 的 `remove` 会同时清理 `~/.agents/skills/` 中的技能本体和各智能体的软链；不要使用 `update` 不带名称或 `remove --all`，它们会作用于所有已安装的技能。仓库新增技能后，把新名称追加到命令中。
@@ -202,7 +215,7 @@ tests/             # 维护工具的测试
 
 ## 源码维护与分发包
 
-维护脚本保留 `astrbot-plugin-dev` 为默认目标，也支持显式选择技能。CI 在 Windows 和 Linux 分别校验、安装及打包六个技能。Python 示例会做语法检查，Kotlin 示例的验证情况见各技能的来源说明。LSPosed 示例工程已在离线 Android SDK 环境完成 Gradle 编译与 Lint 检查（真机注入需在 Root/Zygisk 设备验证）。NapCat 技能的资料校验不代表完成真实 QQ 收发验证。
+维护脚本保留 `astrbot-plugin-dev` 为默认目标，也支持显式选择技能。CI 在 Windows 和 Linux 分别校验、安装及打包七个技能。Python 示例会做语法检查，Kotlin 示例的验证情况见各技能的来源说明。LSPosed 示例工程已在离线 Android SDK 环境完成 Gradle 编译与 Lint 检查（真机注入需在 Root/Zygisk 设备验证）。NapCat 技能的资料校验不代表完成真实 QQ 收发验证。Liquid Glass UI 技能的资料与导出核对基于固定提交源码与官方站点注册表，未在独立样本应用中执行浏览端 WebGL2 回归。
 
 ```bash
 python -m pip install -r requirements-dev.txt
@@ -220,6 +233,14 @@ python scripts/smoke_install.py
 python scripts/validate_skill.py skills/coui-guidance
 python scripts/build.py --skill skills/coui-guidance --output dist/coui-guidance
 python scripts/smoke_install.py --skill skills/coui-guidance
+```
+
+校验和打包 Liquid Glass UI 技能：
+
+```bash
+python scripts/validate_skill.py skills/liquid-glass-ui
+python scripts/build.py --skill skills/liquid-glass-ui --output dist/liquid-glass-ui
+python scripts/smoke_install.py --skill skills/liquid-glass-ui
 ```
 
 校验和打包 Material 3 Expressive 技能：
@@ -267,6 +288,8 @@ python scripts/smoke_install.py --skill skills/napcat-api-dev
 `astrbot-plugin-dev` 保留 AstrBot 原文及示例的来源归属，改写说明见 [NOTICE.txt](skills/astrbot-plugin-dev/NOTICE.txt)。这是社区整理的独立技能。
 
 `coui-guidance` 保留 COUI 的 Apache-2.0 来源归属和许可正文，改写说明见 [NOTICE.txt](skills/coui-guidance/NOTICE.txt)。
+
+`liquid-glass-ui` 保留 `bilalgursen/liquid-glass`（及其内嵌 Distortion Waves 归属）的 MIT 来源归属和许可正文（见 [LICENSE-MIT.txt](skills/liquid-glass-ui/LICENSE-MIT.txt)），说明见 [NOTICE.txt](skills/liquid-glass-ui/NOTICE.txt)。
 
 `material3-expressive` 保留 AndroidX Compose Material 3 的 Apache-2.0 来源归属和许可正文，说明见 [NOTICE.txt](skills/material3-expressive/NOTICE.txt)。
 

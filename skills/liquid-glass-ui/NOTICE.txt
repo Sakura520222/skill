@@ -1,0 +1,19 @@
+Liquid Glass UI Development Guide
+https://github.com/sakura520222/skill
+
+This community skill summarizes and adapts documentation and source patterns
+from bilalgursen/liquid-glass for React 19 and Tailwind CSS v4 applications.
+Copyright (c) 2026 Bilal Abdullah Gürşen
+Upstream license: MIT. See LICENSE-MIT.txt.
+Upstream: https://github.com/bilalgursen/liquid-glass
+Upstream documentation: https://liquidglass.onemorethink.dev/docs
+
+Upstream files src/components/liquid-glass/glass-wave-model.ts and
+src/components/liquid-glass/glass-wave-renderer.ts incorporate Distortion Waves
+0.1.0 by Jakub Antalik (https://libraries.dev/waves), copyright (c) 2026
+Jakub Antalik, under the MIT License.
+
+Adaptation dated 2026-12-07: Chinese guidance covering setup, registry
+selection, component APIs and import paths, low-level glass primitives, layout
+discipline, and troubleshooting, backed by an immutable source manifest.
+The adaptations are offered under AGPL-3.0-or-later. See LICENSE.txt.

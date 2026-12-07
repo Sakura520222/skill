@@ -137,6 +137,39 @@ class DistributionTests(unittest.TestCase):
                         + "/README.md",
                     )
 
+    def test_liquid_glass_distribution_is_complete_and_reproducible(self):
+        skill = ROOT / "skills/liquid-glass-ui"
+        self.assertEqual(validate(skill)["name"], "liquid-glass-ui")
+        content = archive_bytes(skill)
+        self.assertEqual(content, archive_bytes(skill))
+        with zipfile.ZipFile(io.BytesIO(content)) as archive:
+            self.assertIsNone(archive.testzip())
+            expected = {
+                "liquid-glass-ui/" + path.relative_to(skill).as_posix()
+                for path in skill.rglob("*")
+                if path.is_file()
+            }
+            self.assertEqual(set(archive.namelist()), expected)
+
+    def test_liquid_glass_sources_use_the_recorded_repository(self):
+        data = b"# Liquid Glass source\n"
+        manifest = {
+            "repository": "bilalgursen/liquid-glass",
+            "commit": "a" * 40,
+            "sources": [{"path": "README.md", "blob_sha": blob_sha(data)}],
+        }
+        with tempfile.TemporaryDirectory(
+            prefix="liquid-glass-source-test-"
+        ) as directory:
+            with patch("fetch_sources.download", return_value=data) as fetch:
+                fetch_sources(manifest, Path(directory) / "sources")
+            self.assertEqual(
+                fetch.call_args.args[0],
+                "https://raw.githubusercontent.com/bilalgursen/liquid-glass/"
+                + "a" * 40
+                + "/README.md",
+            )
+
     def test_miuix_distribution_is_complete_and_reproducible(self):
         skill = ROOT / "skills/miuix-guidance"
         self.assertEqual(validate(skill)["name"], "miuix-guidance")
