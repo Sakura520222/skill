@@ -1,8 +1,8 @@
 # 来源与快照维护
 
-本技能 **1.7.0** 于 **2026-12-03** 核对 AstrBot 官方插件开发文档与实现。文档站和代码仓库的发布时间有差异，可直接查固定提交的 Markdown。 [官方文档入口](https://docs.astrbot.app/dev/star/plugin-new.html)
+本技能 **1.8.0** 于 **2026-12-08** 核对 AstrBot 官方插件开发文档与实现。文档站和代码仓库的发布时间有差异，可直接查固定提交的 Markdown。 [官方文档入口](https://docs.astrbot.app/dev/star/plugin-new.html)
 
-来源清单固定到 `AstrBotDevs/AstrBot` 的 `master@1d437343`。该提交的项目版本为 `4.30.2`，Python 要求为 **>=3.12**。发布基线 `v4.30.2` 指向 `f58fa287`。使用同一版本字符串的安装包或容器时，按实际提交判断接口。 [固定快照](https://github.com/AstrBotDevs/AstrBot/commit/1d4373430fe6e7eefb8033485f6df511c048dbc8) · [发布基线](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.2)
+来源清单固定到 `AstrBotDevs/AstrBot` 的 `master@a98b7b81`。该提交的项目版本为 `4.30.3`，Python 要求为 **>=3.12**。发布基线 `v4.30.3` 指向 `4942cf36c7f00f369486e58caff35780250d9b9f`。使用同一版本字符串的安装包或容器时，按实际提交判断接口。 [固定快照](https://github.com/AstrBotDevs/AstrBot/commit/a98b7b811fd066dc292e68a012320bc621a943b2) · [发布基线](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.3)
 
 | 上游版本 | 插件能力 |
 | --- | --- |
@@ -13,8 +13,12 @@
 | [v4.30.0](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.0) | 稳定版发布，包含 Beta 系列全部能力：插件详情 `contributors`/`links`、更新 Changelog 预览、MCP 工具命名空间、隔离对话的 `session_id`/`unified_msg_origin` 改写说明、视图声明接受纯字符串条目、`update_conversation_title`/`update_conversation_persona_id` 成为弃用包装、提供商健康检查快速失败并遵循 `request_max_retries`、知识库向量库资源复用 |
 | [v4.30.2](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.2) | 加载失败的插件保留在已安装页并可原地修复更新，安装、上传和更新目录前校验 `astrbot_version` 兼容性，更新后重载失败会报错，Telegram 轮询恢复、仪表盘 JWT 校验收紧、Provider 错误脱敏 bearer token、QQ 官方群唤醒修复 |
 | [`master@1d437343`](https://github.com/AstrBotDevs/AstrBot/commit/1d4373430fe6e7eefb8033485f6df511c048dbc8) | QQ 官方群聊发送支持 @全体（`allow_at_everyone`），群 `AT_MESSAGE_CREATE` 事件在平台未带内联标记时补发机器人 `At` 组件 |
+| [v4.30.3](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.3) | QQ 官方群聊 / 频道 @全体修复、侧栏标题说明、跨会话工具管理员约束与配置保存保护 |
+| [`master@a98b7b81`](https://github.com/AstrBotDevs/AstrBot/commit/a98b7b811fd066dc292e68a012320bc621a943b2) | waiter `start_wait` / `close`、依赖导入保护、补充模型选择器、Skill 专页与元数据整理；不等同发布标签 |
 
 ## 覆盖
+
+本轮逐文件比对原清单 46 项，其中 15 项变化；新增 AI / Skill 专页来源。补充必填元数据、模型选择器、侧栏标题回退与 waiter 清理边界；实现中还修复依赖导入保护、对话消息序列化和空思考段处理。`v4.30.3` 已修复 QQ 官方 @全体，跨会话 `send_message_to_user` 始终要求管理员权限；模型参数入口移至高级设置，OpenAI Responses 自定义参数须使用 `max_output_tokens`。发布行为与随后主分支接口分开标注，未运行 AstrBot 实例回归。
 
 官方 AI 指南已拆分为模型、工具、Agent、对话和人格。原可视化视图入口已拆分为独立页面、消息组件、工作台、共享 Bridge 和 Web API。清单记录新旧入口、公开模块与实现路径，便于核对兼容性。
 

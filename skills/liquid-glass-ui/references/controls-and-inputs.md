@@ -185,3 +185,34 @@ import { GlassInput, GlassInputError } from '@/components/liquid-glass/glass-inp
 | `material` / `tint` / `blur` / `tempo` | `'clear'` / `0.74` / `3.5` / 跟随全局 | 同 `GlassLayer`；支持 `optics` 覆盖 |
 
 - 若要缩短打开/收回速度，设 `tempo="quick"` 会自动切到预设常量 `SEARCH_QUICK`（打开 row 250ms、关闭 200ms），标准模式采用 `SEARCH`。
+
+## GlassDateReel（Spin）
+
+`3.2.0` 新增，使用 `@/components/liquid-glass/glass-date-reel` 子路径，不从根 `index.ts` 导入。适合近期预约、提醒或稍后发送等大致已知的日期 / 时间；生日、遥远日期或需要按周历定位时，应选文本日期框或日历。
+
+```tsx
+import { GlassDateReel } from '@/components/liquid-glass/glass-date-reel'
+
+<GlassDateReel
+  aria-label="提醒时间"
+  mode="datetime"
+  defaultValue="2026-12-10T09:00"
+  minuteStep={5}
+  locale="zh-CN"
+  hourCycle={24}
+/>
+```
+
+| Prop | 类型 / 默认 | 说明 |
+| --- | --- | --- |
+| `mode` | `'datetime' \| 'date' \| 'time'` / `'datetime'` | 日期与时间、仅日期、仅时间 |
+| `value` / `defaultValue` | `string \| null` | 对应 ISO 值 `2026-12-10T09:00`、`2026-12-10`、`09:00`，不是 `Date` 对象 |
+| `onValueChange` | UI SDK Date Input 回调 | 滚轮落定或键盘修改后触发，不在每帧滚动时提交 |
+| `min` / `max` / `unavailable` | ISO 字符串 / DateMatchers | 值边界；`unavailable` 仅日期模式；服务端仍需校验业务可用性 |
+| `minuteStep` | `1 \| 5 \| 10 \| 15 \| 30` / `1` | 分钟间隔 |
+| `locale` / `hourCycle` | `string` / `12 \| 24` | 默认跟随页面语言的顺序与时钟格式；12 小时制才显示 AM/PM |
+| `controller` | `setValue` / `getValue` | 日期用 `@ui-sdk/react/date-input` 的 `createDateInputController()`；`mode="time"` 用 `@ui-sdk/react/time-input` 的 `createTimeInputController()` |
+| `intro` | `boolean` / `true` | 首次展示的滚轮入场；减弱动效时直接到目标值并淡入 |
+| `name` / `form` / `required` / `disabled` / `readOnly` | 表单属性 | `name` 对应提交的 ISO 字符串；用 Field label、`aria-label` 或 `aria-labelledby` 命名 |
+
+Tab 在分段间移动，方向键、Page Up/Down、Home/End 和数字编辑当前段。触摸操作不会强制弹出键盘。`3.2.3` 修复了 iPhone 滚动时系统选区黑块，以及不刷新页面切换 `<html lang>` 后月份 / 时钟不更新的问题；验证区域切换时值保留、边界、只读、键盘与减弱动效。不要将没有时区的字符串自动当作 UTC；按消费项目业务明确时区与存储转换。

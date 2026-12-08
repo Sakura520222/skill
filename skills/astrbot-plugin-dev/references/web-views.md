@@ -6,6 +6,8 @@
 
 简单设置优先 `_conf_schema.json`。独立页面入口是 `views/<view_name>/index.html`，兼容旧的 `pages/`。只扫描一级子目录的 `index.html`。支持新版视图声明的版本可在 `metadata.yaml` 填 `views`，条目可以是仅含视图名的字符串或完整声明，默认 `target` 为 `plugin_page`，未声明的目录仍可自动发现。
 
+侧栏标题优先使用视图本地化标题，其次用 `views[].title`，都没有时显示视图目录名。`display_name` 是插件本身的展示名，不能代替视图标题。配置翻译时按当前语言、`zh-CN`、`en-US` 查找；参见 [国际化](i18n.md)。
+
 后端在构造函数注册带插件名前缀的路由：
 
 ```python

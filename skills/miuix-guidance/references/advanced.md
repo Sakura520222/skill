@@ -35,6 +35,8 @@ fun SearchSymbol() {
 
 接入只收 `Painter` 的 API 时，用 `rememberSymbolPainter(MiuixIcons.Symbol.Search, weight = 420f)`。需要 `ImageVector` 时调用 `MiuixIcons.Symbol.Search.toImageVector(weight = SymbolWeights.Regular)`。两个函数都从 `top.yukonga.miuix.kmp.symbol` 导入。交互图标提供有意义的 `contentDescription`，装饰图标可传 `null`。 [RC 3 图标系统](https://github.com/compose-miuix-ui/miuix/blob/02da384033196e9e26cf1e2c663634e848383c5a/docs/zh_CN/guide/icons.md)
 
+RC 5 移除了重复的 `AddWithCircleBottom`，圆圈加号使用 `AddCircle` 并更新 import。官方图标页已改为可按名称或别名搜索的交互式浏览器，支持字重预览和复制导入；图标名仍须按项目实际依赖核对。
+
 ## 导航
 
 使用 Miuix 组件并不要求引入 `miuix-nav`。保留现有 Navigation / Decompose / 自建路由，除非用户需要 Miuix 导航或特定转场能力。
@@ -86,6 +88,8 @@ RC 3 将渐进模糊裁剪到可见范围，并回收离屏的背景效果分块
 RC 4 修正背景模糊的采样边界与残留内边距，并让玻璃着色器与裁剪后的背景纹理对齐；浅色和深色背景的按压、悬停、焦点反馈强度分别取默认值。排查旧版本的模糊偏移或反馈观感问题时，先对齐该版本再观察。 [RC 4 发布说明](https://github.com/compose-miuix-ui/miuix/releases/tag/v0.9.5-rc04)
 
 来源：[模糊、玻璃与材质指南](https://github.com/compose-miuix-ui/miuix/tree/02da384033196e9e26cf1e2c663634e848383c5a/docs/zh_CN/guide) · [Glass 组件](https://github.com/compose-miuix-ui/miuix/tree/02da384033196e9e26cf1e2c663634e848383c5a/docs/zh_CN/components/glass)。
+
+RC 5 的 `GlassTopAppBarDefaults.buttonFill()` 统一使用 `surfaceContainerHigh`，不再固定为浅色白色 / 深色 `#FF2C2C2C`。`GlassBottomSheet` 在不支持背景模糊的浅色或动态配色场景中，让内部 `GlassCard` 使用不透明背景改善层次。渐进标题模糊与宽屏对话框动效迁移见 [排障与迁移](troubleshooting.md)。
 
 ## 连续圆角
 

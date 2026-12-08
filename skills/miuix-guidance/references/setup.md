@@ -1,6 +1,6 @@
 # 接入与版本选择
 
-本页以 `0.9.5-rc04` 发布构件为参考，来源与复核方法见 [sources.md](sources.md)。
+本页以 `0.9.5-rc05` 发布构件为参考，来源与复核方法见 [sources.md](sources.md)。
 
 ## 依赖位置
 
@@ -30,6 +30,8 @@ dependencies {
 
 第二项仅在需要 Preference 时添加。相关 Miuix 模块通常采用同一已发布版本。`0.9.5-rc04` 起，各模块的 iOS、macOS、js 和 wasmJs 构件打包进 Kotlin Archive（`.kar.xz`）随根坐标发布，`-iosarm64`、`-macosarm64`、`-js`、`-wasm-js` 等后缀坐标不再单独发布，KMP 一律使用无后缀坐标；Android AAR（`-android`）与 Desktop JAR（`-desktop`）仍单独发布。
 
+独立 Kotlin/JVM Desktop 项目使用 `miuix-ui-desktop`、`miuix-preference-desktop` 等 `-desktop` 坐标；这与 KMP 的 `desktopMain` 使用根坐标选择变体不同。不要将旧文档中的 Native / JS 单平台后缀照搬到 RC 5。
+
 ## 按需求选择模块
 
 | 需求 | 模块 | 约束 / 传递依赖 |
@@ -48,15 +50,15 @@ dependencies {
 
 ## Android Glass 与 Blur 的最低版本
 
-已发布的 `miuix-glass-android:0.9.5-rc04` 声明 API 24，传递依赖声明 API 33 的 `miuix-blur-android`。应用的 `minSdk` 为 24–32 时，正常合并清单依然会因 Blur 失败。Android API 31 起提供 RenderEffect，API 33 起提供 RuntimeShader，后者才是玻璃和纹理模糊所需能力。
+已发布的 `miuix-glass-android:0.9.5-rc05` 声明 API 24，传递依赖声明 API 33 的 `miuix-blur-android`。应用的 `minSdk` 为 24–32 时，正常合并清单依然会因 Blur 失败。Android API 31 起提供 RenderEffect，API 33 起提供 RuntimeShader，后者才是玻璃和纹理模糊所需能力。
 
 需要在 API 24–32 保留 Glass 组件的纯色回退时，上游文档给出在 app 清单的 `<uses-sdk>` 上添加 `tools:overrideLibrary="top.yukonga.miuix.kmp.blur"` 的做法（清单根节点声明 `xmlns:tools="http://schemas.android.com/tools"`）。这个做法只跳过该库的合并检查。避免在低 API 上直接调用 Blur 路径，并在实际最低 API 检查启动、纯色回退和受影响的组件。在 API 33+ 检查背景采样和模糊。若只需要常规 UI，可使用 `miuix-ui` 的不透明表面。
 
-来源：[Glass 文档](https://github.com/compose-miuix-ui/miuix/blob/02da384033196e9e26cf1e2c663634e848383c5a/docs/zh_CN/guide/glass.md) · [Glass Android 发布构件](https://central.sonatype.com/artifact/top.yukonga.miuix.kmp/miuix-glass-android/0.9.5-rc04) · [Blur Android 发布构件](https://central.sonatype.com/artifact/top.yukonga.miuix.kmp/miuix-blur-android/0.9.5-rc04)。
+来源：[Glass 文档](https://github.com/compose-miuix-ui/miuix/blob/a5e9370f2d553ff5c5c2c559df088a4312b0eced/docs/zh_CN/guide/glass.md) · [Glass Android 发布构件](https://central.sonatype.com/artifact/top.yukonga.miuix.kmp/miuix-glass-android/0.9.5-rc05) · [Blur Android 发布构件](https://central.sonatype.com/artifact/top.yukonga.miuix.kmp/miuix-blur-android/0.9.5-rc05)。
 
 ## 工具链兼容性
 
-该标签的 `BuildConfig.LIBRARY_VERSION` 为 `0.9.5`，发布坐标带 `-rc04`。上游使用 Kotlin `2.5.0` 和 Compose Multiplatform `1.13.0`。从 `rc03` 或更早版本升级时，移除 iOS/macOS/js/wasmJs 构件的后缀坐标并改用根坐标，对齐实际解析的 Compose 依赖，并重新编译受影响的目标。消费方的 compileSdk、JDK 和 Gradle 插件要求以实际构件元数据和编译结果为准。 [上游版本目录](https://github.com/compose-miuix-ui/miuix/blob/02da384033196e9e26cf1e2c663634e848383c5a/gradle/libs.versions.toml)
+该标签的 `BuildConfig.LIBRARY_VERSION` 为 `0.9.5`，发布坐标带 `-rc05`。上游使用 Kotlin `2.5.0` 和 Compose Multiplatform `1.13.0`。从 `rc03` 或更早版本升级时，移除 iOS/macOS/js/wasmJs 构件的后缀坐标并改用根坐标，对齐实际解析的 Compose 依赖，并重新编译受影响的目标。消费方的 compileSdk、JDK 和 Gradle 插件要求以实际构件元数据和编译结果为准。 [上游版本目录](https://github.com/compose-miuix-ui/miuix/blob/a5e9370f2d553ff5c5c2c559df088a4312b0eced/gradle/libs.versions.toml)
 
 版本不匹配时检查实际依赖解析、Kotlin 元数据 / Compose 编译器兼容性、模块发布目标和最低 SDK。先解决具体冲突，再做必要升级。离线时保留已知可用版本并说明不能确认新发布物。
 

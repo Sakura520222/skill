@@ -3,15 +3,15 @@ name: astrbot-plugin-dev
 description: 开发、修改和调试 AstrBot Python 插件（Star），处理消息指令、事件钩子、插件配置、LLM 工具、存储及 WebUI 视图，并准备插件发布。Use for AstrBot plugin development; 不用于普通机器人使用问答或独立的 NapCat/OneBot 服务开发。
 license: AGPL-3.0-or-later
 metadata:
-  version: "1.7.0"
-  documentation_snapshot: "2026-12-03"
+  version: "1.8.0"
+  documentation_snapshot: "2026-12-08"
 ---
 
 # AstrBot 插件开发
 
 根据用户目标，在已有插件中完成改动，或创建可被 AstrBot 加载的新插件。先确认项目的 AstrBot 版本、目标消息平台、已有代码和依赖；只读取本次功能涉及的参考文件。
 
-发布基线是 `v4.30.2`，资料另核对到 `master@1d437343`。隔离对话对 `session_id` / `unified_msg_origin` 的改写说明、失败插件的可见与修复、安装时的版本兼容校验属于 v4.30.x 系列；QQ 官方群聊发送支持 @全体 属于主分支快照。遇到同名版本的容器或开发构建，按实际提交确认这些能力。 [版本与来源](references/sources.md)
+发布基线是 `v4.30.3`，资料另核对到 `master@a98b7b81`。QQ 官方 `At(qq="all")` 的群聊与频道支持已进入发布版；跨会话 `send_message_to_user` 始终要求管理员权限。主分支新增 waiter 的立即注册与显式清理接口、补充模型选择器和侧栏标题回退说明，不应据版本字符串假定发布构件已包含这些变更。 [版本与来源](references/sources.md)
 
 ## 按任务选读
 

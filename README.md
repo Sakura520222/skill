@@ -60,9 +60,9 @@ Codex 中输入：
 
 ## astrbot-plugin-dev
 
-基于 AstrBot 官方插件开发文档，附带按需读取的参考资料、最小插件示例、固定来源提交和可复现打包工具。技能 **1.6.0** 的快照于 **2026-12-01** 核对，固定到 `master@e2d7806`。发布基线为 `v4.30.0-beta.2`。 [固定提交](https://github.com/AstrBotDevs/AstrBot/commit/e2d780627d3c425884415d40413d642f199df303)
+基于 AstrBot 官方插件开发文档，附带按需读取的参考资料、最小插件示例、固定来源提交和可复现打包工具。技能 **1.8.0** 的快照于 **2026-12-08** 核对，固定到 `master@a98b7b81`，发布基线为 `v4.30.3`。 [固定提交](https://github.com/AstrBotDevs/AstrBot/commit/a98b7b811fd066dc292e68a012320bc621a943b2)
 
-Beta 2 指南覆盖交互视图 API 迁移、Agent 追加输入行为、异步查询会话与系统语言。主分支快照补充贡献者与项目链接元数据、插件更新日志预览和 MCP 工具命名空间。 [Beta 2 发布说明](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.0-beta.2) · [来源与版本](skills/astrbot-plugin-dev/references/sources.md)
+本轮补充必填元数据、模型选择器、侧栏标题回退、插件 Skill 文档迁移及 waiter 立即注册 / 清理的主分支边界；发布版已包含 QQ 官方 @全体修复和跨会话工具管理员约束。 [发布说明](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.3) · [来源与版本](skills/astrbot-plugin-dev/references/sources.md)
 
 覆盖内容：
 
@@ -91,7 +91,7 @@ npx --yes skills add . --skill coui-guidance --agent universal --global --yes
 
 ## liquid-glass-ui
 
-Liquid Glass UI 开发指南面向 React 19 与 Tailwind CSS v4 项目，涵盖 19 个玻璃组件与底层原语（`GlassButton`、`GlassTabs`、`GlassInput`、`GlassSearch`、`GlassDialog`、`GlassAccordion`、`GlassToaster`、`RangeSlider`/`Switch`/`Checkbox`、`sweepPage`、`GlassLayer`）的 Registry 安装、导入路径分离、光学定制、`dom-snapshot` 限制及排查。技能 **1.0.0** 以固定于 `6dedc5d` 的上游 `3.1.5` 为基线，附带可校验的来源清单。 [固定源码](https://github.com/bilalgursen/liquid-glass/tree/6dedc5d0e7f54b04740bf250d82dab23f9f0a72e) · [官方文档](https://liquidglass.onemorethink.dev/docs) · [来源与版本](skills/liquid-glass-ui/references/sources.md)
+Liquid Glass UI 开发指南面向 React 19 与 Tailwind CSS v4 项目，涵盖 20 个组件 / 功能与底层原语的 Registry 安装、导入路径分离、光学定制、`dom-snapshot` 限制及排查。技能 **1.1.0** 固定于 `54339a38`，同步文档变更版 `3.2.4`，新增 `GlassDateReel`、固定 `shadcn@4.24.1` 并明确演示内容只作占位；`package.json` 仍为 `3.1.5`，不把文档号当作 npm 发布版。 [固定源码](https://github.com/bilalgursen/liquid-glass/tree/54339a38f2c8df4fd52243ece1e813cc4eeeaa86) · [官方文档](https://liquidglass.onemorethink.dev/docs) · [来源与版本](skills/liquid-glass-ui/references/sources.md)
 
 在仓库根目录从本地安装：
 
@@ -115,9 +115,9 @@ npx --yes skills add . --skill material3-expressive --agent universal --global -
 
 ## miuix-guidance
 
-提供 Miuix 的依赖选择、主题、设置页、弹层、导航、图标及模糊 / 玻璃 / 连续圆角指导。技能 **1.5.0** 的快照于 **2026-12-01** 核对，固定到已发布的 `0.9.5-rc03`。 [固定提交](https://github.com/compose-miuix-ui/miuix/commit/9620ddbad3d8d23e25eb3bfc314545ba7bad595e) · [RC 3 发布说明](https://github.com/compose-miuix-ui/miuix/releases/tag/v0.9.5-rc03)
+提供 Miuix 的依赖选择、主题、设置页、弹层、导航、图标及模糊 / 玻璃 / 连续圆角指导。技能 **1.7.0** 的快照于 **2026-12-08** 核对，固定到已发布的 `0.9.5-rc05`。 [固定提交](https://github.com/compose-miuix-ui/miuix/commit/a5e9370f2d553ff5c5c2c559df088a4312b0eced) · [RC 5 发布说明](https://github.com/compose-miuix-ui/miuix/releases/tag/v0.9.5-rc05)
 
-RC 3 指南覆盖两个旧图标模块迁移到 `miuix-icons-symbol`、可变字重、渐进模糊和主题切换时的展开转场。稳定版 `0.9.4` 的依赖选择仍可查阅，Android Blur 要求 API 33。
+RC 5 指南补充 `AddWithCircleBottom` 与渐进模糊常量移除、Monet 配色、玻璃弹层动效和独立 JVM 坐标说明，保留 RC 3 / RC 4 迁移边界。稳定版 `0.9.4` 的依赖选择仍可查阅，Android Blur 要求 API 33；设置页历史编译记录仍为 RC 4，本轮未重跑 Gradle。
 
 安装命令：
 
@@ -168,6 +168,8 @@ Claude Code 可使用 `/lsposed-module-dev`。入口见 [SKILL.md](skills/lspose
 本仓库保留 **1.0.0** 作为历史资料，供已有 NapCat 部署查阅旧接口。资料整理于 **2026-11-12**，记录 NapCatDocs `90399c46`、NapCatQQ `72912f29` 和 OpenAPI `4.18.42`。这些记录分别对应文档、实现和 API 定义，使用时以实际部署版本为准。部分固定来源链接已失效。 [技能入口](skills/napcat-api-dev/SKILL.md) · [快照来源](skills/napcat-api-dev/references/sources.md)
 
 ## 更新与卸载
+
+仓库上游核查范围、固定提交、差异与验证结果见 [2026-12-08 维护报告](UPSTREAM-MAINTENANCE.md)。该记录不修改用户级已安装技能。
 
 以 `astrbot-plugin-dev` 为例，更新已安装的技能（用户级）：
 

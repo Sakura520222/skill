@@ -11,6 +11,8 @@
 
 ## 更新参考资料
 
+2026-12-08 复查：`v2.1.0` 仍指向上述固定提交，Maven Central `coui-ui/maven-metadata.xml` 的最新发布仍为 `2.1.0`。默认开发分支 `coui17@2a6ac5478295fee5f086f66da18f5ef770dd430f` 在本清单 35 项来源中只有 `TopAppBar.kt` 变化：导航 / 操作按钮持有手势时禁止标题栏拖拽，避免争抢手势。这是未发布实现修复，不宣称 `2.1.0` 已包含；因此保留发布基线和原清单，不把整个指南改绑开发分支。 [开发源码](https://github.com/suqi8/coui/blob/2a6ac5478295fee5f086f66da18f5ef770dd430f/coui-ui/src/commonMain/kotlin/io/github/suqi8/coui/kmp/basic/TopAppBar.kt)
+
 在技能维护仓库根目录运行以下命令，将固定来源下载到新缓存目录并校验 Git blob：
 
 ```bash

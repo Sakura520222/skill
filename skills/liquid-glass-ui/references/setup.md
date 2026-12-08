@@ -1,6 +1,6 @@
 # 接入、依赖与主题变量
 
-> 对应上游版本：`bilalgursen/liquid-glass` `3.1.5`（提交 `6dedc5d0`）。
+> 固定于 `bilalgursen/liquid-glass` 提交 `54339a38`；文档变更版 `3.2.4`，`package.json` 仍为 `3.1.5`。
 
 ## 运行前提
 
@@ -15,12 +15,13 @@
 组件库没有单一的 `npm` 组件发布包，通过 `shadcn` CLI 从官方注册表拉取所需源文件，或直接复制上游 `src/components/liquid-glass/` 目录：
 
 ```bash
-# 全量安装（20 个清单中的整套组件与 index.ts）
-npx shadcn@latest add https://liquidglass.onemorethink.dev/r/liquid-glass.json
+# 全量安装（21 个清单中的整套组件与 index.ts）
+npx shadcn@4.24.1 add https://liquidglass.onemorethink.dev/r/liquid-glass.json
 
 # 按需安装单个或几个组件（示例）
-npx shadcn@latest add https://liquidglass.onemorethink.dev/r/button.json
-npx shadcn@latest add https://liquidglass.onemorethink.dev/r/input.json https://liquidglass.onemorethink.dev/r/dialog.json
+npx shadcn@4.24.1 add https://liquidglass.onemorethink.dev/r/button.json
+npx shadcn@4.24.1 add https://liquidglass.onemorethink.dev/r/input.json https://liquidglass.onemorethink.dev/r/dialog.json
+npx shadcn@4.24.1 add https://liquidglass.onemorethink.dev/r/date-reel.json
 ```
 
 > 使用中文文档页可通过官方路径 `https://liquidglass.onemorethink.dev/zh/docs` 访问，但注册表 JSON 与源码 URL 不分语言，统一位于 `https://liquidglass.onemorethink.dev/r/<id>.json`。
@@ -31,7 +32,7 @@ npx shadcn@latest add https://liquidglass.onemorethink.dev/r/input.json https://
 
 | Registry ID | 主要导出 | NPM 运行时依赖 | 会拉取的核心源文件（除组件自身外） |
 | --- | --- | --- | --- |
-| `liquid-glass` | 全部组件 + `index.ts` | `@ui-sdk/core`、`@ui-sdk/react` | 全部 36 个源码文件（含 `controls/`、`index.ts`） |
+| `liquid-glass` | 全部组件 + `index.ts` | `@ui-sdk/core`、`@ui-sdk/react` | 全部 37 个源码文件（含 `controls/`、`index.ts`） |
 | `action-button` | `GlassActionButton` | **无（零依赖）** | `glass-layer.tsx`、`engine.ts`、`dom-snapshot.ts`、`glass-gather.ts`、`glass-sweep.ts`、`glass-wave-*.ts` |
 | `badge` | `GlassBadge` | **无（零依赖）** | `glass-layer.tsx`、`engine.ts`、`dom-snapshot.ts` |
 | `slide-to-confirm` | `GlassSlideToConfirm` | **无（零依赖）** | `glass-layer.tsx`、`engine.ts`、`dom-snapshot.ts` |
@@ -52,8 +53,10 @@ npx shadcn@latest add https://liquidglass.onemorethink.dev/r/input.json https://
 | `dialog` | `GlassDialog*`、`createDialogController`、`createConfirm` 等 | `@ui-sdk/core`、`@ui-sdk/react` | `glass-button.tsx`、`glass-card.tsx`、`glass-layer.tsx`、`engine.ts`、`dom-snapshot.ts` |
 | `accordion` | `GlassAccordion*`、`createAccordionController` | `@ui-sdk/core`、`@ui-sdk/react` | `glass-button.tsx`、`glass-layer.tsx`、`engine.ts`、`dom-snapshot.ts` |
 | `toast` | `GlassToaster`、`GlassToast*`、`toast`、`createToaster` | `@ui-sdk/core`、`@ui-sdk/react` | `glass-button.tsx`、`glass-gather.ts`、`glass-layer.tsx`、`engine.ts`、`dom-snapshot.ts` |
+| `date-reel` | `GlassDateReel` | `@ui-sdk/core`、`@ui-sdk/react` | `engine.ts` |
 
 - 安装单项而非整套包时，不会创建 `index.ts`，请直接从具体文件名导入。
+- `shadcn` 固定为上游当前指南指定的 `4.24.1`；Registry URL 仍是可变入口，执行前审查内容，不自动覆盖消费项目已有文件。现场 Registry 通过网页工具可读，Python 直连返回 403；本技能的可复核接口依据为固定源码，而非宣称 CLI 安装实测成功。
 - 依赖锁表对应上游 `package.json` 的 `@ui-sdk/core@0.1.0-beta.13` 与 `@ui-sdk/react@0.1.0-beta.13`。若手工复制目录，执行 `npm install @ui-sdk/core@0.1.0-beta.13 @ui-sdk/react@0.1.0-beta.13` 即可对齐行为。
 
 ## 图标系统说明

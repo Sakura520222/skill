@@ -40,6 +40,10 @@ async def collect_name(self, event: AstrMessageEvent):
 
 waiter 回调使用 `await reply.send(...)`，不可 `yield`。是否继续由 `controller.keep()`/`stop()` 控制；普通 `return` 只退出本次回调，不等于结束等待会话。
 
+## 提前注册与清理（主分支快照）
+
+`master@a98b7b81` 的 `SessionWaiter` 新增同步 `start_wait(handler, timeout)`，立即注册并返回可等待的完成 Future；调用方必须在 `finally` 调用 `close()`，包括异步准备阶段抛错、取消或已超时的情况。`register_wait()` 仍负责等待及自动清理，普通插件优先使用上面的装饰器。需要先注册再进行异步准备以避免漏收消息时，按目标构建核对该内部接口；不要假定 `v4.30.3` 标签已提供它，也不要沿用已移除的私有 `_cleanup()`。
+
 ## 控制与隔离
 
 - `controller.keep(timeout=60, reset_timeout=True)` 从当前时刻重新计时，timeout 必须大于 0。

@@ -9,6 +9,8 @@ metadata:
 
 # NapCat API 与开发文档
 
+> 历史快照：2026-12-08 复查时，NapCatDocs 仓库不可访问，NapCatQQ 默认分支仅保留收尾 README，无法据此维护最新 API。下文只用于已有部署的历史接口查证；失效链接、旧 OpenAPI 和本地快照均不能证明当前支持情况，详见 [来源状态](references/sources.md)。
+
 按目标 NapCat 版本查证接口，再完成对接、开发或诊断。保持调用方现有框架与语言；外部 OneBot 客户端和运行在 NapCat 内的插件是不同部署方式，不为了调用 API 把应用改成插件。
 
 ## 定位任务与版本

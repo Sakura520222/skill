@@ -29,7 +29,7 @@
 - `file` 配置使用 `default: []` 和 `file_types` 扩展名列表。JSON 不能携带文档示例中的 `//` 注释。
 - `secret: true` 适用于字符串和字符串列表，只有 UI 遮罩效果，配置文件仍保存原值。不要打印整个配置或回显密钥。
 
-可公开使用的 `_special`：`select_provider`、`select_provider_tts`、`select_provider_stt`、`select_persona` 返回字符串；`select_knowledgebase` 为多选，应配 `type: list`、`default: []`。用户和会话选择器见下节。不要把核心内部的 provider_pool 等选项当成插件稳定接口。
+可公开使用的 `_special`：`select_provider`、`select_provider_tts`、`select_provider_stt`、`select_persona` 返回字符串；当前固定文档还列出 `select_provider_embedding`、`select_provider_rerank`、`select_provider_decision`，分别选择嵌入、重排序和判断提供商，保存提供商实例 ID。旧版先核对相应选择器支持情况。`select_knowledgebase` 为多选，应配 `type: list`、`default: []`。用户和会话选择器见下节。不要把核心内部的 provider_pool 等选项当成插件稳定接口。
 
 ### 用户和会话来源选择器
 

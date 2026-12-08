@@ -67,6 +67,7 @@ fun SettingsPage(
 
 - `ColorSchemeMode.System` 跟随系统；`Light` / `Dark` 固定明暗；`MonetSystem` / `MonetLight` / `MonetDark` 启用动态配色。
 - Monet 的 `keyColor` 可指定种子颜色；为空时走平台动态颜色实现。不要向非 Android 平台承诺 Android 壁纸取色行为。
+- RC 5 让 Android 系统调色板与自定义种子色共用同一套 Miuix 色彩角色，同时调整 `surfaceContainerHigh`、底部弹层与部分控件的默认颜色。既有定制颜色不要机械替换，分别回归两种取色来源的明暗对比。
 - 当前源码中 `ThemeController` 的配置属性是只读 `val`。用户切换模式或种子色时，用 `remember(mode, keyColor, ...) { ThemeController(...) }` 包含相关输入；不要写 `controller.colorSchemeMode = ...`，也不要无 key 地 remember 后期待输入自动刷新。
 - 使用 `MiuixTheme.colorScheme` 和 `MiuixTheme.textStyles`。自定义配色可由 `ThemeController(lightColors = ..., darkColors = ...)` 提供，或使用 `MiuixTheme(colors = ...)` 重载；直接 colors 重载的 `colorSchemeMode` 为 null。
 - Material 3 的 `MaterialTheme.colorScheme` 与 Miuix 的 `Colors` 不是可互换类型。逐项选择实际存在的颜色角色，不套用另一库的 token 名称。

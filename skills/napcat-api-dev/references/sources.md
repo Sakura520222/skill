@@ -12,6 +12,10 @@
 
 ## 官方入口
 
+### 2026-12-08 可访问性复查
+
+`git ls-remote https://github.com/NapNeko/NapCatDocs.git` 返回 `Repository not found`，无法重新验证原文档 blob；不能区分删除、私有化或未公开迁移，未找到可确认的新官方仓库。NapCatQQ HEAD 仍是 [`105f38e3ecb1428c147e0f9165f65f854233d988`](https://github.com/NapNeko/NapCatQQ/commit/105f38e3ecb1428c147e0f9165f65f854233d988)，其固定 README 只有 `Ending / 到这里告一段落。`，远端没有 tag。保留旧清单与历史版本日期，不把收尾提交写成 API 来源，不覆盖历史实现或猜测同步成功。以下入口仅为原始出处，可能已失效；镜像或新维护者必须另行核实官方身份与许可。
+
 - [用户指定的安装导航](https://napneko.github.io/guide/start-install)
 - [基础配置](https://napneko.github.io/config/basic)
 - [版本化 API](https://napneko.github.io/api/)

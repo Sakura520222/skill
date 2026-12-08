@@ -1,23 +1,23 @@
 ---
 name: liquid-glass-ui
-description: "接入与开发基于 WebGL2 的 Liquid Glass UI 组件（React 19 + Tailwind CSS v4）：安装 bilalgursen/liquid-glass 注册表条目、选型 19 个玻璃组件与 4 项底层原语（含 GlassButton、GlassActionButton、GlassTabs、GlassInput、GlassSearch、GlassDialog、GlassAccordion、GlassToaster、RangeSlider/Switch/Checkbox、sweepPage 与 GlassLayer/GlassPopup），并处理染色、清晰背景、布局间距、dom-snapshot 限制及故障排查。用于使用 Liquid Glass React 组件构建 Web 界面；不用于原生 SwiftUI/Android Compose（Compose 请用 coui-guidance 或 miuix-guidance）或重做自定义 WebGL 玻璃着色器。"
+description: "接入与开发基于 WebGL2 的 Liquid Glass UI 组件（React 19 + Tailwind CSS v4）：安装 bilalgursen/liquid-glass 注册表条目、选型 20 个组件与 4 项底层原语（含 GlassButton、GlassActionButton、GlassTabs、GlassInput、GlassSearch、GlassDateReel、GlassDialog、GlassAccordion、GlassToaster、RangeSlider/Switch/Checkbox、sweepPage 与 GlassLayer/GlassPopup），并处理染色、清晰背景、布局间距、dom-snapshot 限制及故障排查。用于使用 Liquid Glass React 组件构建 Web 界面；不用于原生 SwiftUI/Android Compose（Compose 请用 coui-guidance 或 miuix-guidance）或重做自定义 WebGL 玻璃着色器。"
 license: AGPL-3.0-or-later
 metadata:
   author: Sakura520222
-  version: "1.0.0"
-  upstream_version: "3.1.5"
-  upstream_commit: "6dedc5d0e7f54b04740bf250d82dab23f9f0a72e"
-  documentation_snapshot: "2026-12-07"
+  version: "1.1.0"
+  upstream_version: "3.2.4"
+  upstream_commit: "54339a38f2c8df4fd52243ece1e813cc4eeeaa86"
+  documentation_snapshot: "2026-12-08"
 ---
 
 # Liquid Glass UI 开发指南
 
-面向 React 19 与 Tailwind CSS v4 的 WebGL2 液体玻璃组件指南，基于上游 `bilalgursen/liquid-glass`（`3.1.5`）。组件以可拥有源码方式拷贝至项目的 `components/liquid-glass/` 目录（无中心化 npm 组件包），无障碍与交互行为内置于组件之中。
+面向 React 19 与 Tailwind CSS v4 的 WebGL2 液体玻璃组件指南，基于上游 `bilalgursen/liquid-glass` 的文档变更版 `3.2.4`（`package.json` 仍为 `3.1.5`，不是 npm 组件发布版）。组件以可拥有源码方式拷贝至项目的 `components/liquid-glass/` 目录，无障碍与交互行为内置于组件之中。
 
 ## 版本与接入前检查
 
 - **技术栈要求**：React 19、Tailwind CSS v4、TypeScript 路径别名 `@/`、`components/` 目录、`lucide/hugeicons` 或任意内联 SVG（组件文件均带 `'use client'`）。
-- **版本核对**：当前指南固定于上游 `3.1.5`（提交 `6dedc5d0`）；如目标项目已拷入组件，以项目中实际 `@/components/liquid-glass/` 导出为准。`RangeSlider`、`Switch`、`Checkbox` 自 `3.0.19` 起已重写为原生 WebGL2，`three` 不再是依赖；新增输入框 `GlassInput` 自 `3.1.0` 引入。
+- **版本核对**：当前指南固定于上游提交 `54339a38`，文档最新记录为 `3.2.4`；如目标项目已拷入组件，以项目中实际 `@/components/liquid-glass/` 导出为准。`controls/*` 已使用原生 WebGL2，不再依赖 `three`；`3.2.0` 新增 `GlassDateReel` 日期 / 时间滚轮。
 - **安装即定型**：不要修改拷入的 `components/liquid-glass/` 源码或内部弹簧/着色器常量；通过文档化 Props、Tailwind 工具类及 CSS 自定义属性定制外观与节奏。
 
 ## 组件选型速查表（一个动词对应一个组件）
@@ -43,6 +43,7 @@ metadata:
 | Rise | `GlassDialog` | `dialog` | `@/components/liquid-glass/glass-dialog` | 模态对话框与 `alert` 警告框，含声明式/命令式控制器 |
 | Expand / Part | `GlassAccordion` | `accordion` | `@/components/liquid-glass/glass-accordion` | `pills` 胶囊弹卡与 `tiles` 物理分裂瓦片手风琴 |
 | Arrive | `GlassToaster` / `toast` | `toast` | `@/components/liquid-glass/glass-toast` | 顶部/底部堆叠通知，支持 `gather` 牵引页面与展开清除 |
+| Spin | `GlassDateReel` | `date-reel` | `@/components/liquid-glass/glass-date-reel` | 日期 / 时间滚轮，ISO 字符串、区域格式、键盘与表单支持 |
 | Turn | `sweepPage` | `sweep` | `@/components/liquid-glass/glass-sweep` | 极光波浪全屏转场，`work.then(change)` 自动降级 |
 
 > **底层原语**：`GlassLayer`（含 `GlassOptics`）、`GlassLens`、`GlassPopup`（`useGlassPopup`）与 `gatherPage`/`leanPage` 见 [弹层、动效与底层原语](references/overlays-and-motion.md)。
@@ -51,13 +52,15 @@ metadata:
 
 | 任务类型 | 参考文档 | 涵盖内容 |
 | --- | --- | --- |
-| 安装与环境配置 | [接入、依赖与主题变量](references/setup.md) | Stack 要求、20 条 Registry 安装、UI SDK 依赖表、`IconName`、暗色与 CSS 变量 |
-| 按钮、表单与输入 | [交互控件、表单与输入组件](references/controls-and-inputs.md) | 前 7 项组件、WebGL2 `controls/*` 控件、`GlassInput`、`GlassSearch` 完整 Props |
+| 安装与环境配置 | [接入、依赖与主题变量](references/setup.md) | Stack 要求、21 条 Registry 安装、UI SDK 依赖表、`IconName`、暗色与 CSS 变量 |
+| 按钮、表单与输入 | [交互控件、表单与输入组件](references/controls-and-inputs.md) | 前 7 项组件、WebGL2 `controls/*` 控件、`GlassInput`、`GlassSearch`、`GlassDateReel` |
 | 浮层、弹窗、动效与原语 | [弹层、通知、转场与底层原语](references/overlays-and-motion.md) | `Select`/`Menu`/`Popover`/`Dialog`/`Accordion`/`Toast`/`sweepPage`/`GlassLayer`/`GlassPopup` |
 | 屏幕排版与排障 | [布局规范、渲染边界与排障](references/layout-and-troubleshooting.md) | 玻璃克制原则、行高与间距、`dom-snapshot` 支持矩阵、`tinted` 退化与排查表 |
-| 版本快照与来源核验 | [版本快照与来源清单](references/sources.md) | 上游提交、`3.1.5` 核对范围、文件 SHA 校验表 [sources.json](references/sources.json) |
+| 版本快照与来源核验 | [版本快照与来源清单](references/sources.md) | 上游提交、文档 / 包版本边界、文件 SHA 校验表 [sources.json](references/sources.json) |
 
 ## 核心规则与常见陷阱
+
+示例用于学习导入、Props 和组合方式，不照搬演示文案、样本数据或 URL 到用户应用。安装命令固定为审查过的 `shadcn@4.24.1`，不自动改成 `@latest`；执行前仍须检查 Registry 将写入的文件与依赖，不能把版本固定当成供应链安全保证。
 
 1. **导入路径二分法**：只有前 7 个核心组件（`GlassButton`、`GlassActionButton`、`GlassTabs`、`GlassBadge`、`GlassSlideToConfirm`、`GlassCard`、`GlassButtonGroup*`）和底层原语从 `@/components/liquid-glass`（`index.ts`）统一导出；`controls/*`、`GlassSelect`、`GlassInput`、`GlassSearch`、`GlassDialog`、`GlassAccordion`、`GlassToaster`、`sweepPage` 必须从对应子文件路径导入。
 2. **禁止魔改组件源码与尺寸**：不要直接改 `components/liquid-glass/`，也不要用 Tailwind 的 `h-*` 或 `scale-*` 覆盖控件高度（标准行高为 `32px` / `40px` / `48px`）。按钮之间保持至少 `8px`（`gap-2`）间距，否则 `<= 6px` 会触发相邻融合（cohesion）；需要连体时应改用 `GlassButtonGroup`，且内部只放 `GlassButtonGroupItem`，严禁嵌套 `GlassButton`。

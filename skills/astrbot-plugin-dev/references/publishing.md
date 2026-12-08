@@ -10,7 +10,7 @@
 name: astrbot_plugin_example
 display_name: 示例插件
 desc: 提供示例功能。
-version: 1.0.0
+version: "1.0.0"
 author: example-author
 repo: https://github.com/example-author/astrbot_plugin_example
 astrbot_version: ">=4.9.2,<5"
@@ -40,7 +40,7 @@ links:
   documentation: https://example.org/docs
 ```
 
-详情页按列表顺序展示有效贡献者，列表为空时回退到 `author`。联系邮箱和主页可以省略，项目链接用 HTTPS。已安装插件从 `metadata.yaml` 读取这些字段，市场详情还需要市场索引提供这些字段。 [固定发布指南](https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/docs/zh/dev/star/plugin-publish.md)
+详情页按列表顺序展示有效贡献者，列表为空时回退到 `author`。联系邮箱和主页可以省略，项目链接用 HTTPS。已安装插件从 `metadata.yaml` 读取这些字段，市场详情还需要市场索引提供这些字段。 [固定元数据指南](https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/docs/zh/dev/star/plugin-new.md#plugin-metadata)
 
 发布版还可在插件更新确认时预览变更日志。发布后可以用实际安装来源检查预览是否取到对应版本的日志。 [更新预览](https://github.com/AstrBotDevs/AstrBot/pull/11481)
 
@@ -59,3 +59,5 @@ links:
 ## 可选的插件内置 Skills
 
 插件可提供 `skills/<skill-name>/SKILL.md`；只有一个技能时也可直接 `skills/SKILL.md`，此时技能名称采用插件目录名。它们由插件文件管理，在 WebUI 插件的技能页启用/停用，随插件更新或卸载。不要让插件技能修改成为本地 Skills 页面可写的假设。
+
+上游已将此说明从插件起步页迁至 [AI / Skill 专页](https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/docs/zh/dev/star/guides/ai/skill.md)。完整元数据字段示例现集中在 [开发指南](https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/docs/zh/dev/star/plugin-new.md#plugin-metadata)，不再放在发布页。编辑 Skill 时修改所属插件项目，不通过 WebUI 绕过插件文件管理。

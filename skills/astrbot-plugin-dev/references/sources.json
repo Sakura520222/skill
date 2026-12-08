@@ -1,39 +1,39 @@
 {
-  "snapshot_date": "2026-12-03",
-  "retrieved_at_utc": "2026-12-03T04:13:44.952239+00:00",
+  "snapshot_date": "2026-12-08",
+  "retrieved_at_utc": "2026-12-08T09:35:23.616408+00:00",
   "repository": "AstrBotDevs/AstrBot",
-  "commit": "1d4373430fe6e7eefb8033485f6df511c048dbc8",
-  "astrbot_version": "4.30.2",
+  "commit": "a98b7b811fd066dc292e68a012320bc621a943b2",
+  "astrbot_version": "4.30.3",
   "license": "AGPL-3.0-or-later",
   "requested_url": "https://docs.astrbot.app/dev/star/plugin-new",
   "canonical_url": "https://docs.astrbot.app/dev/star/plugin-new.html",
   "sources": [
     {
       "path": "docs/zh/dev/star/plugin-new.md",
-      "blob_sha": "c462deffccff0a2adfdcbfab8dba0f3180aa166c",
+      "blob_sha": "46b9cc7817785e11bc5a312b83eafeef42c1991b",
       "url": "https://docs.astrbot.app/dev/star/plugin-new.html",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/docs/zh/dev/star/plugin-new.md",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/docs/zh/dev/star/plugin-new.md",
       "references": [
         "quick-start.md",
         "publishing.md"
       ],
-      "sha256": "0555ae77c3d4a598cd96666d98eebec41688fda0044f315d53dc527ddf560c3a"
+      "sha256": "60909ff87a2db0d062f5880b82cc2a4ae39e0364402564aab4be9aab01036df2"
     },
     {
       "path": "docs/zh/dev/star/plugin-publish.md",
-      "blob_sha": "d4ff2b444441784bcdb597bb0e36d842baebe8b7",
+      "blob_sha": "521848153331c65b62a5651c8e0e7b714ae6c802",
       "url": "https://docs.astrbot.app/dev/star/plugin-publish.html",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/docs/zh/dev/star/plugin-publish.md",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/docs/zh/dev/star/plugin-publish.md",
       "references": [
         "publishing.md"
       ],
-      "sha256": "fc55196a01e9174e95d4abf7b2619d70ecb67e8ec5cb933114258b34dc7a9255"
+      "sha256": "ab319321d188e44b439fc59d341bd63e593ba2de48b733b811df6f189200ecfa"
     },
     {
       "path": "docs/zh/dev/star/guides/simple.md",
       "blob_sha": "9254d354b6652d752843664795d1dfa75f37f52c",
       "url": "https://docs.astrbot.app/dev/star/guides/simple.html",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/docs/zh/dev/star/guides/simple.md",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/docs/zh/dev/star/guides/simple.md",
       "references": [
         "quick-start.md"
       ],
@@ -43,7 +43,7 @@
       "path": "docs/zh/dev/star/guides/listen-message-event.md",
       "blob_sha": "818f0e09c30bab18866c4ae494bf2972263d719f",
       "url": "https://docs.astrbot.app/dev/star/guides/listen-message-event.html",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/docs/zh/dev/star/guides/listen-message-event.md",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/docs/zh/dev/star/guides/listen-message-event.md",
       "references": [
         "events.md"
       ],
@@ -51,29 +51,29 @@
     },
     {
       "path": "docs/zh/dev/star/guides/send-message.md",
-      "blob_sha": "d214fb910b42f5f02159c754e0139152b4e04570",
+      "blob_sha": "21b586ccc9360ae51ad6567cd5168183121f2f23",
       "url": "https://docs.astrbot.app/dev/star/guides/send-message.html",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/docs/zh/dev/star/guides/send-message.md",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/docs/zh/dev/star/guides/send-message.md",
       "references": [
         "messaging.md"
       ],
-      "sha256": "f968fd832b0bcf37a451c60dc0a8ecad364a349300028d8776e01d50353bd512"
+      "sha256": "c693a9e48e3e24baee48cf92f178f8e9da743e277cdbbfc2c5b6e305bcbecfe7"
     },
     {
       "path": "docs/zh/dev/star/guides/plugin-config.md",
-      "blob_sha": "dc6731552e7e261d752fb824d0d30733949ff328",
+      "blob_sha": "4c16fa75d0c212a23bb7c05aa1b0d818ca1b0579",
       "url": "https://docs.astrbot.app/dev/star/guides/plugin-config.html",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/docs/zh/dev/star/guides/plugin-config.md",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/docs/zh/dev/star/guides/plugin-config.md",
       "references": [
         "config-storage.md"
       ],
-      "sha256": "85051fb5ff6c5111876e0bb10d61c83bb20a6979ba12ae0aca661aec69fe0b86"
+      "sha256": "94c73f121c7625d12d7ef847e1e605effe657d48a1c88a5c84051428aa95d215"
     },
     {
       "path": "docs/zh/dev/star/guides/storage.md",
       "blob_sha": "fd25e54bc29f9b67e4f1d6ec0b78b8fdd5f53d7e",
       "url": "https://docs.astrbot.app/dev/star/guides/storage.html",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/docs/zh/dev/star/guides/storage.md",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/docs/zh/dev/star/guides/storage.md",
       "references": [
         "config-storage.md"
       ],
@@ -81,19 +81,19 @@
     },
     {
       "path": "docs/zh/dev/star/guides/ai.md",
-      "blob_sha": "6b9c7ad098db5e73516d10190f8a5d841887c0ed",
+      "blob_sha": "21436e4a0f3ff76ef1e4a8762a0b1ac595bcb776",
       "url": "https://docs.astrbot.app/dev/star/guides/ai.html",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/docs/zh/dev/star/guides/ai.md",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/docs/zh/dev/star/guides/ai.md",
       "references": [
         "ai-tools.md"
       ],
-      "sha256": "792ec58719c90bdbcc40ef78d5b1d02926bd3669ae7dc6326d977990153d8db8"
+      "sha256": "55e3c8a494f8765d5bed704e907ee8429f6a29b847bf3cd2be6b64ccaf945216"
     },
     {
       "path": "docs/zh/dev/star/guides/session-control.md",
       "blob_sha": "a92c26161e54c082c542a837e83cf0b196d08f22",
       "url": "https://docs.astrbot.app/dev/star/guides/session-control.html",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/docs/zh/dev/star/guides/session-control.md",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/docs/zh/dev/star/guides/session-control.md",
       "references": [
         "session-control.md"
       ],
@@ -103,7 +103,7 @@
       "path": "docs/zh/dev/star/guides/plugin-pages.md",
       "blob_sha": "96f3a60e662bcb6e080b75254edb867e584b9213",
       "url": "https://docs.astrbot.app/dev/star/guides/plugin-pages.html",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/docs/zh/dev/star/guides/plugin-pages.md",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/docs/zh/dev/star/guides/plugin-pages.md",
       "references": [
         "web-views.md"
       ],
@@ -113,7 +113,7 @@
       "path": "docs/zh/dev/star/guides/plugin-i18n.md",
       "blob_sha": "be119e707961f860c5588e57bb7c96b6b7aae5a4",
       "url": "https://docs.astrbot.app/dev/star/guides/plugin-i18n.html",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/docs/zh/dev/star/guides/plugin-i18n.md",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/docs/zh/dev/star/guides/plugin-i18n.md",
       "references": [
         "i18n.md"
       ],
@@ -123,7 +123,7 @@
       "path": "docs/zh/dev/star/guides/html-to-pic.md",
       "blob_sha": "a6231884f5e7053426c793c603d78ba0ec1bfb76",
       "url": "https://docs.astrbot.app/dev/star/guides/html-to-pic.html",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/docs/zh/dev/star/guides/html-to-pic.md",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/docs/zh/dev/star/guides/html-to-pic.md",
       "references": [
         "rendering-platform.md"
       ],
@@ -133,7 +133,7 @@
       "path": "docs/zh/dev/star/guides/other.md",
       "blob_sha": "0e1fb0d91446e13f16d3190f3d02802d04fbde4b",
       "url": "https://docs.astrbot.app/dev/star/guides/other.html",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/docs/zh/dev/star/guides/other.md",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/docs/zh/dev/star/guides/other.md",
       "references": [
         "rendering-platform.md"
       ],
@@ -143,7 +143,7 @@
       "path": "docs/zh/dev/plugin-market/2026-11-25.md",
       "blob_sha": "0fdf97b99c2cfe67c46e7aae7076fe9841be8808",
       "url": "https://docs.astrbot.app/dev/plugin-market/2026-11-25.html",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/docs/zh/dev/plugin-market/2026-11-25.md",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/docs/zh/dev/plugin-market/2026-11-25.md",
       "references": [
         "publishing.md"
       ],
@@ -151,26 +151,26 @@
     },
     {
       "path": "pyproject.toml",
-      "blob_sha": "e47eaa6ea54ed0fe3beee4a79ca718e69e97da24",
-      "url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/pyproject.toml",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/pyproject.toml",
+      "blob_sha": "0aecd8e8138b3f26f21147353fc0843e81e43058",
+      "url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/pyproject.toml",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/pyproject.toml",
       "references": [
         "quick-start.md"
       ],
-      "sha256": "9050fc3b94a37f907e61a3bab142195c190d14953fb288369bf3d03a2c0908b3"
+      "sha256": "ca6e517140ad4e3f724c3e419f23f61ce9118c2af18b46307390c9a092abf88b"
     },
     {
       "path": "LICENSE",
       "blob_sha": "fb36daa15819fc4126289e9c21fd5c462e1aa898",
-      "url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/LICENSE",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/LICENSE",
+      "url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/LICENSE",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/LICENSE",
       "references": [],
       "sha256": "ccf7d08f932af3e813848881731113afbb7c80d0fd6d958e8d319002bf344d02"
     },
     {
       "path": "astrbot/api/agents.py",
       "blob_sha": "0a9e4c26bc520b79b031b8f2899b3a4e03922483",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/astrbot/api/agents.py",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/astrbot/api/agents.py",
       "references": [
         "ai-tools.md",
         "agent-runtime.md",
@@ -182,7 +182,7 @@
     {
       "path": "astrbot/api/util/__init__.py",
       "blob_sha": "aae519250c2a6d49c9543b50f5cd6e88a5e622ff",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/astrbot/api/util/__init__.py",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/astrbot/api/util/__init__.py",
       "references": [
         "config-storage.md",
         "session-control.md"
@@ -193,7 +193,7 @@
     {
       "path": "astrbot/api/interactive_ui.py",
       "blob_sha": "b77083dc82cbeba79c5f52d561b5969df8eb2a8f",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/astrbot/api/interactive_ui.py",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/astrbot/api/interactive_ui.py",
       "references": [
         "chatui-views.md"
       ],
@@ -203,7 +203,7 @@
     {
       "path": "astrbot/api/event/filter/__init__.py",
       "blob_sha": "be0d6c5ca2d46300dc27853c0f9be30786b3c346",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/astrbot/api/event/filter/__init__.py",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/astrbot/api/event/filter/__init__.py",
       "references": [
         "events.md",
         "chatui-views.md"
@@ -214,7 +214,7 @@
     {
       "path": "astrbot/core/agent_service.py",
       "blob_sha": "48f9a13e84a9bc94505575cf0bd6b8ad43cbe275",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/astrbot/core/agent_service.py",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/astrbot/core/agent_service.py",
       "references": [
         "agent-runtime.md"
       ],
@@ -223,18 +223,18 @@
     },
     {
       "path": "astrbot/core/conversation_mgr.py",
-      "blob_sha": "3dd3f6c7a3616430851a5761edde3838705cbaad",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/astrbot/core/conversation_mgr.py",
+      "blob_sha": "72e14f8dcfaf37a6cb98c6c2467fdeb795e17b07",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/astrbot/core/conversation_mgr.py",
       "references": [
         "ai-tools.md"
       ],
-      "sha256": "b726b221d491ca2926e2ddd1ed180e741b29fe50bcc939e57f3470981dd0cb90",
+      "sha256": "8f57423ef5013caa0879e423c5f547a0bd5cb86d7499bfa2d2e1afca87c4d974",
       "url": ""
     },
     {
       "path": "astrbot/dashboard/plugin_page_bridge.js",
       "blob_sha": "15774e74c0feea7e7c83c6fc22c9e6eceefc17e5",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/astrbot/dashboard/plugin_page_bridge.js",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/astrbot/dashboard/plugin_page_bridge.js",
       "references": [
         "web-views.md",
         "chatui-views.md"
@@ -245,7 +245,7 @@
     {
       "path": "docs/public/types/astrbot-plugin-view.d.ts",
       "blob_sha": "ce00f9b15d1d19767b505153111b26d1ba45eaab",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/docs/public/types/astrbot-plugin-view.d.ts",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/docs/public/types/astrbot-plugin-view.d.ts",
       "references": [
         "web-views.md",
         "chatui-views.md"
@@ -256,7 +256,7 @@
     {
       "path": "docs/zh/dev/star/guides/ai/models.md",
       "blob_sha": "2a41abdc12cb2276fa94fadbd02f78ef32607069",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/docs/zh/dev/star/guides/ai/models.md",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/docs/zh/dev/star/guides/ai/models.md",
       "references": [
         "ai-tools.md"
       ],
@@ -266,7 +266,7 @@
     {
       "path": "docs/zh/dev/star/guides/ai/tools.md",
       "blob_sha": "4f9291b1506aa88556c92cbac1bcd60ab01c4538",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/docs/zh/dev/star/guides/ai/tools.md",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/docs/zh/dev/star/guides/ai/tools.md",
       "references": [
         "ai-tools.md"
       ],
@@ -276,7 +276,7 @@
     {
       "path": "docs/zh/dev/star/guides/ai/conversations.md",
       "blob_sha": "9d9159b1d6f8246c9093b0d8996a5237b4b70baa",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/docs/zh/dev/star/guides/ai/conversations.md",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/docs/zh/dev/star/guides/ai/conversations.md",
       "references": [
         "ai-tools.md"
       ],
@@ -286,7 +286,7 @@
     {
       "path": "docs/zh/dev/star/guides/ai/other.md",
       "blob_sha": "56bf244bae3f9e1237b0ad7e7f809a4033600084",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/docs/zh/dev/star/guides/ai/other.md",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/docs/zh/dev/star/guides/ai/other.md",
       "references": [
         "ai-tools.md"
       ],
@@ -296,7 +296,7 @@
     {
       "path": "docs/zh/dev/star/guides/ai/agent.md",
       "blob_sha": "2d9477b091eea0c4a9e907510b2a139b4c47fa71",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/docs/zh/dev/star/guides/ai/agent.md",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/docs/zh/dev/star/guides/ai/agent.md",
       "references": [
         "agent-runtime.md"
       ],
@@ -306,7 +306,7 @@
     {
       "path": "docs/zh/dev/star/guides/plugin-views/index.md",
       "blob_sha": "3ab83f62c1d04e4bcef7f750074a47cb46696c92",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/docs/zh/dev/star/guides/plugin-views/index.md",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/docs/zh/dev/star/guides/plugin-views/index.md",
       "references": [
         "chatui-views.md",
         "web-views.md"
@@ -316,30 +316,30 @@
     },
     {
       "path": "docs/zh/dev/star/guides/plugin-views/plugin-page.md",
-      "blob_sha": "20f6fbe9762e42f7abc031103bf73ad33ecdeeaa",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/docs/zh/dev/star/guides/plugin-views/plugin-page.md",
+      "blob_sha": "91e8460a295e4ab909e48d9672291ea1a2f7a979",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/docs/zh/dev/star/guides/plugin-views/plugin-page.md",
       "references": [
         "web-views.md"
       ],
-      "sha256": "4b03a46b91f8bb4bc3a0dfa740263663447b3c3d98b58aee569181735e95d7c9",
+      "sha256": "8d6eb720337de5d5c2f3779d5755fa25dea9de2a05ba58dfb7ba5e0ee10bda95",
       "url": ""
     },
     {
       "path": "docs/zh/dev/star/guides/plugin-views/bridge.md",
-      "blob_sha": "509f5c91aa10e923b08d246b889da7597b481096",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/docs/zh/dev/star/guides/plugin-views/bridge.md",
+      "blob_sha": "31104b6ea98b447e3c8abc3b5b09d713815460e3",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/docs/zh/dev/star/guides/plugin-views/bridge.md",
       "references": [
         "web-views.md",
         "chatui-views.md",
         "i18n.md"
       ],
-      "sha256": "60b8575b5a990d0d2010d11d447e7795bea8f7f4ba4524ce485d3906d11c8806",
+      "sha256": "6b33459c09840b46b1dc90159737bdc835f0dad377e1f2c88dc28101b5c03f23",
       "url": ""
     },
     {
       "path": "docs/zh/dev/star/guides/plugin-views/web-api.md",
       "blob_sha": "3eb4a70a160a6740058e2af883b139a21a6d31a4",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/docs/zh/dev/star/guides/plugin-views/web-api.md",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/docs/zh/dev/star/guides/plugin-views/web-api.md",
       "references": [
         "web-views.md"
       ],
@@ -349,7 +349,7 @@
     {
       "path": "docs/zh/dev/star/guides/plugin-views/chat-message.md",
       "blob_sha": "9efe57c8272f9302243586b325bede153d9e166e",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/docs/zh/dev/star/guides/plugin-views/chat-message.md",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/docs/zh/dev/star/guides/plugin-views/chat-message.md",
       "references": [
         "chatui-views.md"
       ],
@@ -359,7 +359,7 @@
     {
       "path": "docs/zh/dev/star/guides/plugin-views/workbench.md",
       "blob_sha": "4b51c9255f953996192238e362b7aee254d7a48d",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/docs/zh/dev/star/guides/plugin-views/workbench.md",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/docs/zh/dev/star/guides/plugin-views/workbench.md",
       "references": [
         "chatui-views.md"
       ],
@@ -368,28 +368,28 @@
     },
     {
       "path": "docs/zh/platform/qqofficial.md",
-      "blob_sha": "2f25ce85d003e707bdb80bb6fd960cb3992778aa",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/docs/zh/platform/qqofficial.md",
+      "blob_sha": "4e738dc797ec24dea5ba45bd350db72209459ed5",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/docs/zh/platform/qqofficial.md",
       "references": [
         "messaging.md"
       ],
-      "sha256": "0b39757b7debf1d5ebc59ccbecd9949bef8df777cc9877e9f3cf015e0cafe729",
+      "sha256": "79895f481b04f25e26afe0fe063c6920e704bab6cba6252e35c047b6b40f65a3",
       "url": ""
     },
     {
       "path": "astrbot/core/agent/runners/tool_loop_agent_runner.py",
-      "blob_sha": "631805db9682d0063df2d6ad8f417d6a5aa6f31d",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/astrbot/core/agent/runners/tool_loop_agent_runner.py",
+      "blob_sha": "e80fbd65f04e92e3740743c09bda1ca100f635e1",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/astrbot/core/agent/runners/tool_loop_agent_runner.py",
       "references": [
         "agent-runtime.md"
       ],
-      "sha256": "4f87cac469cf467a6cae1c54ea5c5b35c0447c51520263a10d371310ad1cdd1d",
+      "sha256": "0d4fb7fa5171e0a3f416750f12178ba2e1ab832afd08618bc51ea41f7e99e8a6",
       "url": ""
     },
     {
       "path": "astrbot/core/star/context.py",
       "blob_sha": "0135638734cc6fd19c2e93647f0c2696f4e35ae7",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/astrbot/core/star/context.py",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/astrbot/core/star/context.py",
       "references": [
         "i18n.md"
       ],
@@ -398,18 +398,18 @@
     },
     {
       "path": "astrbot/core/utils/session_waiter.py",
-      "blob_sha": "e9920191b283645063b4bdf0d489f3c1a3c446d6",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/astrbot/core/utils/session_waiter.py",
+      "blob_sha": "35ffaa4bfb8fa591854c3897cf6cebc5405eb436",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/astrbot/core/utils/session_waiter.py",
       "references": [
         "session-control.md"
       ],
-      "sha256": "c96857d55ee6c2e5e05a0eaddcc32804d555e8efd64e9b21479494879d97a9ce",
+      "sha256": "3a74e2c145075f8a43ce2a3e229f803cf4e32b203b6128007c2c9565299fee6b",
       "url": ""
     },
     {
       "path": "astrbot/api/message_components.py",
       "blob_sha": "ff9add858a61ed3dd4cb09aa8a803db0d7f08f7c",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/astrbot/api/message_components.py",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/astrbot/api/message_components.py",
       "references": [
         "chatui-views.md"
       ],
@@ -419,7 +419,7 @@
     {
       "path": "astrbot/core/message/interactive_ui.py",
       "blob_sha": "41cee0e47ea3f9a8ffab36bcd2b3741fe65c914c",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/astrbot/core/message/interactive_ui.py",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/astrbot/core/message/interactive_ui.py",
       "references": [
         "chatui-views.md"
       ],
@@ -429,7 +429,7 @@
     {
       "path": "astrbot/core/message/message_event_result.py",
       "blob_sha": "72dc481a2389675f0bb6cb9821870d8ccc762073",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/astrbot/core/message/message_event_result.py",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/astrbot/core/message/message_event_result.py",
       "references": [
         "messaging.md"
       ],
@@ -438,19 +438,19 @@
     },
     {
       "path": "astrbot/core/platform/sources/qqofficial/qqofficial_platform_adapter.py",
-      "blob_sha": "6192ff30209584ff16a2653f637d4b81edd9e5d8",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/astrbot/core/platform/sources/qqofficial/qqofficial_platform_adapter.py",
+      "blob_sha": "39013046d8510fffc47927fbff94bb6d2957e147",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/astrbot/core/platform/sources/qqofficial/qqofficial_platform_adapter.py",
       "references": [
         "messaging.md"
       ],
-      "sha256": "6ba5eedc93b9000f0d8cc8fe0264783ad279176a4f7f6a6ace00650d3f94ab0a",
+      "sha256": "d97df2abe8991b0d6bf310f708446761c01ca50155dab39f717e4b766494ddd9",
       "url": ""
     },
     {
       "path": "astrbot/core/star/star.py",
       "blob_sha": "e561cc5ab61967fc70febe106fe85b5ecad89358",
       "url": "",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/astrbot/core/star/star.py",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/astrbot/core/star/star.py",
       "references": [
         "publishing.md"
       ],
@@ -458,28 +458,38 @@
     },
     {
       "path": "astrbot/core/star/star_manager.py",
-      "blob_sha": "32b940c734e376fc706b3ee3ee4a192ab38e849d",
+      "blob_sha": "0f918d3d7d687bf511dc8fc40b1c670adf4b35d7",
       "url": "",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/astrbot/core/star/star_manager.py",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/astrbot/core/star/star_manager.py",
       "references": [
         "publishing.md"
       ],
-      "sha256": "08df0dce40050c2209445faca3df1a7b023c28729df50f7d967af024f2d7f080"
+      "sha256": "1e8dd723d9123ba601d1ea6e3be19f15d6b8f2237996a8d303e84427f60217e0"
     },
     {
       "path": "docs/zh/use/mcp.md",
-      "blob_sha": "beac222217e485b1560e96ab45d8b300597817ee",
+      "blob_sha": "7eb7c08065f98e5372371875287165a634845912",
       "url": "https://docs.astrbot.app/use/mcp.html",
-      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/1d4373430fe6e7eefb8033485f6df511c048dbc8/docs/zh/use/mcp.md",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/docs/zh/use/mcp.md",
       "references": [
         "ai-tools.md"
       ],
-      "sha256": "c8c7cf5727eb9ee806be82d17363114fa87f8a2358c643f86ddffa1294cfd7a4"
+      "sha256": "41c73bb565ec41c3e229e658188eaa865d922da0f18fb9e9554cc771c2d56672"
+    },
+    {
+      "path": "docs/zh/dev/star/guides/ai/skill.md",
+      "blob_sha": "5249be6be4a3ca782d63a50a27f264860f44ad1c",
+      "sha256": "c17d909b07f8e4d179cf46432c04853c283496b35692d0572e5dc4fbaba006ee",
+      "url": "https://docs.astrbot.app/dev/star/guides/ai/skill.html",
+      "source_url": "https://github.com/AstrBotDevs/AstrBot/blob/a98b7b811fd066dc292e68a012320bc621a943b2/docs/zh/dev/star/guides/ai/skill.md",
+      "references": [
+        "publishing.md"
+      ]
     }
   ],
   "release_verified": false,
   "release_baseline": {
-    "version": "4.30.2",
-    "commit": "f58fa287c2d089856fa9751b5ef45d86b1017c4f"
+    "version": "4.30.3",
+    "commit": "4942cf36c7f00f369486e58caff35780250d9b9f"
   }
 }

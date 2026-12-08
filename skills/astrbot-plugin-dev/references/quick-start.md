@@ -41,9 +41,9 @@ class HelloPlugin(Star):
 
 ## 元数据
 
-`metadata.yaml` 是插件识别依据。通常填写 `name`、`desc`、`version`、`author`、`repo`，可选 `display_name`、`short_desc`、`astrbot_version`、`support_platforms` 等。`version` 使用语义化版本；`astrbot_version` 使用不带 `v` 的 PEP 440 表达式，例如 `">=4.9.2,<5"`。
+`metadata.yaml` 是插件识别依据。`name`、`author`、`version`、`desc` 必须是非空字符串；`repo`、`display_name`、`short_desc`、`astrbot_version`、`support_platforms` 等按需填写。`version` 使用引号包裹的语义化版本；`astrbot_version` 使用不带 `v` 的 PEP 440 表达式，例如 `">=4.9.2,<5"`。
 
-`name` 和 `author` 属于包身份，不随展示文案改变；多语言展示使用单独的 i18n 文件。平台声明使用适配器 key，例如 QQ 的 OneBot v11 是 `aiocqhttp`，不是 `napcat`。只声明真正测试/支持的平台。
+`name` 和 `author` 属于包身份，不随展示文案改变；多语言展示使用单独的 i18n 文件。平台声明使用适配器 key，例如 QQ 的 OneBot v11 是 `aiocqhttp`，不是 `napcat`，内置聊天是 `webchat`。省略 `support_platforms` 会被视为支持所有平台，应按真正测试/支持的范围明确声明。
 
 可选 `logo.png` 保持 1:1，官方建议 256×256。第三方 Python 依赖放在插件根目录的 `requirements.txt` 中，必须安装到 AstrBot 实际运行环境。
 

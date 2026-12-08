@@ -38,6 +38,8 @@
 
 升到 RC 4 时有两处破坏性变化。各模块的 iOS、macOS、js 和 wasmJs 构件并入根坐标的 Kotlin Archive（`.kar.xz`），删除 `-iosarm64`、`-iossimulatorarm64`、`-macosarm64`、`-js`、`-wasm-js` 后缀坐标，改用无后缀坐标，由 Gradle 选择目标变体；Android AAR 与 Desktop JAR 仍单独发布。图标 Symbol 改名两个：`KeyboardMouseKeyboardMouseSharing` 改为 `KeyboardMouseSharing`，`SusceptibleVerySusceptibleToCold` 改为 `VerySusceptibleToCold`，字形和字重不变，更新对应 import 与引用。工具链为 Kotlin `2.5.0` 与 Compose Multiplatform `1.13.0`，对齐后重新编译。背景模糊采样边界、玻璃着色器与裁剪背景纹理的对齐已修复，浅色与深色背景的按压、悬停、焦点反馈强度分开取默认值，均无需迁移动作。 [RC 4 发布说明](https://github.com/compose-miuix-ui/miuix/releases/tag/v0.9.5-rc04)
 
+升到 RC 5 时，将 `MiuixIcons.Symbol.AddWithCircleBottom` 改为 `MiuixIcons.Symbol.AddCircle`，同时修改 `icon.symbol` 扩展属性导入。移除对 `GlassBottomSheetDefaults.ProgressiveBlurRampDistance` 的引用：标题模糊现于内容开始覆盖标题时淡入，回到顶部淡出，关闭后重置，不再按滚动距离渐强。宽屏居中的 `GlassDialog` 改用默认对话框的缩放与淡入淡出；底部贴边样式不变。Monet 动态配色和底部弹层色彩层次已调整，验证浅色 / 深色及不支持模糊时的卡片对比度。 [RC 5 发布说明](https://github.com/compose-miuix-ui/miuix/releases/tag/v0.9.5-rc05)
+
 每完成一个相对独立的迁移，运行受影响模块编译。删除旧依赖之前检查剩余调用者；项目同时需要旧组件或 Material 组件时，保留必要边界。
 
 ## 验证层级
