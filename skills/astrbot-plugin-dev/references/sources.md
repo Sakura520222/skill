@@ -15,10 +15,13 @@
 | [`master@1d437343`](https://github.com/AstrBotDevs/AstrBot/commit/1d4373430fe6e7eefb8033485f6df511c048dbc8) | QQ 官方群聊发送支持 @全体（`allow_at_everyone`），群 `AT_MESSAGE_CREATE` 事件在平台未带内联标记时补发机器人 `At` 组件 |
 | [v4.30.3](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.3) | QQ 官方群聊 / 频道 @全体修复、侧栏标题说明、跨会话工具管理员约束与配置保存保护 |
 | [`master@a98b7b81`](https://github.com/AstrBotDevs/AstrBot/commit/a98b7b811fd066dc292e68a012320bc621a943b2) | waiter `start_wait` / `close`、依赖导入保护、补充模型选择器、Skill 专页与元数据整理；不等同发布标签 |
+| [`master@119cd021`](https://github.com/AstrBotDevs/AstrBot/commit/119cd02121b71205e0dda9dd51958c5e63f7fa82) | 专职子代理声明的工具可从插件注册表补全解析（#11575）、仪表盘权限矩阵反映本机隔离不可用状态（#11755）；未发布，本清单 47 项来源在该区间无变化，快照锁未迁移 |
 
 ## 覆盖
 
 本轮逐文件比对原清单 46 项，其中 15 项变化；新增 AI / Skill 专页来源。补充必填元数据、模型选择器、侧栏标题回退与 waiter 清理边界；实现中还修复依赖导入保护、对话消息序列化和空思考段处理。`v4.30.3` 已修复 QQ 官方 @全体，跨会话 `send_message_to_user` 始终要求管理员权限；模型参数入口移至高级设置，OpenAI Responses 自定义参数须使用 `max_output_tokens`。发布行为与随后主分支接口分开标注，未运行 AstrBot 实例回归。
+
+2026-12-09 复核：主分支领先快照锁两个提交，[`6899ef70`](https://github.com/AstrBotDevs/AstrBot/commit/6899ef7063e3e9c1c4792bff571ec31a9e7341dd) 与 [`119cd021`](https://github.com/AstrBotDevs/AstrBot/commit/119cd02121b71205e0dda9dd51958c5e63f7fa82)，最新发布仍为 `v4.30.3`、无新标签。经 GitHub 比对接口（未截断）确认两提交触及的 10 个文件均不在本清单 47 项来源中，因此快照锁与发布基线均不移动。两提交属未发布行为修正：专职子代理声明的工具改为从插件注册表补全候选，仍以注册表为上限，同名保留父代理选择、跳过停用工具并在装配时按当前注册表再校验；`conversation.tools` 为 `None`（继承父代理）时行为不变（#11575）。仪表盘权限矩阵在本地隔离不可用时显示提示、置灰工作区执行并锁定联网开关展示（#11755）。技能所述把子 Agent 包装为 `FunctionTool` 传给 `tool_loop_agent()` 的插件级做法与人格工具绑定不经该解析路径，不受影响。
 
 官方 AI 指南已拆分为模型、工具、Agent、对话和人格。原可视化视图入口已拆分为独立页面、消息组件、工作台、共享 Bridge 和 Web API。清单记录新旧入口、公开模块与实现路径，便于核对兼容性。
 

@@ -16,6 +16,8 @@
 
 本轮比较 RC 4 与 RC 5 的 54 项固定来源，10 项内容变化；补充两项破坏性迁移、统一 Monet 角色映射、玻璃标题模糊与宽屏动效、独立 JVM 的 `-desktop` 坐标说明。已核对 RC 5 的 UI、Preference、Nav、Glass、Material、Icons Symbol、Blur、Window 模块元数据均已在 Maven Central 发布，并实读 Glass / Blur Android AAR 清单（仍为 API 24 / 33）。设置页的历史编译记录仍对应 RC 4，本轮未重新执行 Gradle 或设备交互测试。
 
+2026-12-09 复查：`main@16612b4c` 领先已采用的 [v0.9.5-rc05](https://github.com/compose-miuix-ui/miuix/commit/a5e9370f2d553ff5c5c2c559df088a4312b0eced) 十个提交，无新标签，稳定版仍为 `0.9.4`，Maven Central 最新发布仍为 `0.9.5-rc05`。其中 Glass / 模糊相关属未发布上游改进：Glass 对话框与弹窗动作改用平滑圆角（`b7c4c8b9`）、Glass 搜索顶栏改为按滚动状态渐隐 / 渐出模糊背景带而非线性跟随滚动偏移（`518d714e`）、背景采样跳过祖先捕获层与活跃录制以防 backdrop 自采样，`rememberLayerBackdrop` 移除 `onDraw` 参数改用 `backgroundColor` / `onDrawUnderlay`（`2ff508c5`，破坏性签名变更）、overscroll 层裁剪可通过 `MiuixOverscrollEffect(clipToBounds)` 配置（`fd606f8c`）、节点 detach 后跳过 backdrop 遍历（`aae541d3`）。其余为 Pager 无障碍分页动作修复（`7a8fb178`）、平台 getter 限制注解补齐（`edeec742`）、文档文本框示例迁移到 state-based API（`32fdf043`）、nucleus 3.0.4（`f44e2161`）与 dokka 2.3.1（`16612b4c`）。清单 54 项来源的上游对应文件在该区间有 11 项变化（中文文档页、`gradle/libs.versions.toml` 与 `LayerBackdrop.kt`）；按既定惯例保留 rc05 快照锁与示例依赖，以上改进不宣称 rc05 已包含。
+
 在维护仓库中，现有抓取工具支持此技能的 manifest。以下命令将固定源文件下载到新的缓存目录并验证 blob；缓存不分发：
 
 ```bash
