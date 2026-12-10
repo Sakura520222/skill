@@ -1,6 +1,6 @@
 # 主题、设置页与弹层
 
-下列设置页已在独立 Desktop JVM 工程中使用 `0.9.5-rc04` 的发布构件编译通过。Android、iOS 和实际交互效果仍需在消费项目中验证。示例使用 `miuix-ui`、`miuix-preference` 和 Compose runtime / foundation。 [版本与来源](sources.md)
+下列设置页已在独立 Desktop JVM 工程中使用 `0.9.5-rc06` 的发布构件编译通过。Android、iOS 和实际交互效果仍需在消费项目中验证。示例使用 `miuix-ui`、`miuix-preference` 和 Compose runtime / foundation。 [版本与来源](sources.md)
 
 ## 一个可交互的设置页
 
@@ -116,4 +116,4 @@ GlassScrollableTabRow(
 )
 ```
 
-`minTabWidth`（默认 `GlassTabRowDefaults.MinTabWidth`）限制单个胶囊的最小宽度。等宽标签用 `GlassTabRow`。已有采样背景的顶栏或抽屉标题可在 `bottomContent` 或 `headerBottomContent` 放标签栏，复用标题区域提供的背景。 [玻璃标签栏文档](https://github.com/compose-miuix-ui/miuix/blob/02da384033196e9e26cf1e2c663634e848383c5a/docs/zh_CN/components/glass/glasstabrow.md)
+`minTabWidth`（默认 `GlassTabRowDefaults.MinTabWidth`）限制单个胶囊的最小宽度。等宽标签用 `GlassTabRow`。已有采样背景的顶栏或抽屉标题可在 `bottomContent` 或 `headerBottomContent` 放标签栏，复用标题区域的背景。RC 6 修复了可滚动标签栏两端阴影被裁切的问题。 [玻璃标签栏文档](https://github.com/compose-miuix-ui/miuix/blob/5c732e1181e5d7d1d19b36fcd1c93fdc6cc5014e/docs/zh_CN/components/glass/glasstabrow.md)

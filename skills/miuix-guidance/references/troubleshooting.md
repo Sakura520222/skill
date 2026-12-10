@@ -40,6 +40,8 @@
 
 升到 RC 5 时，将 `MiuixIcons.Symbol.AddWithCircleBottom` 改为 `MiuixIcons.Symbol.AddCircle`，同时修改 `icon.symbol` 扩展属性导入。移除对 `GlassBottomSheetDefaults.ProgressiveBlurRampDistance` 的引用：标题模糊现于内容开始覆盖标题时淡入，回到顶部淡出，关闭后重置，不再按滚动距离渐强。宽屏居中的 `GlassDialog` 改用默认对话框的缩放与淡入淡出；底部贴边样式不变。Monet 动态配色和底部弹层色彩层次已调整，验证浅色 / 深色及不支持模糊时的卡片对比度。 [RC 5 发布说明](https://github.com/compose-miuix-ui/miuix/releases/tag/v0.9.5-rc05)
 
+升到 RC 6 时，删除 `rememberLayerBackdrop(onDraw = ...)` 或原调用中的尾随 lambda。纯色填充改为 `backgroundColor`，仅采样的自定义底图改为 `onDrawUnderlay`，可见的背景绘制放到单独的捕获层。重新编译调用方并检查底栏是否同时使用了组件默认 Insets 与父容器的底部补边。 [迁移示例](advanced.md#模糊与玻璃) · [RC 6 发布说明](https://github.com/compose-miuix-ui/miuix/releases/tag/v0.9.5-rc06)
+
 每完成一个相对独立的迁移，运行受影响模块编译。删除旧依赖之前检查剩余调用者；项目同时需要旧组件或 Material 组件时，保留必要边界。
 
 ## 验证层级

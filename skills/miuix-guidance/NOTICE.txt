@@ -26,5 +26,8 @@ progressive blur, backdrop recording and popup safe-area guidance.
 Modifications dated 2026-12-01: pinned 0.9.5-rc03 and documented the
 symbol icon migration, blur rendering and expansion transitions.
 
+Modifications dated 2026-12-10: pinned 0.9.5-rc06 and updated backdrop
+migration, navigation insets, and glass component examples.
+
 The upstream commit and source paths are recorded in references/sources.json.
 Upstream fonts, icon binaries and the complete source snapshot are not bundled.

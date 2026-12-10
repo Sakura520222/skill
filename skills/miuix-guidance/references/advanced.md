@@ -39,6 +39,8 @@ RC 5 移除了重复的 `AddWithCircleBottom`，圆圈加号使用 `AddCircle` �
 
 ## 导航
 
+RC 6 统一 `NavigationBar`、`FloatingNavigationBar` 及 Glass 版本的底部 Insets。默认保留完整的系统安全区，固定底栏在底部 inset 较大时降低导航项高度。只有父级已处理底栏所需的 Insets 时才关闭组件的 `defaultWindowInsetsPadding`。列表继续使用 Scaffold 提供的内容 padding，避免叠加系统底部边距。 [普通底栏源码](https://github.com/compose-miuix-ui/miuix/blob/5c732e1181e5d7d1d19b36fcd1c93fdc6cc5014e/miuix-ui/src/commonMain/kotlin/top/yukonga/miuix/kmp/basic/NavigationBar.kt) · [玻璃底栏源码](https://github.com/compose-miuix-ui/miuix/blob/5c732e1181e5d7d1d19b36fcd1c93fdc6cc5014e/miuix-glass/src/commonMain/kotlin/top/yukonga/miuix/kmp/glass/GlassNavigationBar.kt)
+
 使用 Miuix 组件并不要求引入 `miuix-nav`。保留现有 Navigation / Decompose / 自建路由，除非用户需要 Miuix 导航或特定转场能力。
 
 本次快照的 `miuix-nav` 是独立导航运行时，不是 `androidx.navigation3` 包的别名。选择它时：
@@ -65,19 +67,50 @@ RC 5 移除了重复的 `AddWithCircleBottom`，圆圈加号使用 `AddCircle` �
 
 Android 实际玻璃和纹理模糊需要 API 33。Glass 在较低版本提供纯色回退，传递依赖 Blur 仍触发 API 33 的清单合并检查。使用低版本回退前按 [接入指南](setup.md) 处理构件约束。
 
-正确采样关系：
+在支持模糊的设备上，将背景捕获区域与效果组件作为同级节点。下例用纯色填充采样缓冲区的透明区域，父容器也绘制同色背景。
 
-1. 用 `rememberLayerBackdrop()` 创建背景记录对象。RC 2 可传 `backgroundColor`，让默认记录器在同一遍绘制中填充不透明底色并记录内容。
-2. 在真正的背景内容上用 `Modifier.layerBackdrop(backdrop)` 捕获绘制。
-3. 在独立叠加表面上用 `textureBlur` 或 `glassPanel` 消费同一个 backdrop。
+```kotlin
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxScope
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
+import top.yukonga.miuix.kmp.blur.layerBackdrop
+import top.yukonga.miuix.kmp.blur.rememberLayerBackdrop
+import top.yukonga.miuix.kmp.blur.textureBlur
+import top.yukonga.miuix.kmp.theme.MiuixTheme
 
-采样仅包含所在 composable 自身的绘制，不自动包含父级背景。背景区域应包含不透明底色，排除玻璃表面及其遮罩，防止透明色块与自采样。先验证普通不透明表面布局，再定位采样或 GPU 问题。
+@Composable
+fun SampledPanel(
+    background: @Composable BoxScope.() -> Unit,
+    panel: @Composable BoxScope.() -> Unit,
+) {
+    val surface = MiuixTheme.colorScheme.surface
+    val backdrop = rememberLayerBackdrop(backgroundColor = surface)
+
+    Box(Modifier.fillMaxSize().background(surface)) {
+        Box(Modifier.matchParentSize().layerBackdrop(backdrop), content = background)
+        Box(
+            Modifier.align(Alignment.Center).size(160.dp)
+                .textureBlur(backdrop = backdrop, shape = RoundedCornerShape(20.dp)),
+            content = panel,
+        )
+    }
+}
+```
+
+RC 6 移除了 `onDraw` 参数和原有尾随 lambda 的用法。仅需在采样层绘制底图时传命名参数 `onDrawUnderlay = { ... }`。需要让自定义背景同时可见时，在捕获区域内用 `Canvas` 或 `drawBehind` 绘制，例如替换上例的 `background` 插槽内容。采样不会自动包含父级背景；RC 6 还会跳过由祖先捕获或正在录制的采样源。 [模糊指南](https://github.com/compose-miuix-ui/miuix/blob/5c732e1181e5d7d1d19b36fcd1c93fdc6cc5014e/docs/zh_CN/guide/blur.md)
 
 Beta 将 `GlassStyle`、`GlassMaterial`、`GlassShape` 等定义放在 `top.yukonga.miuix.kmp.material`。`Modifier.glassPanel` 在 `fallback = null` 时只裁剪回退表面。需要纯色时显式传入填充；为 Overlay 的 `surface` 插槽提供玻璃表面时，可用 `glassSurface(backdrop, visuals)`，它从 `visuals.containerColor` 取回退色。
 
 宽屏玻璃侧栏可用 `GlassNavigationRail`。父容器已处理安全区时，传 `defaultWindowInsetsPadding = false`。展开动画中可在布局阶段读取 `railState.progress` 给内容让出空间，同时保持采样背景铺满。工具栏和主操作分别见 `GlassFloatingToolbar` 与 `GlassFloatingActionButton`。这些组件属于 `top.yukonga.miuix.kmp.glass`。
 
-`0.9.5-beta02` 起，玻璃弹层的输入框可使用 `GlassTextField`，支持 `TextFieldState` 和受控值重载。全屏搜索可用同属 `miuix-glass` 的 `GlassSearchOverlay`，在需要关闭模糊时传 `blurEnabled = false`。 [输入框](https://github.com/compose-miuix-ui/miuix/blob/02da384033196e9e26cf1e2c663634e848383c5a/docs/zh_CN/components/glass/glasstextfield.md) · [搜索浮层](https://github.com/compose-miuix-ui/miuix/blob/02da384033196e9e26cf1e2c663634e848383c5a/docs/zh_CN/components/glass/glasssearchoverlay.md)
+`GlassTextField` 支持 `TextFieldState` 和受控值重载，RC 6 文档示例使用状态式 API。`GlassSearchOverlay` 的标题模糊在列表稍作滚动后淡入，回到顶部后淡出；关闭时传 `blurEnabled = false`。 [输入框](https://github.com/compose-miuix-ui/miuix/blob/5c732e1181e5d7d1d19b36fcd1c93fdc6cc5014e/docs/zh_CN/components/glass/glasstextfield.md) · [搜索浮层](https://github.com/compose-miuix-ui/miuix/blob/5c732e1181e5d7d1d19b36fcd1c93fdc6cc5014e/docs/zh_CN/components/glass/glasssearchoverlay.md)
 
 `0.9.5-beta04` 新增 `GlassCard`。把它放在 `GlassDialog` 或 `GlassBottomSheet` 等玻璃表面内部用于内容分组。玻璃表面持有 `backdrop`，卡片只绘制半透明填充，可用 `GlassCardDefaults.colors()` 调整颜色。 [GlassCard](https://github.com/compose-miuix-ui/miuix/blob/02da384033196e9e26cf1e2c663634e848383c5a/docs/zh_CN/components/glass/glasscard.md)
 
@@ -87,9 +120,11 @@ RC 3 将渐进模糊裁剪到可见范围，并回收离屏的背景效果分块
 
 RC 4 修正背景模糊的采样边界与残留内边距，并让玻璃着色器与裁剪后的背景纹理对齐；浅色和深色背景的按压、悬停、焦点反馈强度分别取默认值。排查旧版本的模糊偏移或反馈观感问题时，先对齐该版本再观察。 [RC 4 发布说明](https://github.com/compose-miuix-ui/miuix/releases/tag/v0.9.5-rc04)
 
-来源：[模糊、玻璃与材质指南](https://github.com/compose-miuix-ui/miuix/tree/02da384033196e9e26cf1e2c663634e848383c5a/docs/zh_CN/guide) · [Glass 组件](https://github.com/compose-miuix-ui/miuix/tree/02da384033196e9e26cf1e2c663634e848383c5a/docs/zh_CN/components/glass)。
+来源：[模糊、玻璃与材质指南](https://github.com/compose-miuix-ui/miuix/tree/5c732e1181e5d7d1d19b36fcd1c93fdc6cc5014e/docs/zh_CN/guide) · [Glass 组件](https://github.com/compose-miuix-ui/miuix/tree/5c732e1181e5d7d1d19b36fcd1c93fdc6cc5014e/docs/zh_CN/components/glass)。
 
-RC 5 的 `GlassTopAppBarDefaults.buttonFill()` 统一使用 `surfaceContainerHigh`，不再固定为浅色白色 / 深色 `#FF2C2C2C`。`GlassBottomSheet` 在不支持背景模糊的浅色或动态配色场景中，让内部 `GlassCard` 使用不透明背景改善层次。渐进标题模糊与宽屏对话框动效迁移见 [排障与迁移](troubleshooting.md)。
+RC 5 的 `GlassTopAppBarDefaults.buttonFill()` 统一使用 `surfaceContainerHigh`；在不支持背景模糊的浅色或动态配色场景中，`GlassBottomSheet` 内的 `GlassCard` 会用不透明背景。RC 6 的玻璃对话框按钮和菜单操作项使用平滑圆角。
+
+RC 6 恢复了 Pager 的无障碍翻页动作。若自定义越界效果有阴影需要越出边界，创建并复用 `MiuixOverscrollEffect(clipToBounds = false)`，传给支持 `overscrollEffect` 的滚动组件。默认仍裁剪。 [RC 6 发布说明](https://github.com/compose-miuix-ui/miuix/releases/tag/v0.9.5-rc06) · [越界效果源码](https://github.com/compose-miuix-ui/miuix/blob/5c732e1181e5d7d1d19b36fcd1c93fdc6cc5014e/miuix-ui/src/commonMain/kotlin/top/yukonga/miuix/kmp/utils/OverscrollFactory.kt)
 
 ## 连续圆角
 

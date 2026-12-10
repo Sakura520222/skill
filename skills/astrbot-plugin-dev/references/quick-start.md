@@ -18,7 +18,7 @@ astrbot_plugin_example/
   requirements.txt      # 有第三方依赖时添加
 ```
 
-[示例资产](../assets/astrbot_plugin_example/) 可直接复制到开发实例的 `data/plugins/astrbot_plugin_example/`。其中 `/skill_ping` 回复配置中的问候语与发送者名称。使用前修改插件 `name`、`display_name`、作者、仓库地址以及类名/指令，避免与其他插件冲突；示例仓库地址是模板占位值。已有插件请只取需要的片段。
+[示例资产](../assets/astrbot_plugin_example/) 可复制到开发实例的 `data/plugins/astrbot_plugin_example/`。其中 `/skill_ping` 回复配置中的问候语与发送者名称，同时向其他插件提供 `greeting` 服务。完整资产要求 AstrBot 4.30.4 或更新版本。使用前修改插件 `name`、`display_name`、作者、仓库地址以及类名和指令，示例仓库地址为占位值。只需消息指令，或要兼容更早版本时，参考下方最小 handler。
 
 ## 入口和 handler
 
@@ -53,4 +53,4 @@ class HelloPlugin(Star):
 
 可实现 `async def terminate(self)` 清理插件创建的客户端、定时器和后台任务。创建任务时保留句柄，卸载时取消并等待结束；不要取消 AstrBot 或其他插件的任务。异步初始化入口按目标版本的 `Star` 类确认。
 
-修改代码后在 WebUI 的插件卡片重载；加载失败时插件仍留在 `已安装` 页并标记 `加载失败`，修复后点卡片上的刷新图标重载。确认配置更新与后台任务不会因反复重载而重复注册或遗留。发布要求另见 [publishing.md](publishing.md)。
+修改代码后在 WebUI 的插件卡片重载；加载失败时修复问题，再从卡片重试。AstrBot 4.30.4 起，插件可对已知目标调用 `ok, error = await context.reload_star(star_name)`。传入目标元数据中的精确 `name`，首次加载还要求 `data/plugins/` 下的目录同名。处理失败返回值，并验证重载时配置与后台任务的清理。发布见 [publishing.md](publishing.md)。

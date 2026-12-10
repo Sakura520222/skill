@@ -106,7 +106,7 @@ QQ 官方按钮回调回复含媒体时，`v4.30.0-alpha.1` 已包含适配器�
 
 ## 媒体构造
 
-`v4.30.3` 已修复 QQ 官方 `Comp.At(qq="all")` 被静默丢弃的问题，支持群聊和频道中的 @全体，私聊不输出该标记。群聊仍需核对 `allow_at_everyone` 与平台权限。主分支还将分媒体后的会话消息逐块发送，不能据单个 `send_message()` 成功就假定每种媒体组合均可用。 [发布说明](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.3)
+`v4.30.3` 已修复 QQ 官方群聊和频道的 `Comp.At(qq="all")`，私聊不输出该标记。群聊仍需核对 `allow_at_everyone` 与平台权限。`v4.30.4` 的 QQ 官方 Webhook 会发送拆分后的各段媒体；目标不可路由时抛出错误，全部发送失败时不触发 `OnAfterMessageSentEvent`。用实际媒体组合验证平台发送结果。 [发布说明](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.4)
 
 | 内容 | 构造方式与限制 |
 | --- | --- |

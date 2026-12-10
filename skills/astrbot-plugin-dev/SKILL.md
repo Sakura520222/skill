@@ -3,21 +3,22 @@ name: astrbot-plugin-dev
 description: 开发、修改和调试 AstrBot Python 插件（Star），处理消息指令、事件钩子、插件配置、LLM 工具、存储及 WebUI 视图，并准备插件发布。Use for AstrBot plugin development; 不用于普通机器人使用问答或独立的 NapCat/OneBot 服务开发。
 license: AGPL-3.0-or-later
 metadata:
-  version: "1.8.0"
-  documentation_snapshot: "2026-12-08"
+  version: "1.9.0"
+  documentation_snapshot: "2026-12-10"
 ---
 
 # AstrBot 插件开发
 
 根据用户目标，在已有插件中完成改动，或创建可被 AstrBot 加载的新插件。先确认项目的 AstrBot 版本、目标消息平台、已有代码和依赖；只读取本次功能涉及的参考文件。
 
-发布基线是 `v4.30.3`，资料另核对到 `master@a98b7b81`。QQ 官方 `At(qq="all")` 的群聊与频道支持已进入发布版；跨会话 `send_message_to_user` 始终要求管理员权限。主分支新增 waiter 的立即注册与显式清理接口、补充模型选择器和侧栏标题回退说明，不应据版本字符串假定发布构件已包含这些变更。 [版本与来源](references/sources.md)
+来源和发布基线均为 `v4.30.4`。使用插件间服务、插件依赖声明、`Context.reload_star()` 或独立页面侧栏图标前，核对消费项目的 AstrBot 版本。跨会话 `send_message_to_user` 始终要求管理员权限。 [版本与来源](references/sources.md)
 
 ## 按任务选读
 
 | 任务 | 参考文件 |
 | --- | --- |
 | 新插件、目录、metadata、生命周期、开发环境 | [quick-start.md](references/quick-start.md) |
+| 插件间服务、生命周期和版本化插件依赖 | [plugin-services.md](references/plugin-services.md) |
 | 命令、参数、指令组、权限、事件钩子、阻止传播 | [events.md](references/events.md) |
 | 被动回复、主动推送、消息链、媒体和交互按钮 | [messaging.md](references/messaging.md) |
 | 配置 Schema、用户/会话选择器、KV 和持久化文件 | [config-storage.md](references/config-storage.md) |

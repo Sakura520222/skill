@@ -60,9 +60,9 @@ Codex 中输入：
 
 ## astrbot-plugin-dev
 
-基于 AstrBot 官方插件开发文档，附带按需读取的参考资料、最小插件示例、固定来源提交和可复现打包工具。技能 **1.8.0** 的快照于 **2026-12-08** 核对，固定到 `master@a98b7b81`，发布基线为 `v4.30.3`。 [固定提交](https://github.com/AstrBotDevs/AstrBot/commit/a98b7b811fd066dc292e68a012320bc621a943b2)
+基于 AstrBot 官方插件开发文档，附带按任务查阅的参考资料、插件示例与固定来源清单。技能 **1.9.0** 于 **2026-12-10** 核对，固定到发布标签 `v4.30.4`。 [固定提交](https://github.com/AstrBotDevs/AstrBot/commit/a5fc0afea9277c586f21d366b618a239c438451d)
 
-本轮补充必填元数据、模型选择器、侧栏标题回退、插件 Skill 文档迁移及 waiter 立即注册 / 清理的主分支边界；发布版已包含 QQ 官方 @全体修复和跨会话工具管理员约束。 [发布说明](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.3) · [来源与版本](skills/astrbot-plugin-dev/references/sources.md)
+包含插件间服务、版本化插件依赖、`Context.reload_star()` 和独立视图的侧栏图标。示例插件同时提供消息指令与可被其他插件调用的问候服务。 [发布说明](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.4) · [来源与版本](skills/astrbot-plugin-dev/references/sources.md)
 
 覆盖内容：
 
@@ -115,9 +115,9 @@ npx --yes skills add . --skill material3-expressive --agent universal --global -
 
 ## miuix-guidance
 
-提供 Miuix 的依赖选择、主题、设置页、弹层、导航、图标及模糊 / 玻璃 / 连续圆角指导。技能 **1.7.0** 的快照于 **2026-12-08** 核对，固定到已发布的 `0.9.5-rc05`。 [固定提交](https://github.com/compose-miuix-ui/miuix/commit/a5e9370f2d553ff5c5c2c559df088a4312b0eced) · [RC 5 发布说明](https://github.com/compose-miuix-ui/miuix/releases/tag/v0.9.5-rc05)
+提供 Miuix 的依赖选择、主题、设置页、弹层、导航、图标及模糊 / 玻璃 / 连续圆角指导。技能 **1.8.0** 于 **2026-12-10** 核对，固定到 `0.9.5-rc06`。 [固定提交](https://github.com/compose-miuix-ui/miuix/commit/5c732e1181e5d7d1d19b36fcd1c93fdc6cc5014e) · [RC 6 发布说明](https://github.com/compose-miuix-ui/miuix/releases/tag/v0.9.5-rc06)
 
-RC 5 指南补充 `AddWithCircleBottom` 与渐进模糊常量移除、Monet 配色、玻璃弹层动效和独立 JVM 坐标说明，保留 RC 3 / RC 4 迁移边界。稳定版 `0.9.4` 的依赖选择仍可查阅，Android Blur 要求 API 33；设置页历史编译记录仍为 RC 4，本轮未重跑 Gradle。
+RC 6 指南更新 `rememberLayerBackdrop` 的参数和采样示例、底部导航栏安全区行为及玻璃组件说明。稳定版为 `0.9.4`，Android Blur 构件仍要求 API 33。 [来源与版本](skills/miuix-guidance/references/sources.md)
 
 安装命令：
 

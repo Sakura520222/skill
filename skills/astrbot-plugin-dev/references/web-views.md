@@ -1,12 +1,24 @@
 # 插件可视化视图与 Web API
 
-先核对目标版本的 `astrbot.api.web` 和 bridge。ChatUI 消息和工作台宿主见 [chatui-views.md](chatui-views.md)。来源：[独立插件页面、共享 Bridge 和 Web API 文档](https://github.com/AstrBotDevs/AstrBot/tree/1d4373430fe6e7eefb8033485f6df511c048dbc8/docs/zh/dev/star/guides/plugin-views)。
+先核对目标版本的 `astrbot.api.web` 和 bridge。ChatUI 消息和工作台宿主见 [chatui-views.md](chatui-views.md)。来源：[独立插件页面、共享 Bridge 和 Web API 文档](https://github.com/AstrBotDevs/AstrBot/tree/a5fc0afea9277c586f21d366b618a239c438451d/docs/zh/dev/star/guides/plugin-views)。
 
 ## 结构和连接
 
 简单设置优先 `_conf_schema.json`。独立页面入口是 `views/<view_name>/index.html`，兼容旧的 `pages/`。只扫描一级子目录的 `index.html`。支持新版视图声明的版本可在 `metadata.yaml` 填 `views`，条目可以是仅含视图名的字符串或完整声明，默认 `target` 为 `plugin_page`，未声明的目录仍可自动发现。
 
-侧栏标题优先使用视图本地化标题，其次用 `views[].title`，都没有时显示视图目录名。`display_name` 是插件本身的展示名，不能代替视图标题。配置翻译时按当前语言、`zh-CN`、`en-US` 查找；参见 [国际化](i18n.md)。
+侧栏标题优先使用视图本地化标题，其次用 `views[].title`，都没有时显示视图目录名。`display_name` 是插件本身的展示名。配置翻译时按当前语言、`zh-CN`、`en-US` 查找。 [国际化](i18n.md)
+
+AstrBot 4.30.4 起，独立页面可在 `metadata.yaml` 中声明 `views[].icon`。使用相对插件根目录的 PNG、WebP 或自包含 SVG 路径，并将该文件随插件发布。图标缺失或加载失败时依次回退到根目录 `logo.png` 和默认拼图。按插件分组时，分组标题使用插件标志。
+
+```yaml
+views:
+  - name: status
+    target: plugin_page
+    title: 运行状态
+    icon: views/status/status.svg
+```
+
+此例要求包内包含 `views/status/index.html` 和 `views/status/status.svg`。
 
 后端在构造函数注册带插件名前缀的路由：
 

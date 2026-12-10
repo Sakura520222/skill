@@ -42,7 +42,7 @@ waiter 回调使用 `await reply.send(...)`，不可 `yield`。是否继续由 `
 
 ## 提前注册与清理（主分支快照）
 
-`master@a98b7b81` 的 `SessionWaiter` 新增同步 `start_wait(handler, timeout)`，立即注册并返回可等待的完成 Future；调用方必须在 `finally` 调用 `close()`，包括异步准备阶段抛错、取消或已超时的情况。`register_wait()` 仍负责等待及自动清理，普通插件优先使用上面的装饰器。需要先注册再进行异步准备以避免漏收消息时，按目标构建核对该内部接口；不要假定 `v4.30.3` 标签已提供它，也不要沿用已移除的私有 `_cleanup()`。
+在 `v4.30.4` 的 `SessionWaiter` 中，`start_wait(handler, timeout)` 同步完成注册并返回可等待的 Future。需要先注册再做异步准备时，用 `try/finally` 确保异常、取消或超时后仍调用 `close()`。`register_wait()` 负责等待和自动清理，普通插件优先使用上面的装饰器。跨版本使用内部接口前核对目标构建的源码。
 
 ## 控制与隔离
 
