@@ -29,7 +29,7 @@
 
 - **导入**：`@/components/liquid-glass/glass-select`
 - **Props**：`label: ReactNode`（必填）、`options: GlassSelectOption[]`（`{ value, label, disabled? }`）、`value` / `defaultValue`、`onValueChange`、`placeholder`、`disabled`、`name`、`tempo`、`className`。
-- 控件固定行高为 `48px`，触发后从原位置拉出选项清单并保持一致宽度或自动适配。
+- 控件固定行高为 `48px`，触发后从原位置拉出选项清单并保持一致宽度或自动适配；`3.4.25` 起较长的选项列表会更早进入滚动，不再无限撑高。
 
 ### GlassDropdownMenu（Open）与按钮组挂载
 
@@ -50,7 +50,7 @@
 ### GlassMenu（Grow）
 
 - **导入**：`@/components/liquid-glass/glass-menu`
-- 触发钮同样在打开后融为菜单主体。`GlassMenuContent` 默认 `side = 'bottom'`、`align = 'start'`、`sideOffset = 8`；子菜单 `GlassMenuSubContent` 默认 `sideOffset = 14`、`alignOffset = -6`。
+- 触发钮同样在打开后融为菜单主体。`GlassMenuContent` 默认 `side = 'bottom'`、`align = 'start'`、`sideOffset = 8`；子菜单 `GlassMenuSubContent` 默认 `sideOffset = 14`、`alignOffset = -6`。`3.4.6` 起打开动画按 iOS 26 菜单的方式带速度感：面板朝其方位掷出、略微越过再落回。
 - 同样支持放入 `GlassButtonGroup` 内以 `<GlassMenuTrigger asChild>` 挂载在 `GlassButtonGroupItem` 上。
 - 完整支持：`GlassMenuCheckboxItem`、`GlassMenuRadioGroup` + `GlassMenuRadioItem`、`GlassMenuGroup` + `GlassMenuLabel`、`GlassMenuShortcut`、`GlassMenuSeparator`、`GlassMenuSub` + `GlassMenuSubTrigger` + `GlassMenuSubContent`。
 
@@ -106,7 +106,7 @@
 
 ## sweepPage 与全屏转场（Turn）
 
-导入自 `@/components/liquid-glass/glass-sweep`（或经 `GlassActionButton` 的 `sweep` prop 触发）。利用 View Transitions API 与极光波浪 WebGL2 着色器切分新旧页面，在极光浪峰后完成界面过渡。
+导入自 `@/components/liquid-glass/glass-sweep`（或经 `GlassActionButton` 的 `sweep` prop 触发）。利用 View Transitions API 与极光波浪 WebGL2 着色器切分新旧页面，在极光浪峰后完成界面过渡。`3.4.9` 起波浪对浅色页面自动使用更亮的着色（深色页仍为偏暗的调子）；`3.4.10` 起离开的光带会先聚拢再扫出，等待动作完成期间页面不再保持前倾，只在成功时短暂向波浪出发侧倾入。
 
 ```tsx
 import { sweepPage, sweepFrom } from '@/components/liquid-glass/glass-sweep'
@@ -142,7 +142,7 @@ if (!ran) {
 
 - **`GlassLayerProps`**：`material = 'clear' | 'tinted'`、`droplet = 'none' | 'apart' | 'merged'`、`tint = 0.6`、`blur = 0`、`backdrop`（背景采集器选择器，通常省略默认 `document.body`）、`live = false`（仅背景是视频/持续动效时设为 `true`）、`slack`（`0` 或 `{ x, y, fixedWidth }`，控制内容变换随动松弛度）、`except`、`trigger`、`disabled = false`、`swell = true`、`pulse`、`pulseHold`、`pull = true`、`restHeight`、`optics?: GlassOptics`。
 - **`GlassOptics` 常见光学项**：
-  - 色彩与边框：`tintColor`、`borderColor`、`borderAlpha`、`borderWidth`、`outlineColor`、`outlineAlpha`、`outlineWidth`、`dark?: { tint?, tintColor?, borderColor?, borderAlpha?, outlineColor?, outlineAlpha? }`
+  - 色彩与边框：`tintColor`、`borderColor`、`borderAlpha`、`borderWidth`、`outlineColor`、`outlineAlpha`、`outlineWidth`、`dark?: { tint?, tintColor?, borderColor?, borderAlpha?, outlineColor?, outlineAlpha? }`。`3.2.12` 起玻璃边框按页面实际的绘制方式一次只显示一侧，与 DOM 边框渲染一致
   - 折射与边缘：`bendMode?: 'edge' | 'radial' | 'bezel'`、`bendDepth`、`bendCurve`、`refraction`、`dispersion`、`magnify`、`zoom`
   - 磨砂与反射：`frostMix`、`frostEdge`、`saturation`、`clearBlur`、`clearBlurEdge`、`rimShine`、`light`、`rim`、`rimWidth`、`bevel`、`fresnel`、`inner`、`reflection`、`caustic`、`mirror`、`cursorLight`
   - 阴影：`shadow`、`shadowSoftness`、`shadowOffset`、`shadowFlush`

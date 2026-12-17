@@ -60,9 +60,9 @@ Codex 中输入：
 
 ## astrbot-plugin-dev
 
-基于 AstrBot 官方插件开发文档，附带按任务查阅的参考资料、插件示例与固定来源清单。技能 **1.9.0** 于 **2026-12-10** 核对，固定到发布标签 `v4.30.4`。 [固定提交](https://github.com/AstrBotDevs/AstrBot/commit/a5fc0afea9277c586f21d366b618a239c438451d)
+基于 AstrBot 官方插件开发文档，附带按任务查阅的参考资料、插件示例与固定来源清单。技能 **1.9.1** 于 **2026-12-17** 核对，固定到发布标签 `v4.30.5`。 [固定提交](https://github.com/AstrBotDevs/AstrBot/commit/153d3f119fbb090e3967e372856e661e30c23bc0)
 
-包含插件间服务、版本化插件依赖、`Context.reload_star()` 和独立视图的侧栏图标。示例插件同时提供消息指令与可被其他插件调用的问候服务。 [发布说明](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.4) · [来源与版本](skills/astrbot-plugin-dev/references/sources.md)
+包含插件间服务、版本化插件依赖、`Context.reload_star()`、独立视图的侧栏图标，以及 `get_astrbot_version()` 运行时版本读取和侧栏分组说明。示例插件同时提供消息指令与可被其他插件调用的问候服务。 [发布说明](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.5) · [来源与版本](skills/astrbot-plugin-dev/references/sources.md)
 
 覆盖内容：
 
@@ -79,7 +79,7 @@ Codex 中输入：
 
 ## coui-guidance
 
-COUI 开发指南覆盖 Compose / KMP 依赖接入、主题、设置页、弹层、导航、模糊效果，以及从 Miuix 或旧版 COUI 迁移。技能 **1.0.0** 以已发布的 COUI `2.1.0` 为基线，附有设置页示例和可校验的来源清单。 [COUI 发布说明](https://github.com/suqi8/coui/releases/tag/v2.1.0) · [官方文档](https://suqi8.github.io/coui/) · [来源与版本](skills/coui-guidance/references/sources.md)
+COUI 开发指南覆盖 Compose / KMP 依赖接入、主题、设置页、弹层、导航、模糊效果，以及从 Miuix 或旧版 COUI 迁移。技能 **1.1.0** 以已发布的 COUI `2.3.0` 为基线，覆盖 ColorOS 17 深色风格、系统字体与 `LocalPanelMaterialBlur`，附有设置页示例和可校验的来源清单。 [COUI 发布说明](https://github.com/suqi8/coui/releases/tag/v2.3.0) · [官方文档](https://suqi8.github.io/coui/) · [来源与版本](skills/coui-guidance/references/sources.md)
 
 在仓库根目录从本地安装：
 
@@ -91,7 +91,7 @@ npx --yes skills add . --skill coui-guidance --agent universal --global --yes
 
 ## liquid-glass-ui
 
-Liquid Glass UI 开发指南面向 React 19 与 Tailwind CSS v4 项目，涵盖 20 个组件 / 功能与底层原语的 Registry 安装、导入路径分离、光学定制、`dom-snapshot` 限制及排查。技能 **1.1.0** 固定于 `54339a38`，同步文档变更版 `3.2.4`，新增 `GlassDateReel`、固定 `shadcn@4.24.1` 并明确演示内容只作占位；`package.json` 仍为 `3.1.5`，不把文档号当作 npm 发布版。 [固定源码](https://github.com/bilalgursen/liquid-glass/tree/54339a38f2c8df4fd52243ece1e813cc4eeeaa86) · [官方文档](https://liquidglass.onemorethink.dev/docs) · [来源与版本](skills/liquid-glass-ui/references/sources.md)
+Liquid Glass UI 开发指南面向 React 19 与 Tailwind CSS v4 项目，涵盖 22 个组件 / 功能与底层原语的 Registry 安装、导入路径分离、光学定制、`dom-snapshot` 限制及排查。技能 **1.2.0** 固定于默认分支 `eb79ea77`，同步文档变更版 `3.4.26`，新增 `GlassCarousel` 轮播与 `GlassCounter` 数字滚轮；上游无 npm 发布版，不把文档号当作发布版。 [固定源码](https://github.com/bilalgursen/liquid-glass/tree/eb79ea775ff7f099145a2731c4468dc756337fbf) · [官方文档](https://liquidglass.onemorethink.dev/docs) · [来源与版本](skills/liquid-glass-ui/references/sources.md)
 
 在仓库根目录从本地安装：
 

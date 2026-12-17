@@ -25,6 +25,8 @@ Modifications dated 2026-12-01: refreshed the master snapshot and documented
 plugin contributors, project links, update previews, and MCP tool namespaces.
 Modifications dated 2026-12-10: pinned v4.30.4 and added plugin service,
 versioned dependency, reload and view icon guidance with a service example.
+Modifications dated 2026-12-17: pinned v4.30.5 and documented the runtime
+version accessor and sidebar grouping and title disambiguation behavior.
 This adapted work is distributed under AGPL-3.0-or-later, without warranty.
 All bundled instructions and executable helpers are provided in source form.
 

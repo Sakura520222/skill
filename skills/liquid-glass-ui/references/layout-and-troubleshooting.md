@@ -28,10 +28,12 @@
 | --- | --- |
 | 纯色背景、`linear-gradient`、`radial-gradient`、`background-image` | `box-shadow` 与外阴影特效 |
 | 元素边框、文本排版与常规字体 | CSS 伪元素 `::before` / `::after` |
-| 内联 `<svg>`、`<canvas>`、`<img>`、`<video>`（支持 `object-fit`） | `conic-gradient`、CSS `mask`、`rotate` 旋转变换与 CSS `filter` |
-| 标准布局与容器自带 `backdrop-filter` 模糊 | 无 CORS 允许头的跨域外链 `<img>`（为保护 Canvas 污染会被主动跳过） |
+| 单一渐变构成的 `mask`（如边缘渐隐）；`3.2.5` 起关闭的 `<details>` 只绘制其 `<summary>`，`content-visibility: hidden` 元素不再带出其内容 | `conic-gradient`、复合 `mask`、`rotate` 旋转变换与 CSS `filter` |
+| 内联 `<svg>`、`<canvas>`、`<img>`、`<video>`（支持 `object-fit`） | 无 CORS 允许头的跨域外链 `<img>`（为保护 Canvas 污染会被主动跳过） |
+| 标准布局与容器自带 `backdrop-filter` 模糊 | — |
 
 - **外链图片最佳实践**：清晰玻璃背后如果放摄影背景图或头像，应尽量托管于同源路径，或确保 CDN/图床响应头返回正确的 `Access-Control-Allow-Origin` 并配对 `crossOrigin="anonymous"`。
+- **`3.2.5` 修复**：此前关闭的 `<details>` 和 `content-visibility: hidden` 元素的内容也会被拍进快照，玻璃在倾斜或旋转的页面上会显现屏幕上不存在的元素；升级后不再出现，排查"玻璃里多出看不见的内容"时先核对版本。
 
 ---
 

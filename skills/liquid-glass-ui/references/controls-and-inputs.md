@@ -1,6 +1,6 @@
 # 交互控件、表单与输入组件
 
-> 覆盖按钮、状态操作、选项卡、微章、滑块解锁、卡片、按钮组、WebGL2 原生画布表单控件、输入框与全局搜索。
+> 覆盖按钮、状态操作、选项卡、微章、滑块解锁、卡片、按钮组、WebGL2 原生画布表单控件、输入框、全局搜索、轮播浏览与数字滚轮。
 
 ## 目录与导入路径速查
 
@@ -13,11 +13,13 @@
 | `GlassSlideToConfirm` | 是 | `@/components/liquid-glass/glass-slide-to-confirm` |
 | `GlassCard` | 是 | `@/components/liquid-glass/glass-card` |
 | `GlassButtonGroup*` | 是 | `@/components/liquid-glass/glass-button-group` |
+| `GlassCounter` | 是 | `@/components/liquid-glass/glass-counter` |
 | `RangeSlider` | **否** | `@/components/liquid-glass/controls/RangeSlider` |
 | `Switch` | **否** | `@/components/liquid-glass/controls/Switch` |
 | `Checkbox`、`useGlassCap` | **否** | `@/components/liquid-glass/controls/Checkbox` |
 | `GlassInput`、`GlassInputError` | **否** | `@/components/liquid-glass/glass-input` |
 | `GlassSearch` | **否** | `@/components/liquid-glass/glass-search` |
+| `GlassCarousel*` | **否** | `@/components/liquid-glass/glass-carousel` |
 
 ---
 
@@ -55,7 +57,7 @@
 | `resetAfter` | `number` | `0` | 成功后自动拆开水滴并复位的毫秒数；`0` 表示保持融合 |
 | `resetKey` | `unknown` | — | 数值变化时立即复位，且丢弃进行中异步结果 |
 | `icon` | `ReactNode` | 右箭头 | 独立水滴内部图标 |
-| `sweep` | `boolean \| GlassActionSweep` | `false` | 成功后跨屏光带/波浪切屏；传 `{ change, from, colors, tune }` 可在波浪扫过时切换路由或状态 |
+| `sweep` | `boolean \| GlassActionSweep` | `false` | 成功后跨屏光带/波浪切屏；传 `{ change, from, colors, tune }` 可在波浪扫过时切换路由或状态。`3.4.10` 起等待期间页面不再持续前倾，成功时才向波浪出发侧轻微倾入，光带先聚拢再扫过 |
 | `material` / `size` / `tint` | 同按钮（`size` 含 `'sm' \| 'md' \| 'lg'`） | `'clear'` / `'md'` | 不含 `'xl'` |
 
 - `GlassActionSweep.change` 会在浏览器 View Transition 中执行：若为同步状态变更或路由跳转，需保证 `change()` 返回或 resolve 时新视图已经渲染完毕。
@@ -130,11 +132,12 @@
 | Prop | 默认值 | 说明 |
 | --- | --- | --- |
 | `value` / `onChange` | `50` / — | 数值与变更回调（传 `value` 时受控同步，省略时支持局部状态演示） |
-| `min` / `max` / `step` | `0` / `100` / `1` | 数值区间与步进 |
+| `min` / `max` / `step` | `0` / `100` / `1` | 数值区间与步进；`3.4.19` 起拖动拇指与方向键走同一套步进 |
 | `label` / `name` | `'Volume'` / — | 可见及无障碍标签与表单字段名 |
 | `size` | `'md'` (`'sm' \| 'md' \| 'lg' \| 'xl'`) | 尺寸等级 |
 | `startIcon` / `endIcon` | `'none'` / `'none'` | `IconName`（见 `setup.md` 内置 13 图标） |
-| `showValue` | `true` | 是否展示当前值读数 |
+| `showValue` | `true` | 是否展示当前值读数；读数由 `GlassCounter`（`follow` 模式）按数字滚轮方式滚动到新值 |
+| `lensScale` | `1` | 按住时放大透镜的缩放倍率，有下限（透镜不会矮于静止拇指）；调小可让持有的透镜更收敛 |
 | `theme` / `color` | 跟随页面 / 主题 accent | `'light' \| 'dark'` 局部覆盖与高亮强调色 |
 | 光学参数 | `restFrost = 1`、`refraction = 37`、`dispersion = 0.12`、`rimIntensity = 0.55`、`magnification = 0` | 物理玻璃精细参数，通常保持默认 |
 | 动效参数 | `motionStretch = 3`、`motionSmoothing = 30`、`pressSpeed = PRESS.omega`、`pressBounce = 1 - PRESS.zeta` | 形变伸展与按压弹簧阻尼参数 |
@@ -184,7 +187,56 @@ import { GlassInput, GlassInputError } from '@/components/liquid-glass/glass-inp
 | `empty` / `limit` | `'No results'` / `50` | 无结果文案与最多渲染结果条数 |
 | `material` / `tint` / `blur` / `tempo` | `'clear'` / `0.74` / `3.5` / 跟随全局 | 同 `GlassLayer`；支持 `optics` 覆盖 |
 
-- 若要缩短打开/收回速度，设 `tempo="quick"` 会自动切到预设常量 `SEARCH_QUICK`（打开 row 250ms、关闭 200ms），标准模式采用 `SEARCH`。
+- 若要缩短打开/收回速度，设 `tempo="quick"` 会自动切到预设常量 `SEARCH_QUICK`（打开 row 250ms、关闭 200ms），标准模式采用 `SEARCH`。`3.4.22` 起一次较慢的异步搜索结果不会污染随后发起的新搜索；`3.4.24` 调整了输入框下划线跟随最后一个字符的表现。
+
+## GlassCounter（Roll）
+
+`3.4.7` 新增，从根 `index.ts` 或 `@/components/liquid-glass/glass-counter` 导入。数字的每一位在 0–9 竖鼓上滚动到新值；它不是玻璃组件，无 npm 依赖，替代此前演示里 `@number-flow/react` 的角色（上游依赖已移除 number-flow）。
+
+```tsx
+import { GlassCounter } from '@/components/liquid-glass'
+
+<GlassCounter value={distance[range]} locales="en-US" />
+```
+
+| Prop | 类型 / 默认 | 说明 |
+| --- | --- | --- |
+| `value` | `number`（**必填**） | 展示的数值；格式化用 `Intl.NumberFormat` |
+| `follow` | `boolean` / `false` | `true` 时鼓轮按数值增减方向转动（滑块读数场景）；默认始终向前滚 |
+| `locales` / `format` | `Intl.LocalesArgument` / `Intl.NumberFormatOptions` | 数字格式与语言区域 |
+| `className` | `string` | 布局与排版样式；建议配合 `tabular-nums` |
+
+数字在页面上先静态渲染再接管，SSR 首屏无闪烁；系统开启减弱动效时直接跳到新值。`RangeSlider` 的 `showValue` 读数内部就是 `GlassCounter`（`follow` 模式）。
+
+## GlassCarousel（Browse）
+
+`3.4.0` 新增，从 `@/components/liquid-glass/glass-carousel` 子路径导入，**不在根 `index.ts` 导出，也不在 Registry `liquid-glass.json` 条目内**——只有整目录拷贝源码的安装方式可用。当前滑片居中，两侧邻片依远近缩小变暗；下方是圆点胶囊（当前点为长条）和玻璃前后按钮，`interval` 开启自动播放时再加播放 / 暂停钮，点的长条按片时长填充。
+
+```tsx
+import {
+  GlassCarousel,
+  GlassCarouselSlides,
+  GlassCarouselItem,
+  GlassCarouselControls,
+} from '@/components/liquid-glass/glass-carousel'
+
+<GlassCarousel aria-label="新品">
+  <GlassCarouselSlides fade bend>
+    <GlassCarouselItem>…</GlassCarouselItem>
+    <GlassCarouselItem>…</GlassCarouselItem>
+  </GlassCarouselSlides>
+  <GlassCarouselControls />
+</GlassCarousel>
+```
+
+| 组件 | 关键 Props 与默认 | 说明 |
+| --- | --- | --- |
+| `GlassCarousel` | `orientation = 'horizontal'`、`slideSize`（`min(72cqw, 308px)`，竖排为高 `min(60cqh, 308px)`）、`height = '32rem'`（仅竖排）、`controller`、`interval`（ms，默认 5000）、`defaultPlaying` | 容器；`orientation="vertical"` 时整体转为纵向列，控件分列在两侧；首次可见时播放钮从圆点胶囊末端以水滴方式长出（`CAROUSEL.arrive`） |
+| `GlassCarouselSlides` | `fade`（`false`；两端失焦渐隐，可传 `{ edge, blur }`）、`bend`（`false`；两端厚玻璃弯折经过的滑片，可传 `CAROUSEL.bend` 的子集）、`className`、`contentClassName` | 滑片窗口；默认 `rounded-[20px]`、片间距 `gap-4`。触屏端 `3.4.15`–`3.4.18` 逐步收敛：默认朴素端部，需要时显式开 `fade`，玻璃端部在触屏恢复 |
+| `GlassCarouselItem` | `children` 或 `({ index, active, inView }) => ReactNode` | 单片内容；函数子级可按状态渲染 |
+| `GlassCarouselControls` | `children` 可省 | 默认渲染 播放（有 `interval` 时）+ 圆点 + 前后钮；可自行放入 `GlassCarouselPlay`、`GlassCarouselIndicators`（`count` 供 SSR 首帧、`label` 命名圆点）、`GlassCarouselPrevious`、`GlassCarouselNext`（均为 `material` / `tint` 的圆钮） |
+
+拖拽、惯性轻扫、触控板横滑、方向键和控件都能浏览；验证键盘顺序、自动播放的暂停行为与 `prefers-reduced-motion` 下的表现。
 
 ## GlassDateReel（Spin）
 
@@ -215,4 +267,4 @@ import { GlassDateReel } from '@/components/liquid-glass/glass-date-reel'
 | `intro` | `boolean` / `true` | 首次展示的滚轮入场；减弱动效时直接到目标值并淡入 |
 | `name` / `form` / `required` / `disabled` / `readOnly` | 表单属性 | `name` 对应提交的 ISO 字符串；用 Field label、`aria-label` 或 `aria-labelledby` 命名 |
 
-Tab 在分段间移动，方向键、Page Up/Down、Home/End 和数字编辑当前段。触摸操作不会强制弹出键盘。`3.2.3` 修复了 iPhone 滚动时系统选区黑块，以及不刷新页面切换 `<html lang>` 后月份 / 时钟不更新的问题；验证区域切换时值保留、边界、只读、键盘与减弱动效。不要将没有时区的字符串自动当作 UTC；按消费项目业务明确时区与存储转换。
+Tab 在分段间移动，方向键、Page Up/Down、Home/End 和数字编辑当前段。触摸操作不会强制弹出键盘。`3.2.3` 修复了 iPhone 滚动时系统选区黑块，以及不刷新页面切换 `<html lang>` 后月份 / 时钟不更新的问题；`3.4.23` 起鼠标滚轮在系统开启减弱动效时也可用。验证区域切换时值保留、边界、只读、键盘与减弱动效。不要将没有时区的字符串自动当作 UTC；按消费项目业务明确时区与存储转换。

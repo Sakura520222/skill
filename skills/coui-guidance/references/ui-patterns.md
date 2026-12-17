@@ -18,7 +18,7 @@ fun AppTheme(mode: ColorSchemeMode, content: @Composable () -> Unit) {
 }
 ```
 
-系统、手动亮暗和 Monet 模式见 `ColorSchemeMode`。设置自定义 `keyColor` 时，把它和模式一同作为 `remember` 的 key。已有完整自定义色板时也可使用 `COUITheme(colors = …)`。页面背景、卡片、面板与文字分别使用与用途匹配的 `COUITheme.colorScheme`、`COUITheme.textStyles`。例如设置页背景用 `backgroundWithCard`，浮层面板使用 `surface`，主要文字使用 `labelPrimary`。 [主题](https://suqi8.github.io/coui/zh_CN/guide/theme) · [颜色](https://suqi8.github.io/coui/zh_CN/guide/colors)
+系统、手动亮暗和 Monet 模式见 `ColorSchemeMode`。设置自定义 `keyColor` 时，把它和模式一同作为 `remember` 的 key。已有完整自定义色板时也可使用 `COUITheme(colors = …)`。深色页面的抬升风格由 `DarkStyle` 控制：`ThemeController(darkStyle = DarkStyle.Enhanced/Medium/Gentle)` 固定一种，传 `null` 跟随系统；Android 上文本经 `COUITheme.fontFamily` 使用系统字体，权重与 ColorOS 及主题商店字体一致。页面背景、卡片、面板与文字分别使用与用途匹配的 `COUITheme.colorScheme`、`COUITheme.textStyles`。例如设置页背景用 `backgroundWithCard`，浮层面板使用 `surface`，主要文字使用 `labelPrimary`。 [主题](https://suqi8.github.io/coui/zh_CN/guide/theme) · [颜色](https://suqi8.github.io/coui/zh_CN/guide/colors)
 
 ## 设置页
 

@@ -7,6 +7,7 @@
 - **1.x 到 2.x**。主题槽重新命名且部分同名槽含义改变。旧 `onBackground` 映射为 `labelPrimary`，旧页面背景色 `surface` 对应 `backgroundWithCard`，旧面板色 `background` 在对话框、菜单和底部面板中对应新的 `surface`，其他位置按用途选 `backgroundElevated`。旧 `textStyles.main` 用 `bodyXL`。逐处检查亮暗主题并使用命名参数构建自定义色板。
 - **Tooltip、TabRow 与行分隔线**。旧 Tooltip 家族改为 `TooltipBox` 配合 `Tooltip`、`IconTooltip` 或 `ImageTooltip`。`TabRow` 是滑动标签栏，分段样式继续用 `TabRowWithContour`。`CardListGroup` 默认绘制行分隔线，清理迁移后重复的分隔线。
 - **2.0 到 2.1**。扩展图标把 `COUIIcons.Light.Settings` 等改成 `COUIIcons.Settings`，并更新扩展属性导入。导航轨颜色使用 `NavigationRailDefaults.itemColors()`；`FloatingAccessoryNavigationBar` 新增 `visible`，检查受影响的位置参数。弹层、按压反馈、标题栏和预测返回有行为变化，升级后在目标设备验证。 [升级指南](https://suqi8.github.io/coui/zh_CN/guide/upgrading) · [2.1.0 发布说明](https://github.com/suqi8/coui/releases/tag/v2.1.0)
+- **2.1 到 2.3**。`2.2.0` 无 API 删除但视觉随 ColorOS 17 校准：Android 文本改用系统字体，深色面板用 `DarkStyle` 抬升，悬浮元素阴影改按 libhwui 方式绘制且外扩更远（浮动内容周围留出空间），Chip 家族短暂获得 `materialEffect` 参数，`FloatingNavigationBar` 位于系统导航栏上方 8dp。`2.3.0` 移除 Chip、`SuggestionChip`、`IconChip`、`ChipGroup` 的 `materialEffect`（`ChipTab` 保留材质）；新增 `LocalPanelMaterialBlur`、`rememberLayerBackdrop(backgroundColor)`、`TopAppBarGlow(scrollOffsetPx)` 与 `LocalMaterialPageColor`。升级后核对芯片外观、深色页面亮度与页面模糊效果。 [2.2.0 发布说明](https://github.com/suqi8/coui/releases/tag/v2.2.0) · [2.3.0 发布说明](https://github.com/suqi8/coui/releases/tag/v2.3.0)
 
 ## 从症状定位
 

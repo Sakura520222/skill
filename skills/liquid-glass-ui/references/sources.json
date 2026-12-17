@@ -1,34 +1,34 @@
 {
-  "snapshot_date": "2026-12-08",
+  "snapshot_date": "2026-12-17",
   "repository": "bilalgursen/liquid-glass",
-  "commit": "54339a38f2c8df4fd52243ece1e813cc4eeeaa86",
-  "upstream_version_field": "3.1.5",
+  "commit": "eb79ea775ff7f099145a2731c4468dc756337fbf",
+  "upstream_version_field": "3.4.26",
   "release_verified": false,
   "license": "MIT",
   "requested_url": "https://liquidglass.onemorethink.dev/docs",
   "sources": [
     {
       "path": "README.md",
-      "blob_sha": "b09176b9ceb4d47930ea0392941e5ef121f4ba03",
-      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/54339a38f2c8df4fd52243ece1e813cc4eeeaa86/README.md",
+      "blob_sha": "5f24385b0dfc30f51a38cfb9ca9492d9e4292e62",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/README.md",
       "references": [
         "setup.md"
       ],
-      "sha256": "0c15bf6598e435c3f35378098588d56ed6d53998c504441ddd425f91e22b2664"
+      "sha256": "15d440934ec3308960d6b6f5ea54581a57efa6a8751d395d6d6b451a2b4fa2bc"
     },
     {
       "path": "package.json",
-      "blob_sha": "2a3463617761683a1fc403a06cfd95ee13ba9840",
-      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/54339a38f2c8df4fd52243ece1e813cc4eeeaa86/package.json",
+      "blob_sha": "8433575f1ff6ba1d28479f7e58106d9aa49ed265",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/package.json",
       "references": [
         "setup.md"
       ],
-      "sha256": "b48b44a4ca1915da4db7bc49c988b2709b4a5d998d6890348fa80a22d63ac2b7"
+      "sha256": "63496ebfb2beb46663bdc7cfc920e91f87b2e42e4ab30f278e136c120c16682a"
     },
     {
       "path": "components.json",
       "blob_sha": "e5682ad9d7a11ec50648eaaac91973959c899616",
-      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/54339a38f2c8df4fd52243ece1e813cc4eeeaa86/components.json",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/components.json",
       "references": [
         "setup.md"
       ],
@@ -37,7 +37,7 @@
     {
       "path": "src/styles.css",
       "blob_sha": "174d0ac0a4d59ccee3ab6fcdb829e9ebb2f5af9a",
-      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/54339a38f2c8df4fd52243ece1e813cc4eeeaa86/src/styles.css",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/styles.css",
       "references": [
         "setup.md",
         "layout-and-troubleshooting.md"
@@ -46,112 +46,112 @@
     },
     {
       "path": "src/docs/content.ts",
-      "blob_sha": "09fe556b18af74ab27cd1f99133ba0950166f003",
-      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/54339a38f2c8df4fd52243ece1e813cc4eeeaa86/src/docs/content.ts",
+      "blob_sha": "ffc91259d5663ade95a601114e2251521a9e4976",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/docs/content.ts",
       "references": [
         "setup.md",
         "controls-and-inputs.md",
         "overlays-and-motion.md",
         "layout-and-troubleshooting.md"
       ],
-      "sha256": "3d9854c9c6ff57cece5bfb52c858ab7b33a5fc03d93c788718192aaed10bcbe1"
+      "sha256": "5a645275cc9b53cb2591505243e138607630f2381ab49dfbcec6ffc1cc1f5f77"
     },
     {
       "path": "skills/liquid-glass/SKILL.md",
-      "blob_sha": "b6f19fe202960b72dd9e12769fc9dd3b1cba2e7e",
-      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/54339a38f2c8df4fd52243ece1e813cc4eeeaa86/skills/liquid-glass/SKILL.md",
+      "blob_sha": "560c86d7a0df89f8a19d72b2e24eefff4dde3c6a",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/skills/liquid-glass/SKILL.md",
       "references": [
         "setup.md",
         "controls-and-inputs.md",
         "overlays-and-motion.md",
         "layout-and-troubleshooting.md"
       ],
-      "sha256": "175bb29e757236540bf4cdf719d4413e30766ee80ee685570e3d34fe4add4d30"
+      "sha256": "5746f4a8ccf62c8c16718ae65c069412cec20ee1dca753e60bc958958b2cdbf9"
     },
     {
       "path": "skills/liquid-glass/references/layout.md",
-      "blob_sha": "95dfe2e3481530d68125584717f743d0d4be9136",
-      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/54339a38f2c8df4fd52243ece1e813cc4eeeaa86/skills/liquid-glass/references/layout.md",
+      "blob_sha": "109f9ec87a01786bd81d8a0ae6ab29fbca7c63f8",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/skills/liquid-glass/references/layout.md",
       "references": [
         "layout-and-troubleshooting.md"
       ],
-      "sha256": "c2b410e8e3722304d481823ea7d971a551c915f4ae830a522c901e96b6039633"
+      "sha256": "083bdcba8b3f49fbe9b452313f6e4c4e537a05fcbc7016d270d34934e9d3b554"
     },
     {
       "path": "skills/liquid-glass/references/components.md",
-      "blob_sha": "1993a504cb2fc4c658e6abd49c182b9e07adabfd",
-      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/54339a38f2c8df4fd52243ece1e813cc4eeeaa86/skills/liquid-glass/references/components.md",
+      "blob_sha": "f9f1e6ecc12aa0feafeaa6628c5dce170f7e9e5f",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/skills/liquid-glass/references/components.md",
       "references": [
         "controls-and-inputs.md",
         "overlays-and-motion.md"
       ],
-      "sha256": "cea9be206193997163672b78bb69b4e9f146ce9d8b4a51b9f2dda42922313c30"
+      "sha256": "800f1fa3a3a9404b2269c3f198ae74e606b25b27d190332f2eb1b055c4b002ad"
     },
     {
       "path": "src/components/liquid-glass/index.ts",
-      "blob_sha": "3758093f7a0d34c755bf28b898561c5254037ee5",
-      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/54339a38f2c8df4fd52243ece1e813cc4eeeaa86/src/components/liquid-glass/index.ts",
+      "blob_sha": "0703c1a102df586940d3efad81b978a3079683e7",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/index.ts",
       "references": [
         "setup.md",
         "controls-and-inputs.md",
         "overlays-and-motion.md"
       ],
-      "sha256": "5fdfef4aa7376f5608f2cf4cdde567078fe4557666435b21ab4374e2de4652b2"
+      "sha256": "a40f9e0ac4dd0a05305249b14ece0040c7a4a96064cda9f3b5b730b4d21fe171"
     },
     {
       "path": "src/components/liquid-glass/engine.ts",
-      "blob_sha": "e0911f651fce0d6c1c388727db532fb1352c9777",
-      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/54339a38f2c8df4fd52243ece1e813cc4eeeaa86/src/components/liquid-glass/engine.ts",
+      "blob_sha": "c2ce33a4d0cd8c2f3ffbc2048888c16dba810118",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/engine.ts",
       "references": [
         "setup.md",
         "overlays-and-motion.md",
         "layout-and-troubleshooting.md"
       ],
-      "sha256": "039cdf773335016243c7db7e60faf7038e555878bd8b6f34295e9a280acbd680"
+      "sha256": "59740922602553684212aded79fae149e0284843b67629c0f46af0b89c3686d1"
     },
     {
       "path": "src/components/liquid-glass/dom-snapshot.ts",
-      "blob_sha": "0e769d3887154aafca42ce53cb108683d1b37915",
-      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/54339a38f2c8df4fd52243ece1e813cc4eeeaa86/src/components/liquid-glass/dom-snapshot.ts",
+      "blob_sha": "4821d201158fb105777c220c40dabd21c7c75215",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/dom-snapshot.ts",
       "references": [
         "layout-and-troubleshooting.md"
       ],
-      "sha256": "842ae220581f48398dd6693b3b3a9b56f340a66170003cdedb034969cf2e2bae"
+      "sha256": "75ed63f359151153fd4e94258f3fb415180452d32b0ddb22adc629475f48b04a"
     },
     {
       "path": "src/components/liquid-glass/glass-layer.tsx",
-      "blob_sha": "874ac66291bdfd0b697d3cd0ccdca4cbed9f3db0",
-      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/54339a38f2c8df4fd52243ece1e813cc4eeeaa86/src/components/liquid-glass/glass-layer.tsx",
+      "blob_sha": "649c118763c2e0986718508c9b0995f684431dca",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/glass-layer.tsx",
       "references": [
         "setup.md",
         "overlays-and-motion.md",
         "layout-and-troubleshooting.md"
       ],
-      "sha256": "89b3dbe5dbbc87bffc1baf83a703c1c80d71bd48e2c1bd8107fd6b3aefad9af1"
+      "sha256": "700aff9aeb168bcaa4a7e533ee5843f725902adab9f635f44620eb3ec23167c7"
     },
     {
       "path": "src/components/liquid-glass/glass-popup.tsx",
-      "blob_sha": "ac7ff9863d927279de1857ede5f8cab8f0adb0ff",
-      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/54339a38f2c8df4fd52243ece1e813cc4eeeaa86/src/components/liquid-glass/glass-popup.tsx",
+      "blob_sha": "488dabdf5bb33149e1e3562b7c7e618e9086d7c4",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/glass-popup.tsx",
       "references": [
         "overlays-and-motion.md"
       ],
-      "sha256": "1db04df9b4b2496684cdf486b44541f04ecc0d7ef4f736709ddff2642d692e14"
+      "sha256": "8fd1d10ee9276c042a3642d1336326b5a15f9959f0acf93dc43418fcd9c67d96"
     },
     {
       "path": "src/components/liquid-glass/glass-lens.tsx",
-      "blob_sha": "50fc4f631f1fa4571a18734a256a6bde2466e36f",
-      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/54339a38f2c8df4fd52243ece1e813cc4eeeaa86/src/components/liquid-glass/glass-lens.tsx",
+      "blob_sha": "ea9d2562a94ba309a80366dcbdfa9003d447a6a8",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/glass-lens.tsx",
       "references": [
         "controls-and-inputs.md",
         "overlays-and-motion.md"
       ],
-      "sha256": "3ed9109233eee04bbebcd50ae99cabd53025ed794795c63af944b88cafcc2375"
+      "sha256": "3eea7db919cba35a28b29cf6c2847f2568988e9935b814220dcc0ee84f44d0d9"
     },
     {
       "path": "src/components/liquid-glass/glass-button.tsx",
       "blob_sha": "fbb769ff2b45a0cc9979b184bfcb273ece5b84c6",
-      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/54339a38f2c8df4fd52243ece1e813cc4eeeaa86/src/components/liquid-glass/glass-button.tsx",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/glass-button.tsx",
       "references": [
         "controls-and-inputs.md",
         "layout-and-troubleshooting.md"
@@ -160,27 +160,27 @@
     },
     {
       "path": "src/components/liquid-glass/glass-action-button.tsx",
-      "blob_sha": "198b63fce407bdbfa1abac970a841b2dcf544259",
-      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/54339a38f2c8df4fd52243ece1e813cc4eeeaa86/src/components/liquid-glass/glass-action-button.tsx",
+      "blob_sha": "69229e42938065e7ce781dfffa28137796dab9cb",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/glass-action-button.tsx",
       "references": [
         "controls-and-inputs.md"
       ],
-      "sha256": "0102d59b4496aa6b6057c416925239fb8d671f9becc4e7285b401ef701fb9031"
+      "sha256": "227dac31d4833a7e97b9b0bda82030b947c1197ac409ece6993a95fdbb6d8f1c"
     },
     {
       "path": "src/components/liquid-glass/glass-tabs.tsx",
-      "blob_sha": "2f88010013d17f1a6bb7564a7f76401e337555c1",
-      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/54339a38f2c8df4fd52243ece1e813cc4eeeaa86/src/components/liquid-glass/glass-tabs.tsx",
+      "blob_sha": "ce0964e240d2553673faf419871c6e0a1517bf69",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/glass-tabs.tsx",
       "references": [
         "controls-and-inputs.md",
         "layout-and-troubleshooting.md"
       ],
-      "sha256": "7ba4a146011ac0da044b31cbe6da80366640d0376b788e57e22cc113d38a812d"
+      "sha256": "0f891be29507b71eca623f0801c62496c867de42ec7b0fb34f330655a97b714a"
     },
     {
       "path": "src/components/liquid-glass/glass-badge.tsx",
       "blob_sha": "ec26e2d10f03c79d49b631d08d42593e207c7b84",
-      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/54339a38f2c8df4fd52243ece1e813cc4eeeaa86/src/components/liquid-glass/glass-badge.tsx",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/glass-badge.tsx",
       "references": [
         "controls-and-inputs.md",
         "layout-and-troubleshooting.md"
@@ -189,18 +189,18 @@
     },
     {
       "path": "src/components/liquid-glass/glass-slide-to-confirm.tsx",
-      "blob_sha": "47274e4a20a75bb76f0ebe4d1b1daf6a836e4bfb",
-      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/54339a38f2c8df4fd52243ece1e813cc4eeeaa86/src/components/liquid-glass/glass-slide-to-confirm.tsx",
+      "blob_sha": "c955c15a19dcf5db72af421248588bb436f831ff",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/glass-slide-to-confirm.tsx",
       "references": [
         "controls-and-inputs.md",
         "layout-and-troubleshooting.md"
       ],
-      "sha256": "2c082b5f4b4d36d6f6513ea1d03550eb5fd68a40d8fcccec95ad265d17726588"
+      "sha256": "fb1083a108af0f5d60e4e6bf9601ffc7793fe75de129bb54b563d958259da4a6"
     },
     {
       "path": "src/components/liquid-glass/glass-card.tsx",
       "blob_sha": "bba543f616c83c5b87cd221e4b141b61980e7dd8",
-      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/54339a38f2c8df4fd52243ece1e813cc4eeeaa86/src/components/liquid-glass/glass-card.tsx",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/glass-card.tsx",
       "references": [
         "controls-and-inputs.md"
       ],
@@ -209,7 +209,7 @@
     {
       "path": "src/components/liquid-glass/glass-button-group.tsx",
       "blob_sha": "30de0e1799c832fcda630e1c70fee263412b2f54",
-      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/54339a38f2c8df4fd52243ece1e813cc4eeeaa86/src/components/liquid-glass/glass-button-group.tsx",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/glass-button-group.tsx",
       "references": [
         "setup.md",
         "controls-and-inputs.md",
@@ -220,7 +220,7 @@
     {
       "path": "src/components/liquid-glass/controls/Icon.tsx",
       "blob_sha": "d6116c55123def9cbca2c4d298d2a606c4ff68f8",
-      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/54339a38f2c8df4fd52243ece1e813cc4eeeaa86/src/components/liquid-glass/controls/Icon.tsx",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/controls/Icon.tsx",
       "references": [
         "setup.md",
         "controls-and-inputs.md"
@@ -230,7 +230,7 @@
     {
       "path": "src/components/liquid-glass/controls/shared.ts",
       "blob_sha": "c0199dcf71ff62e89ffc350e8a7403a09c1f72e8",
-      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/54339a38f2c8df4fd52243ece1e813cc4eeeaa86/src/components/liquid-glass/controls/shared.ts",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/controls/shared.ts",
       "references": [
         "setup.md",
         "controls-and-inputs.md"
@@ -240,7 +240,7 @@
     {
       "path": "src/components/liquid-glass/controls/glass/tokens.ts",
       "blob_sha": "13ef5c159ebe11648fb888d9a5a015fc09b18872",
-      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/54339a38f2c8df4fd52243ece1e813cc4eeeaa86/src/components/liquid-glass/controls/glass/tokens.ts",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/controls/glass/tokens.ts",
       "references": [
         "setup.md",
         "controls-and-inputs.md"
@@ -249,27 +249,27 @@
     },
     {
       "path": "src/components/liquid-glass/controls/glass/runtime.ts",
-      "blob_sha": "8b168a6da07c9f8e343afd0fa28a048c7faf1772",
-      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/54339a38f2c8df4fd52243ece1e813cc4eeeaa86/src/components/liquid-glass/controls/glass/runtime.ts",
+      "blob_sha": "c5c609bafc14dfe983604635773f568a178fc4ec",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/controls/glass/runtime.ts",
       "references": [
         "setup.md",
         "controls-and-inputs.md"
       ],
-      "sha256": "f29e00547656179dbdf4fcdca417aa4682c727f21b7f651dba1ccef4ec51d001"
+      "sha256": "0517c1c8b9eb28d8d0a87bd345e4500f957ed098923a269559b01ca18ed803f1"
     },
     {
       "path": "src/components/liquid-glass/controls/RangeSlider.tsx",
-      "blob_sha": "87c6d8b15fcf1be0e85867b44abbbc6f4c745ddd",
-      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/54339a38f2c8df4fd52243ece1e813cc4eeeaa86/src/components/liquid-glass/controls/RangeSlider.tsx",
+      "blob_sha": "137ce1f9415c55d9b83146d984fd74086e47277d",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/controls/RangeSlider.tsx",
       "references": [
         "controls-and-inputs.md"
       ],
-      "sha256": "808bccfcc5b1fc6bde7f38e70fb84fb9f3b6a247fbaba8b59ff8d695ec6c1447"
+      "sha256": "7be9652323d60a6c02a5f7238835bac4613060c5770ee085c2c36dffb89a4a50"
     },
     {
       "path": "src/components/liquid-glass/controls/Switch.tsx",
       "blob_sha": "fdc662a98803345195a2d733445a6313583a973d",
-      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/54339a38f2c8df4fd52243ece1e813cc4eeeaa86/src/components/liquid-glass/controls/Switch.tsx",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/controls/Switch.tsx",
       "references": [
         "controls-and-inputs.md"
       ],
@@ -278,7 +278,7 @@
     {
       "path": "src/components/liquid-glass/controls/Checkbox.tsx",
       "blob_sha": "8ced9631ff329f2556160a60f25608edd67fa144",
-      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/54339a38f2c8df4fd52243ece1e813cc4eeeaa86/src/components/liquid-glass/controls/Checkbox.tsx",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/controls/Checkbox.tsx",
       "references": [
         "controls-and-inputs.md"
       ],
@@ -287,7 +287,7 @@
     {
       "path": "src/components/liquid-glass/glass-input.tsx",
       "blob_sha": "759d4b6587034c9574bac077860edc6af110d85b",
-      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/54339a38f2c8df4fd52243ece1e813cc4eeeaa86/src/components/liquid-glass/glass-input.tsx",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/glass-input.tsx",
       "references": [
         "controls-and-inputs.md",
         "layout-and-troubleshooting.md"
@@ -296,26 +296,26 @@
     },
     {
       "path": "src/docs/demos/glass-input-basic.tsx",
-      "blob_sha": "ccfe3b382c2a0f6d1420bb677e125450103cc45e",
-      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/54339a38f2c8df4fd52243ece1e813cc4eeeaa86/src/docs/demos/glass-input-basic.tsx",
+      "blob_sha": "3af6986bba9f7f625e6851cb90063a28dcea96b9",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/docs/demos/glass-input-basic.tsx",
       "references": [
         "controls-and-inputs.md"
       ],
-      "sha256": "dfc55024cbb0ad6ee81e7068954f554b71f5b0afeec4c843cc102ed17eb99656"
+      "sha256": "5909a71f488f98e5127cbd94a273d90e69e58be0218db78877a5852b04311232"
     },
     {
       "path": "src/components/liquid-glass/glass-search.tsx",
-      "blob_sha": "990ed1f63d1888bde38cdbe60389344997cd56f7",
-      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/54339a38f2c8df4fd52243ece1e813cc4eeeaa86/src/components/liquid-glass/glass-search.tsx",
+      "blob_sha": "71d361a4b7e1ac07fd58a58c1f9315f3517151a6",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/glass-search.tsx",
       "references": [
         "controls-and-inputs.md"
       ],
-      "sha256": "e430146734e680e55fa38eaae2b621b3d5ee2ba9b16271a0050f97d75c334c3d"
+      "sha256": "70c6157d339a2e9dfc4e701068ede931401515780aed16e65a1d623df0398c6e"
     },
     {
       "path": "src/components/liquid-glass/glass-select.tsx",
       "blob_sha": "119ce508407532acea40a0b37a3bc778cd2aa6c7",
-      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/54339a38f2c8df4fd52243ece1e813cc4eeeaa86/src/components/liquid-glass/glass-select.tsx",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/glass-select.tsx",
       "references": [
         "overlays-and-motion.md",
         "layout-and-troubleshooting.md"
@@ -325,7 +325,7 @@
     {
       "path": "src/components/liquid-glass/glass-dropdown-menu.tsx",
       "blob_sha": "c95ede492c60b24ecafc9c387c3129c1c0a31d6b",
-      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/54339a38f2c8df4fd52243ece1e813cc4eeeaa86/src/components/liquid-glass/glass-dropdown-menu.tsx",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/glass-dropdown-menu.tsx",
       "references": [
         "overlays-and-motion.md"
       ],
@@ -334,7 +334,7 @@
     {
       "path": "src/components/liquid-glass/glass-popover.tsx",
       "blob_sha": "87f79c65650590f4a289e0be2b27250936734fa6",
-      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/54339a38f2c8df4fd52243ece1e813cc4eeeaa86/src/components/liquid-glass/glass-popover.tsx",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/glass-popover.tsx",
       "references": [
         "overlays-and-motion.md"
       ],
@@ -342,17 +342,17 @@
     },
     {
       "path": "src/components/liquid-glass/glass-menu.tsx",
-      "blob_sha": "3a183f7fbfb2cdef79840be5bc545720de45c121",
-      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/54339a38f2c8df4fd52243ece1e813cc4eeeaa86/src/components/liquid-glass/glass-menu.tsx",
+      "blob_sha": "ca1afd0900a13f01fa9b0c9e121a78f4b91576eb",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/glass-menu.tsx",
       "references": [
         "overlays-and-motion.md"
       ],
-      "sha256": "a99320b67d21fb3c9cb17e59afc0959ddc8233904cb61f2dc30a7b0531335939"
+      "sha256": "9e8d9e2726cb4c61b051b1067da73673c0fa055139bca3e8ea345af5901dea4f"
     },
     {
       "path": "src/components/liquid-glass/glass-dialog.tsx",
       "blob_sha": "780c645a3927e1dea8e238b539fa3fc9a76c2f20",
-      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/54339a38f2c8df4fd52243ece1e813cc4eeeaa86/src/components/liquid-glass/glass-dialog.tsx",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/glass-dialog.tsx",
       "references": [
         "overlays-and-motion.md",
         "layout-and-troubleshooting.md"
@@ -362,7 +362,7 @@
     {
       "path": "src/components/liquid-glass/glass-accordion.tsx",
       "blob_sha": "48f8bd0133fbfd493f3b0d34010820f924d020e1",
-      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/54339a38f2c8df4fd52243ece1e813cc4eeeaa86/src/components/liquid-glass/glass-accordion.tsx",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/glass-accordion.tsx",
       "references": [
         "overlays-and-motion.md",
         "layout-and-troubleshooting.md"
@@ -372,7 +372,7 @@
     {
       "path": "src/components/liquid-glass/glass-toast.tsx",
       "blob_sha": "08155ee118536e5955a545e871211a4cd1502481",
-      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/54339a38f2c8df4fd52243ece1e813cc4eeeaa86/src/components/liquid-glass/glass-toast.tsx",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/glass-toast.tsx",
       "references": [
         "overlays-and-motion.md"
       ],
@@ -380,53 +380,71 @@
     },
     {
       "path": "src/components/liquid-glass/glass-sweep.ts",
-      "blob_sha": "03be4609c51ca72f85982a4275be45a9eb4ec404",
-      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/54339a38f2c8df4fd52243ece1e813cc4eeeaa86/src/components/liquid-glass/glass-sweep.ts",
+      "blob_sha": "769c2fdb4e28a5406e9e3ac345b199f4104b8b00",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/glass-sweep.ts",
       "references": [
         "overlays-and-motion.md",
         "layout-and-troubleshooting.md"
       ],
-      "sha256": "863bb1c22b9f32f2a6d2ea33f63f380a98a7bfd547815960fc64948c58ddad1d"
+      "sha256": "5d84860ff26ca212b1881b25d64f478de28dc1c99ea11a44c1f47efc327a2a7d"
     },
     {
       "path": "src/components/liquid-glass/glass-gather.ts",
-      "blob_sha": "7723c112b570cc1b605c1ac25c4d941b2308535e",
-      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/54339a38f2c8df4fd52243ece1e813cc4eeeaa86/src/components/liquid-glass/glass-gather.ts",
+      "blob_sha": "ac5262baa676141dae9207599987ce58ecc2354b",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/glass-gather.ts",
       "references": [
         "overlays-and-motion.md"
       ],
-      "sha256": "18722cc2424e2d4c1cdb2a41b38b355a67a61d70ce9b85dcfad4759c47bf236e"
+      "sha256": "88124e11e2e1921835b6776e067a4558ddca9c19fc463c455edbe27d42baf5c1"
     },
     {
       "path": "src/components/liquid-glass/glass-wave-model.ts",
-      "blob_sha": "0f64b0b7c43f0f401d034d818007cc2004268ccf",
-      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/54339a38f2c8df4fd52243ece1e813cc4eeeaa86/src/components/liquid-glass/glass-wave-model.ts",
+      "blob_sha": "c67260b61fd45da787ac2f9bda894f0f5496272a",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/glass-wave-model.ts",
       "references": [
         "overlays-and-motion.md"
       ],
-      "sha256": "0ec20c8d04d18912d7ed7081582a462dbfe6c06d04b9bbcfb900cd594637acce"
+      "sha256": "fc3783318dd216818719805ee6663a3c7fb0ded32fbbc8614b108ce2ea6d1404"
     },
     {
       "path": "src/components/liquid-glass/glass-wave-renderer.ts",
-      "blob_sha": "e7731e596e6892683eea238bbe95e086d4e465fd",
-      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/54339a38f2c8df4fd52243ece1e813cc4eeeaa86/src/components/liquid-glass/glass-wave-renderer.ts",
+      "blob_sha": "5a1dbbc68f630413d73aea8fad21950a5ceda2bc",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/glass-wave-renderer.ts",
       "references": [
         "overlays-and-motion.md"
       ],
-      "sha256": "630e15a89e3035214bda24337e9b6ec63de6df1d2281febf82209c1935c6b70c"
+      "sha256": "a9521f8658633bab086b5ea9c594db53d473e763ff88a92a27440afcb7c06974"
     },
     {
       "path": "src/components/liquid-glass/glass-date-reel.tsx",
-      "blob_sha": "594958c131e4eabfeb57abf69d72fcc69ba06fba",
-      "sha256": "0a626cf3ae9335b9de131e343a258ecf6995d970562b737e7952bdf0a86ba464",
+      "blob_sha": "ed27d83432fb22c26c244b0312ad48451a2dbd1f",
+      "sha256": "54c87165929014a2225207c4d82b6cc962cda12158039eb203bb674e83a7a7ed",
       "url": "https://liquidglass.onemorethink.dev/docs/date-reel",
-      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/54339a38f2c8df4fd52243ece1e813cc4eeeaa86/src/components/liquid-glass/glass-date-reel.tsx",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/glass-date-reel.tsx",
       "references": [
         "controls-and-inputs.md",
         "setup.md"
       ]
+    },
+    {
+      "path": "src/components/liquid-glass/glass-carousel.tsx",
+      "blob_sha": "f37101e26063636f09245d409f33b1f18b818ce0",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/glass-carousel.tsx",
+      "references": [
+        "controls-and-inputs.md"
+      ],
+      "sha256": "0074b3cf0f9eafdbb9486e5e5d9ccd0bbbc1430b10658797de024f3b7f91e8ca"
+    },
+    {
+      "path": "src/components/liquid-glass/glass-counter.tsx",
+      "blob_sha": "7c9d140e84b6d802d6784425e5b0268748efc027",
+      "source_url": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/glass-counter.tsx",
+      "references": [
+        "controls-and-inputs.md"
+      ],
+      "sha256": "949b4bf5ef509876afdd1f1307c5d5a98baaef9f9036bea65097554cce9bb13e"
     }
   ],
-  "retrieved_at_utc": "2026-12-08T09:35:23.616408+00:00",
-  "documentation_version": "3.2.4"
+  "retrieved_at_utc": "2026-12-17T13:16:54.540008+00:00",
+  "documentation_version": "3.4.26"
 }

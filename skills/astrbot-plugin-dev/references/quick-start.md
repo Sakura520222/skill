@@ -45,6 +45,8 @@ class HelloPlugin(Star):
 
 `name` 和 `author` 属于包身份，不随展示文案改变；多语言展示使用单独的 i18n 文件。平台声明使用适配器 key，例如 QQ 的 OneBot v11 是 `aiocqhttp`，不是 `napcat`，内置聊天是 `webchat`。省略 `support_platforms` 会被视为支持所有平台，应按真正测试/支持的范围明确声明。
 
+插件代码需要读取运行中的 AstrBot 版本时，AstrBot 4.30.5 起 `astrbot.api.util.get_astrbot_version()` 返回 PEP 440 格式的核心版本字符串，不带 `v` 前缀，预发布版本带对应标签；它不含 WebUI 版本。不要改用解析 `pyproject.toml` 或包元数据的方式替代。
+
 可选 `logo.png` 保持 1:1，官方建议 256×256。第三方 Python 依赖放在插件根目录的 `requirements.txt` 中，必须安装到 AstrBot 实际运行环境。
 
 ## 生命周期与重载

@@ -1,8 +1,8 @@
 # 来源与快照维护
 
-本技能 **1.9.0** 于 **2026-12-10** 核对 AstrBot 官方插件开发文档与实现。文档站可能随上游更新，可按源码链接查对应的 Markdown。 [官方文档入口](https://docs.astrbot.app/dev/star/plugin-new.html)
+本技能 **1.9.1** 于 **2026-12-17** 核对 AstrBot 官方插件开发文档与实现。文档站可能随上游更新，可按源码链接查对应的 Markdown。 [官方文档入口](https://docs.astrbot.app/dev/star/plugin-new.html)
 
-来源和发布基线均固定到 `v4.30.4@a5fc0afe`。该标签的 `pyproject.toml` 声明 Python **>=3.12**。 [固定快照](https://github.com/AstrBotDevs/AstrBot/tree/a5fc0afea9277c586f21d366b618a239c438451d) · [发布说明](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.4)
+来源和发布基线均固定到 `v4.30.5@153d3f11`。该标签的 `pyproject.toml` 声明 Python **>=3.12**。 [固定快照](https://github.com/AstrBotDevs/AstrBot/tree/153d3f119fbb090e3967e372856e661e30c23bc0) · [发布说明](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.5)
 
 | 上游版本 | 插件能力 |
 | --- | --- |
@@ -15,12 +15,13 @@
 | [`master@1d437343`](https://github.com/AstrBotDevs/AstrBot/commit/1d4373430fe6e7eefb8033485f6df511c048dbc8) | QQ 官方群聊发送支持 @全体（`allow_at_everyone`），群 `AT_MESSAGE_CREATE` 事件在平台未带内联标记时补发机器人 `At` 组件 |
 | [v4.30.3](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.3) | QQ 官方群聊 / 频道 @全体修复、侧栏标题说明、跨会话工具管理员约束与配置保存保护 |
 | [v4.30.4](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.4) | 插件服务与版本化依赖、`Context.reload_star()`、独立页面的侧栏图标，补齐模型选择器、waiter 显式清理、专职子代理声明工具解析和 QQ 官方 Webhook 拆分媒体发送 |
+| [v4.30.5](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.5) | `get_astrbot_version()` 运行时版本读取、侧栏可按插件分组或平铺并消歧重复标题；工具调用重查询保留思考签名与调用元数据，`on_llm_response` 钩子移到写入历史前执行，历史改记 `result_chain` 富文本 |
 
 ## 覆盖
 
-从前一源码锁 `a98b7b81` 到新标签共有 18 个提交，原 47 项来源中 8 项内容变化。新清单新增插件服务指南、服务注册实现和契约实现，共 50 项。上轮记在 `master@119cd021` 的专职子代理工具解析与隔离状态展示已进入该发布。 [标签对比](https://github.com/AstrBotDevs/AstrBot/compare/a98b7b811fd066dc292e68a012320bc621a943b2...v4.30.4)
+从前一源码锁 `a5fc0afe` 到新标签共有 62 个提交，原 50 项来源中 5 项内容变化，清单项数不变。插件文档新增运行时版本读取（`astrbot.api.util.get_astrbot_version()`）与侧栏分组 / 平铺的标题消歧说明。工具循环 runner 的重查询结果现在一并继承调用元数据和思考签名，`on_llm_response` 钩子移到写入历史之前执行，历史改用 `result_chain` 富文本而非纯 `completion_text`；`events.md` 所述"发送前修改回复"的用法不变。本轮未运行 AstrBot 实例回归。 [标签对比](https://github.com/AstrBotDevs/AstrBot/compare/a5fc0afea9277c586f21d366b618a239c438451d...v4.30.5)
 
-2026-12-10 核对时，`master@855897e5` 比新标签多 9 个提交，当前指南采用随标签发布的 API。 [标签后提交](https://github.com/AstrBotDevs/AstrBot/compare/v4.30.4...855897e5b1bc7ad4cfd89447d9f86529fd807203)
+2026-12-17 核对时，`master@9959dd5d` 比新标签多 19 个提交，当前指南采用随标签发布的 API。 [标签后提交](https://github.com/AstrBotDevs/AstrBot/compare/v4.30.5...9959dd5db92c2a3242a25d9673f3a6ee91f7b13d)
 
 官方 AI 指南已拆分为模型、工具、Agent、对话和人格。原可视化视图入口已拆分为独立页面、消息组件、工作台、共享 Bridge 和 Web API。清单记录新旧入口、公开模块与实现路径，便于核对兼容性。
 

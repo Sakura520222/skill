@@ -11,5 +11,8 @@ Upstream documentation: https://suqi8.github.io/coui/
 
 Adaptation dated 2026-12-05: reorganized guidance for dependency selection,
 app UI, migrations and troubleshooting, with a settings page example and
-an immutable source manifest. The adaptations are offered under
+an immutable source manifest.
+Adaptation dated 2026-12-17: pinned COUI 2.3.0 and documented ColorOS 17
+dark styles, the system font, panel material blur, and the chip
+materialEffect removal. The adaptations are offered under
 AGPL-3.0-or-later. See LICENSE.txt.

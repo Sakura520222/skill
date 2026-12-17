@@ -1,6 +1,6 @@
 # 接入、依赖与主题变量
 
-> 固定于 `bilalgursen/liquid-glass` 提交 `54339a38`；文档变更版 `3.2.4`，`package.json` 仍为 `3.1.5`。
+> 固定于 `bilalgursen/liquid-glass` 提交 `eb79ea77`；文档变更版 `3.4.26`。上游 `package.json` 与 Registry JSON 均无版本字段，不存在 npm 发布版。
 
 ## 运行前提
 
@@ -9,13 +9,14 @@
 - **`'use client'` 指令**：所有组件与底层原语文件均已包含 `'use client'`，服务端渲染会先输出静态结构并在客户端接管，无需手动包一层 `ClientOnly` 或 `typeof window` 分支。
 - **无需单独导入样式表**：`<GlassStyles />`（由 `GlassLayer` / `GlassPopupAnchor` 自动注入一次）与 `SWEEP_CSS`（由 `sweepPage` 自动注入）会自动写入必要的 `<style>` 标签。
 - **图形接口**：支持 WebGL2 的现代浏览器渲染完整折射、色散与粘连；无 WebGL2 环境下所有组件自动退化为平滑 CSS 毛玻璃。
+- **框架范围**：组件面向 React 19；上游 README 已宣布 Vue、Svelte、Solid、Angular 支持在途，尚不可用，不要在非 React 项目按本文档接入。
 
 ## 安装方式
 
 组件库没有单一的 `npm` 组件发布包，通过 `shadcn` CLI 从官方注册表拉取所需源文件，或直接复制上游 `src/components/liquid-glass/` 目录：
 
 ```bash
-# 全量安装（21 个清单中的整套组件与 index.ts）
+# 全量安装（整套组件与 index.ts，含 glass-counter）
 npx shadcn@4.24.1 add https://liquidglass.onemorethink.dev/r/liquid-glass.json
 
 # 按需安装单个或几个组件（示例）
@@ -32,7 +33,7 @@ npx shadcn@4.24.1 add https://liquidglass.onemorethink.dev/r/date-reel.json
 
 | Registry ID | 主要导出 | NPM 运行时依赖 | 会拉取的核心源文件（除组件自身外） |
 | --- | --- | --- | --- |
-| `liquid-glass` | 全部组件 + `index.ts` | `@ui-sdk/core`、`@ui-sdk/react` | 全部 37 个源码文件（含 `controls/`、`index.ts`） |
+| `liquid-glass` | 全部组件 + `index.ts` | `@ui-sdk/core`、`@ui-sdk/react` | 全部 38 个源码文件（含 `controls/`、`glass-counter.tsx`、`index.ts`） |
 | `action-button` | `GlassActionButton` | **无（零依赖）** | `glass-layer.tsx`、`engine.ts`、`dom-snapshot.ts`、`glass-gather.ts`、`glass-sweep.ts`、`glass-wave-*.ts` |
 | `badge` | `GlassBadge` | **无（零依赖）** | `glass-layer.tsx`、`engine.ts`、`dom-snapshot.ts` |
 | `slide-to-confirm` | `GlassSlideToConfirm` | **无（零依赖）** | `glass-layer.tsx`、`engine.ts`、`dom-snapshot.ts` |
@@ -55,6 +56,7 @@ npx shadcn@4.24.1 add https://liquidglass.onemorethink.dev/r/date-reel.json
 | `toast` | `GlassToaster`、`GlassToast*`、`toast`、`createToaster` | `@ui-sdk/core`、`@ui-sdk/react` | `glass-button.tsx`、`glass-gather.ts`、`glass-layer.tsx`、`engine.ts`、`dom-snapshot.ts` |
 | `date-reel` | `GlassDateReel` | `@ui-sdk/core`、`@ui-sdk/react` | `engine.ts` |
 
+- `GlassCounter` 没有独立 Registry 条目，随 `liquid-glass.json` 整包分发；`GlassCarousel` 既无独立条目也未包含在 `liquid-glass.json` 中，只能整目录拷贝 `src/components/liquid-glass/` 源码后使用。
 - 安装单项而非整套包时，不会创建 `index.ts`，请直接从具体文件名导入。
 - `shadcn` 固定为上游当前指南指定的 `4.24.1`；Registry URL 仍是可变入口，执行前审查内容，不自动覆盖消费项目已有文件。现场 Registry 通过网页工具可读，Python 直连返回 403；本技能的可复核接口依据为固定源码，而非宣称 CLI 安装实测成功。
 - 依赖锁表对应上游 `package.json` 的 `@ui-sdk/core@0.1.0-beta.13` 与 `@ui-sdk/react@0.1.0-beta.13`。若手工复制目录，执行 `npm install @ui-sdk/core@0.1.0-beta.13 @ui-sdk/react@0.1.0-beta.13` 即可对齐行为。

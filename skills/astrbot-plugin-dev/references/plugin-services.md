@@ -1,6 +1,6 @@
 # 插件间服务与依赖
 
-AstrBot 4.30.4 在同一实例内提供插件间服务（Beta）。提供方通过 `self.context.service` 注册契约和实现，消费方使用服务句柄调用。`plugin_id` 用提供方 `metadata.yaml` 中的 `author/name` 转小写，`service_id` 取 `service_contract` 中的小写连字符 ID。 [固定服务指南](https://github.com/AstrBotDevs/AstrBot/blob/a5fc0afea9277c586f21d366b618a239c438451d/docs/zh/dev/star/guides/plugin-services.md)
+AstrBot 4.30.4 在同一实例内提供插件间服务（Beta）。提供方通过 `self.context.service` 注册契约和实现，消费方使用服务句柄调用。`plugin_id` 用提供方 `metadata.yaml` 中的 `author/name` 转小写，`service_id` 取 `service_contract` 中的小写连字符 ID。 [固定服务指南](https://github.com/AstrBotDevs/AstrBot/blob/153d3f119fbb090e3967e372856e661e30c23bc0/docs/zh/dev/star/guides/plugin-services.md)
 
 ## 提供服务
 

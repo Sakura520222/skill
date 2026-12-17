@@ -4,7 +4,7 @@ description: 为 Android Jetpack Compose 应用接入、实现和迁移 Material
 license: AGPL-3.0-or-later
 metadata:
   version: "1.0.0"
-  documentation_snapshot: "2026-12-05"
+  documentation_snapshot: "2026-12-17"
 ---
 
 # Material 3 Expressive 开发指南

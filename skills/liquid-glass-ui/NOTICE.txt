@@ -16,4 +16,8 @@ Jakub Antalik, under the MIT License.
 Adaptation updated 2026-12-08: Chinese guidance covering setup, registry
 selection, component APIs and import paths, low-level glass primitives, layout
 discipline, and troubleshooting, backed by an immutable source manifest.
-The adaptations are offered under AGPL-3.0-or-later. See LICENSE.txt.
+Adaptation updated 2026-12-17: advanced the snapshot to the default branch
+head and documented GlassCarousel, GlassCounter, the slider lens and value
+drum, the menu opening motion, sweep refinements, and the dom-snapshot
+boundary changes. The adaptations are offered under AGPL-3.0-or-later.
+See LICENSE.txt.

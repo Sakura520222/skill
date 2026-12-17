@@ -16,6 +16,8 @@
 
 RC 5 到 RC 6 有 13 个提交，原 54 项固定来源中 12 项内容变化。新增普通底栏、玻璃底栏、共享 Insets 和越界回弹实现 4 项来源。主要变化包括 `rememberLayerBackdrop` 移除 `onDraw` 并避免背景自采样、底部导航栏 Insets 统一、Pager 无障碍操作恢复、`GlassTabRow` 边缘阴影修复，以及 `MiuixOverscrollEffect(clipToBounds)`。 [提交对比](https://github.com/compose-miuix-ui/miuix/compare/v0.9.5-rc05...v0.9.5-rc06) · [迁移](troubleshooting.md)
 
+2026-12-17 复查：`main@25f832fc` 领先已采用的 [v0.9.5-rc06](https://github.com/compose-miuix-ui/miuix/commit/5c732e1181e5d7d1d19b36fcd1c93fdc6cc5014e) 九个提交，无新标签，稳定版仍为 `0.9.4`，Maven Central 最新发布仍为 `0.9.5-rc06`。库代码为两项未发布改进：squircle 渲染平滑末端圆角（`b2c4c115`，清单 58 项中 `docs/zh_CN/guide/squircle.md` 与 `gradle/libs.versions.toml` 在该区间有变化）与图标新增 `InfoFill` 变量符号（`301cdfcc`）；其余为示例 About 图标平滑圆角、主题模式插图 Monet 预览、nucleus 3.0.7、Gradle 9.9.4 与 ktlint compose 规则 0.7.0 升级。按既定惯例保留 rc06 快照锁与示例依赖，以上改进不宣称 rc06 已包含。 [提交对比](https://github.com/compose-miuix-ui/miuix/compare/v0.9.5-rc06...main)
+
 在维护仓库中，现有抓取工具支持此技能的 manifest。以下命令将固定源文件下载到新的缓存目录并验证 blob；缓存不分发：
 
 ```bash
