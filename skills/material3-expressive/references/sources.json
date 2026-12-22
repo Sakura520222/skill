@@ -1,7 +1,7 @@
 {
-  "snapshot_date": "2026-12-17",
+  "snapshot_date": "2026-12-22",
   "repository": "androidx/androidx",
-  "commit": "cfbc9e055c7827d5b30008d3999ab783ffef4b02",
+  "commit": "4b2fdd84264edf9e994c465d25f4532f0501d54a",
   "upstream_version_field": "1.5.0",
   "release_verified": true,
   "license": "Apache-2.0",
@@ -9,9 +9,9 @@
   "sources": [
     {
       "path": "compose/material3/material3/build.gradle",
-      "blob_sha": "2b5cd81ed8cc4703292e79d66be8ec2a1ce77e4f",
-      "sha256": "8980fcba9e134deffc5fa2a68777d7504be6eefcc9d05238916970cc69bbabc7",
-      "source_url": "https://github.com/androidx/androidx/blob/cfbc9e055c7827d5b30008d3999ab783ffef4b02/compose/material3/material3/build.gradle",
+      "blob_sha": "f57d8247c2dcc3aaad2b9b40fbdd86aa989ca369",
+      "sha256": "b2d0f29b6c1fe869596cd3c41a880523ebdb0e59e96c96b951312815e1d51b29",
+      "source_url": "https://github.com/androidx/androidx/blob/4b2fdd84264edf9e994c465d25f4532f0501d54a/compose/material3/material3/build.gradle",
       "references": [
         "setup.md"
       ]
@@ -20,7 +20,7 @@
       "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/MaterialTheme.kt",
       "blob_sha": "40e21003d1525a2611fea70a0c89598509908d74",
       "sha256": "28b6be777a43356920873fb94c603a375a410c68109864c83b2bb5dcc1498482",
-      "source_url": "https://github.com/androidx/androidx/blob/cfbc9e055c7827d5b30008d3999ab783ffef4b02/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/MaterialTheme.kt",
+      "source_url": "https://github.com/androidx/androidx/blob/4b2fdd84264edf9e994c465d25f4532f0501d54a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/MaterialTheme.kt",
       "references": [
         "theme-motion.md",
         "migration.md"
@@ -30,7 +30,7 @@
       "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ColorScheme.kt",
       "blob_sha": "b3ac23aa5b82cc4f7efbfab5d1f539747d245acd",
       "sha256": "ffd16969c118dbced1030d75f05d7a2eadb6d016e7ea92ffaaeff426f7c170a4",
-      "source_url": "https://github.com/androidx/androidx/blob/cfbc9e055c7827d5b30008d3999ab783ffef4b02/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ColorScheme.kt",
+      "source_url": "https://github.com/androidx/androidx/blob/4b2fdd84264edf9e994c465d25f4532f0501d54a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ColorScheme.kt",
       "references": [
         "theme-motion.md"
       ]
@@ -39,7 +39,7 @@
       "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Typography.kt",
       "blob_sha": "c282fc4459289a0f9b325ccf520ccd960a259e30",
       "sha256": "1de5590f17ec3564c502d2c17eb75bc3f69eae1d45ce88059a217801e2d0f1d3",
-      "source_url": "https://github.com/androidx/androidx/blob/cfbc9e055c7827d5b30008d3999ab783ffef4b02/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Typography.kt",
+      "source_url": "https://github.com/androidx/androidx/blob/4b2fdd84264edf9e994c465d25f4532f0501d54a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Typography.kt",
       "references": [
         "theme-motion.md"
       ]
@@ -48,7 +48,7 @@
       "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/MotionScheme.kt",
       "blob_sha": "cbbc7f1b891c70e0ae3b42b8b85afe271bafdc7b",
       "sha256": "95fcf8d94c5885a16d82eab986ce4c1b02a8f09f59784d03a9fab168529ff270",
-      "source_url": "https://github.com/androidx/androidx/blob/cfbc9e055c7827d5b30008d3999ab783ffef4b02/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/MotionScheme.kt",
+      "source_url": "https://github.com/androidx/androidx/blob/4b2fdd84264edf9e994c465d25f4532f0501d54a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/MotionScheme.kt",
       "references": [
         "theme-motion.md",
         "migration.md"
@@ -58,7 +58,7 @@
       "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/MaterialShapes.kt",
       "blob_sha": "7e02d245662ff48a5dba19ea0d170356256ed93f",
       "sha256": "08c29828003344914ee0d6783f213b37caae650175cd004ba321eaf3a7d6e434",
-      "source_url": "https://github.com/androidx/androidx/blob/cfbc9e055c7827d5b30008d3999ab783ffef4b02/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/MaterialShapes.kt",
+      "source_url": "https://github.com/androidx/androidx/blob/4b2fdd84264edf9e994c465d25f4532f0501d54a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/MaterialShapes.kt",
       "references": [
         "theme-motion.md",
         "migration.md"
@@ -68,7 +68,7 @@
       "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Button.kt",
       "blob_sha": "7c37f9232a1dd1d9d790354a5c30d545e11787d0",
       "sha256": "444998108689d0f858e2bb34a8788d9fcc5dc9b74729711c51b7c26d2517d0ab",
-      "source_url": "https://github.com/androidx/androidx/blob/cfbc9e055c7827d5b30008d3999ab783ffef4b02/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Button.kt",
+      "source_url": "https://github.com/androidx/androidx/blob/4b2fdd84264edf9e994c465d25f4532f0501d54a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Button.kt",
       "references": [
         "components.md",
         "migration.md"
@@ -78,7 +78,7 @@
       "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ButtonGroup.kt",
       "blob_sha": "41a6fda93a89fde06b4926b092fb47948f7921b1",
       "sha256": "26d802604a5ee77b3f5d9b8502208765ebba8ecee23c5b83edd00948edcce780",
-      "source_url": "https://github.com/androidx/androidx/blob/cfbc9e055c7827d5b30008d3999ab783ffef4b02/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ButtonGroup.kt",
+      "source_url": "https://github.com/androidx/androidx/blob/4b2fdd84264edf9e994c465d25f4532f0501d54a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ButtonGroup.kt",
       "references": [
         "components.md"
       ]
@@ -87,7 +87,7 @@
       "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/SplitButton.kt",
       "blob_sha": "8e13ea0ec40a961461c1cf7e2ca3e393508cbfb9",
       "sha256": "b41f95dfc8b9931287fcaef0c23b388da5f85a17736523b1834a525a157072da",
-      "source_url": "https://github.com/androidx/androidx/blob/cfbc9e055c7827d5b30008d3999ab783ffef4b02/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/SplitButton.kt",
+      "source_url": "https://github.com/androidx/androidx/blob/4b2fdd84264edf9e994c465d25f4532f0501d54a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/SplitButton.kt",
       "references": [
         "components.md"
       ]
@@ -96,16 +96,16 @@
       "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/SegmentedButton.kt",
       "blob_sha": "5ae492f36a95ae60c078a7f4fee5419dfdd37e2f",
       "sha256": "bc7603e5783e7fa8f221acef13c44b2207b9835b465493f26574bf40e984a1f5",
-      "source_url": "https://github.com/androidx/androidx/blob/cfbc9e055c7827d5b30008d3999ab783ffef4b02/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/SegmentedButton.kt",
+      "source_url": "https://github.com/androidx/androidx/blob/4b2fdd84264edf9e994c465d25f4532f0501d54a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/SegmentedButton.kt",
       "references": [
         "components.md"
       ]
     },
     {
       "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ListItem.kt",
-      "blob_sha": "f201572d79c15035e5213eb6422706841df37c5d",
-      "sha256": "9c3ef61d52a5170ecfc93b640c2001c749fda275dc0f330b5ca7bcdea4ebf33a",
-      "source_url": "https://github.com/androidx/androidx/blob/cfbc9e055c7827d5b30008d3999ab783ffef4b02/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ListItem.kt",
+      "blob_sha": "be2a2951d2d99dbd1f05d01f300a318622cfb027",
+      "sha256": "1275ae7e73393bfbf73aa2bbefd26a334f7f34a49031fd28cedb89f00c0cf4c8",
+      "source_url": "https://github.com/androidx/androidx/blob/4b2fdd84264edf9e994c465d25f4532f0501d54a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ListItem.kt",
       "references": [
         "components.md"
       ]
@@ -114,7 +114,7 @@
       "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ListItemDefaults.kt",
       "blob_sha": "17bcd4de6f32744f4a68ebac55c30a3cc62d4b4a",
       "sha256": "29dad962af51fa4d38a5deee50b4a29b975e24ba90cc2433ca3db683f02ae44a",
-      "source_url": "https://github.com/androidx/androidx/blob/cfbc9e055c7827d5b30008d3999ab783ffef4b02/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ListItemDefaults.kt",
+      "source_url": "https://github.com/androidx/androidx/blob/4b2fdd84264edf9e994c465d25f4532f0501d54a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ListItemDefaults.kt",
       "references": [
         "components.md"
       ]
@@ -123,7 +123,7 @@
       "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/WavyProgressIndicator.kt",
       "blob_sha": "ff08dd1207a9afeb983b02b1a148f17281ff482e",
       "sha256": "dee3a94d5a471b23f02ffa473b76d36ec9721bfb0e86dcaf0f2e349c9efa6a7a",
-      "source_url": "https://github.com/androidx/androidx/blob/cfbc9e055c7827d5b30008d3999ab783ffef4b02/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/WavyProgressIndicator.kt",
+      "source_url": "https://github.com/androidx/androidx/blob/4b2fdd84264edf9e994c465d25f4532f0501d54a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/WavyProgressIndicator.kt",
       "references": [
         "components.md",
         "migration.md"
@@ -133,7 +133,7 @@
       "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/LoadingIndicator.kt",
       "blob_sha": "0dbc00870d41b586392a0cd5642e1bc89f5aecbd",
       "sha256": "8de4b04cf7ac499802cf3004be794bb6ec72ebcc1a9cd697035e0c5334576a56",
-      "source_url": "https://github.com/androidx/androidx/blob/cfbc9e055c7827d5b30008d3999ab783ffef4b02/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/LoadingIndicator.kt",
+      "source_url": "https://github.com/androidx/androidx/blob/4b2fdd84264edf9e994c465d25f4532f0501d54a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/LoadingIndicator.kt",
       "references": [
         "components.md",
         "migration.md"
@@ -143,16 +143,16 @@
       "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
       "blob_sha": "36e68661f0a2d5bc585b72176ca7ebce356ee241",
       "sha256": "58d3fd218546b3ac5f0366d56e71489ecf9a993ce37905ed4f319e9dce904978",
-      "source_url": "https://github.com/androidx/androidx/blob/cfbc9e055c7827d5b30008d3999ab783ffef4b02/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+      "source_url": "https://github.com/androidx/androidx/blob/4b2fdd84264edf9e994c465d25f4532f0501d54a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
       "references": [
         "components.md"
       ]
     },
     {
       "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/SearchBar.kt",
-      "blob_sha": "f7577a61cd97447e6ade8f076de922ffb7d2b32c",
-      "sha256": "7579e289ade435d3cdc559461f25fc4b6708f9a6a927bdea1199383e7593ef4c",
-      "source_url": "https://github.com/androidx/androidx/blob/cfbc9e055c7827d5b30008d3999ab783ffef4b02/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/SearchBar.kt",
+      "blob_sha": "62f1b406db68b443d399bba6140b1c4e711c596e",
+      "sha256": "5d9fccb06a108ad9f8f63aa33d9c9a2626febb4abb4b76573c2d4db0897284af",
+      "source_url": "https://github.com/androidx/androidx/blob/4b2fdd84264edf9e994c465d25f4532f0501d54a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/SearchBar.kt",
       "references": [
         "components.md",
         "migration.md"
@@ -162,16 +162,16 @@
       "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Scaffold.kt",
       "blob_sha": "bb88940bc07ff8d60c3d841978de719c0ffc102b",
       "sha256": "051005662a2dce50b9eb67a55397de39d75f371f42ba484224f2193f64735bd7",
-      "source_url": "https://github.com/androidx/androidx/blob/cfbc9e055c7827d5b30008d3999ab783ffef4b02/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Scaffold.kt",
+      "source_url": "https://github.com/androidx/androidx/blob/4b2fdd84264edf9e994c465d25f4532f0501d54a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Scaffold.kt",
       "references": [
         "components.md"
       ]
     },
     {
       "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/BottomSheet.kt",
-      "blob_sha": "5766ca308f6a81a3fffc81414924b7e6c8cecf9a",
-      "sha256": "984987eae98afe261ac71123833e07ae856c7b560e30986d60a3851dabf228fc",
-      "source_url": "https://github.com/androidx/androidx/blob/cfbc9e055c7827d5b30008d3999ab783ffef4b02/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/BottomSheet.kt",
+      "blob_sha": "970c7645533022a668ed950a198852c7341f0adc",
+      "sha256": "adff6c9d10e0587dd1bd6ce903cc3699259d74d49ea00e5293daaa385e3ed885",
+      "source_url": "https://github.com/androidx/androidx/blob/4b2fdd84264edf9e994c465d25f4532f0501d54a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/BottomSheet.kt",
       "references": [
         "components.md",
         "migration.md"
@@ -179,9 +179,9 @@
     },
     {
       "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ModalBottomSheet.kt",
-      "blob_sha": "505582a3e8a5cd1eb517669bb30d58d807832a77",
-      "sha256": "9ee5993b0bdabecf7b48ef97d6b0032b6f0d8f724f104200383fb3c81a85d0b5",
-      "source_url": "https://github.com/androidx/androidx/blob/cfbc9e055c7827d5b30008d3999ab783ffef4b02/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ModalBottomSheet.kt",
+      "blob_sha": "bc00312c55119ca15f504a31e1fac59303ce367e",
+      "sha256": "93bddf0ef4e99200193ab77a622a1abf2b59d676d7e029f4c75b787a61140cf9",
+      "source_url": "https://github.com/androidx/androidx/blob/4b2fdd84264edf9e994c465d25f4532f0501d54a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ModalBottomSheet.kt",
       "references": [
         "components.md",
         "migration.md"
@@ -191,7 +191,7 @@
       "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/FloatingToolbar.kt",
       "blob_sha": "a39aa12d4edeedb1e2b179c9877eb83f4e787468",
       "sha256": "8ef09cffdb904051bc085533402828593000fb2a12f0e43a10e51b1734cf632f",
-      "source_url": "https://github.com/androidx/androidx/blob/cfbc9e055c7827d5b30008d3999ab783ffef4b02/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/FloatingToolbar.kt",
+      "source_url": "https://github.com/androidx/androidx/blob/4b2fdd84264edf9e994c465d25f4532f0501d54a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/FloatingToolbar.kt",
       "references": [
         "components.md"
       ]
@@ -200,7 +200,7 @@
       "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/WideNavigationRail.kt",
       "blob_sha": "98cfa8981041ce98874ec8d35ca4eab0ce71c9ab",
       "sha256": "63056bcd9627bf5509c3313330fd0ee5ae21abdd19632e6308deb047aeb3e9f6",
-      "source_url": "https://github.com/androidx/androidx/blob/cfbc9e055c7827d5b30008d3999ab783ffef4b02/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/WideNavigationRail.kt",
+      "source_url": "https://github.com/androidx/androidx/blob/4b2fdd84264edf9e994c465d25f4532f0501d54a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/WideNavigationRail.kt",
       "references": [
         "components.md"
       ]
@@ -209,11 +209,11 @@
       "path": "compose/material3/material3/src/androidMain/kotlin/androidx/compose/material3/DynamicTonalPalette.android.kt",
       "blob_sha": "3d18279f123f7ac4d222f3b67736f4432fded841",
       "sha256": "0ead5b4794dfea46830ab449f19274c818bf68f3c5a85e5d3d76348972445359",
-      "source_url": "https://github.com/androidx/androidx/blob/cfbc9e055c7827d5b30008d3999ab783ffef4b02/compose/material3/material3/src/androidMain/kotlin/androidx/compose/material3/DynamicTonalPalette.android.kt",
+      "source_url": "https://github.com/androidx/androidx/blob/4b2fdd84264edf9e994c465d25f4532f0501d54a/compose/material3/material3/src/androidMain/kotlin/androidx/compose/material3/DynamicTonalPalette.android.kt",
       "references": [
         "theme-motion.md"
       ]
     }
   ],
-  "retrieved_at_utc": "2026-12-17T13:17:40.944645+00:00"
+  "retrieved_at_utc": "2026-12-22T05:49:05.521978+00:00"
 }

@@ -21,7 +21,7 @@
 
 从前一源码锁 `a5fc0afe` 到新标签共有 62 个提交，原 50 项来源中 5 项内容变化，清单项数不变。插件文档新增运行时版本读取（`astrbot.api.util.get_astrbot_version()`）与侧栏分组 / 平铺的标题消歧说明。工具循环 runner 的重查询结果现在一并继承调用元数据和思考签名，`on_llm_response` 钩子移到写入历史之前执行，历史改用 `result_chain` 富文本而非纯 `completion_text`；`events.md` 所述"发送前修改回复"的用法不变。本轮未运行 AstrBot 实例回归。 [标签对比](https://github.com/AstrBotDevs/AstrBot/compare/a5fc0afea9277c586f21d366b618a239c438451d...v4.30.5)
 
-2026-12-17 核对时，`master@9959dd5d` 比新标签多 19 个提交，当前指南采用随标签发布的 API。 [标签后提交](https://github.com/AstrBotDevs/AstrBot/compare/v4.30.5...9959dd5db92c2a3242a25d9673f3a6ee91f7b13d)
+2026-12-22 复查：`master@c42c945a` 比新标签多 54 个提交（12-18 ~ 12-22 有 35 个），无新标签，发布基线仍为 `v4.30.5`。其中 12 项清单来源有未发布变化：官方文档完成 v4.30 双语同步与内容修订——`plugin-new.md` 的元数据示例补上 `dependencies:` 依赖声明注释，`plugin-config.md` 新增 `select_providers` / `select_agent_configs` / `select_plugin_set` 三个 `_special` 选择器与 `condition`、`readonly`、`show_key` 通用字段，`ai/models.md` 记录 `get_using_provider_async` 等异步取实例方法（同步版本标记弃用）及按 ID / 类型枚举提供商的接口，`ai/tools.md` 记录异步 `activate_llm_tool_async` / `deactivate_llm_tool_async`，`ai/conversations.md` 新增 `fork_conversation()` 与 `create_event_writer()` 两个高级写入接口并把 `ContentPart` 导入路径改为 `astrbot.api.agents`，`ai/agent.md` 明确 `session_id` 仍是 `conversation_id` 的弃用别名（传入触发 `DeprecationWarning`，同时取值不同抛 `ValueError`）；`tool_loop_agent()` 不再把本地网络策略提示注入 system_prompt，改为仅在工具失败时上报（#12013）；`create_event_writer()` 支持独立追加跳过历史加载。另外 `c42c945a` 修正了本地权限矩阵的说明：文件访问范围只覆盖内置本地文件与代码执行工具，不覆盖 MCP 或插件工具（该说明位于清单外沙箱文档）。以上均为未发布内容，快照锁与发布基线不移动，指南仍按 `v4.30.5` 行为描述；技能参考文档未引用这些新接口，无需改写正文。 [标签后提交](https://github.com/AstrBotDevs/AstrBot/compare/v4.30.5...c42c945a)
 
 官方 AI 指南已拆分为模型、工具、Agent、对话和人格。原可视化视图入口已拆分为独立页面、消息组件、工作台、共享 Bridge 和 Web API。清单记录新旧入口、公开模块与实现路径，便于核对兼容性。
 
