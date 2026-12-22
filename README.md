@@ -169,7 +169,7 @@ Claude Code 可使用 `/lsposed-module-dev`。入口见 [SKILL.md](skills/lspose
 
 ## 更新与卸载
 
-仓库上游核查范围、固定提交、差异与验证结果见 [2026-12-22 维护报告](UPSTREAM-MAINTENANCE.md)。该记录不修改用户级已安装技能。
+仓库上游核查范围、固定提交、差异与验证结果见维护报告（UPSTREAM-MAINTENANCE.md，不入库、仅本地保留）。该记录不修改用户级已安装技能。
 
 以 `astrbot-plugin-dev` 为例，更新已安装的技能（用户级）：
 
