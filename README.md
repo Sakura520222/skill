@@ -2,7 +2,7 @@
 
 面向 Claude Code、Codex 等编码 Agent 的通用技能仓库，用于收集、维护和分发不同领域的可复用 Skill。
 
-仓库地址：[sakura520222/skill](https://github.com/sakura520222/skill)。每个技能独立存放在 `skills/<技能名>/` 中，可按需安装和使用；后续新增技能也沿用这一结构。
+仓库地址：[CherrySakura0321/skill](https://github.com/CherrySakura0321/skill)。每个技能独立存放在 `skills/<技能名>/` 中，可按需安装和使用；后续新增技能也沿用这一结构。
 
 ## 技能目录
 
@@ -23,7 +23,7 @@
 ### 安装全部技能
 
 ```bash
-npx --yes skills add sakura520222/skill --skill '*' --agent universal --global --yes
+npx --yes skills add CherrySakura0321/skill --skill '*' --agent universal --global --yes
 ```
 
 ### 按名称安装
@@ -31,13 +31,13 @@ npx --yes skills add sakura520222/skill --skill '*' --agent universal --global -
 先查看可安装的技能：
 
 ```bash
-npx --yes skills add sakura520222/skill --list
+npx --yes skills add CherrySakura0321/skill --list
 ```
 
 按名称安装所需技能，以下以 `astrbot-plugin-dev` 为例；安装其他技能时，将 `--skill` 后的名称替换为技能目录中的对应名称：
 
 ```bash
-npx --yes skills add sakura520222/skill --skill astrbot-plugin-dev --agent universal --global --yes
+npx --yes skills add CherrySakura0321/skill --skill astrbot-plugin-dev --agent universal --global --yes
 ```
 
 `--agent universal` 只使用共享目录。需要接入其他智能体时，可自行将 `universal` 换成所选客户端的标识。 [Skills CLI 支持的智能体及安装路径](https://github.com/vercel-labs/skills/blob/main/docs/agents.md)
@@ -122,7 +122,7 @@ RC 6 指南更新 `rememberLayerBackdrop` 的参数和采样示例、底部导�
 安装命令：
 
 ```bash
-npx --yes skills add sakura520222/skill --skill miuix-guidance --agent universal --global --yes
+npx --yes skills add CherrySakura0321/skill --skill miuix-guidance --agent universal --global --yes
 ```
 
 在本仓库尚未推送新技能时，先在仓库根目录把上述来源改为 `.`，即可从本地安装。
@@ -150,7 +150,7 @@ Claude Code 可使用 `/miuix-guidance`。入口见 [SKILL.md](skills/miuix-guid
 安装命令：
 
 ```bash
-npx --yes skills add sakura520222/skill --skill lsposed-module-dev --agent universal --global --yes
+npx --yes skills add CherrySakura0321/skill --skill lsposed-module-dev --agent universal --global --yes
 ```
 
 调用示例：

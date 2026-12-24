@@ -1,5 +1,5 @@
 COUI Development Guide
-https://github.com/sakura520222/skill
+https://github.com/CherrySakura0321/skill
 
 This community skill summarizes and adapts documentation from suqi8/coui
 and uses its published Kotlin APIs as references for original examples.

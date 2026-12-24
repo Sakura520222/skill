@@ -1,5 +1,5 @@
 Liquid Glass UI Development Guide
-https://github.com/sakura520222/skill
+https://github.com/CherrySakura0321/skill
 
 This community skill summarizes and adapts documentation and source patterns
 from bilalgursen/liquid-glass for React 19 and Tailwind CSS v4 applications.

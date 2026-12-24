@@ -3,7 +3,7 @@ name: liquid-glass-ui
 description: "接入与开发基于 WebGL2 的 Liquid Glass UI 组件（React 19 + Tailwind CSS v4）：安装 bilalgursen/liquid-glass 注册表条目、选型 22 个组件与 4 项底层原语（含 GlassButton、GlassActionButton、GlassTabs、GlassInput、GlassSearch、GlassDateReel、GlassCarousel、GlassCounter、GlassDialog、GlassAccordion、GlassToaster、RangeSlider/Switch/Checkbox、sweepPage 与 GlassLayer/GlassPopup），并处理染色、清晰背景、布局间距、dom-snapshot 限制及故障排查。用于使用 Liquid Glass React 组件构建 Web 界面；不用于原生 SwiftUI/Android Compose（Compose 请用 coui-guidance 或 miuix-guidance）或重做自定义 WebGL 玻璃着色器。"
 license: AGPL-3.0-or-later
 metadata:
-  author: Sakura520222
+  author: CherrySakura0321
   version: "1.2.0"
   upstream_version: "3.4.26"
   upstream_commit: "eb79ea775ff7f099145a2731c4468dc756337fbf"

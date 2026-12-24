@@ -25,7 +25,7 @@
 
 ## 资料复核与更新
 
-在 `sakura520222/skill` 仓库根目录使用维护脚本将各清单对应的上游源文件下载到新缓存目录并校验 Git blob SHA（缓存不进入分发包）：
+在 `CherrySakura0321/skill` 仓库根目录使用维护脚本将各清单对应的上游源文件下载到新缓存目录并校验 Git blob SHA（缓存不进入分发包）：
 
 ```bash
 python scripts/fetch_sources.py --manifest skills/lsposed-module-dev/references/sources.json --output .cache/lsposed-verify/api

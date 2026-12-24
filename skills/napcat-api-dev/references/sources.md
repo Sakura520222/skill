@@ -27,7 +27,7 @@
 
 ## 在技能仓库中复核来源
 
-以下命令在 `sakura520222/skill` 仓库根目录执行，使用仓库维护工具，不是安装后的技能运行依赖。目标缓存目录必须不存在或为空：
+以下命令在 `CherrySakura0321/skill` 仓库根目录执行，使用仓库维护工具，不是安装后的技能运行依赖。目标缓存目录必须不存在或为空：
 
 ```bash
 python scripts/fetch_sources.py --manifest skills/napcat-api-dev/references/sources.json --output .cache/napcat-docs-verify

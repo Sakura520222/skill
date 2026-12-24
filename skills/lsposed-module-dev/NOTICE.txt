@@ -1,5 +1,5 @@
 LSPosed Module Development Skill
-https://github.com/sakura520222/skill
+https://github.com/CherrySakura0321/skill
 
 This independent community skill provides condensed, reorganized and adapted
 guidance and a minimal example project for developing Android Xposed modules

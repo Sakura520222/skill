@@ -1,5 +1,5 @@
 Miuix Guidance Skill
-https://github.com/sakura520222/skill
+https://github.com/CherrySakura0321/skill
 
 This independent community skill contains condensed, reorganized and adapted
 guidance and examples from compose-miuix-ui/miuix's official documentation

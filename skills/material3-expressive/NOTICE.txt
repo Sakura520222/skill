@@ -1,5 +1,5 @@
 Material 3 Expressive Development Guide
-https://github.com/sakura520222/skill
+https://github.com/CherrySakura0321/skill
 
 This community skill summarizes Android Developers documentation and uses
 published AndroidX Compose Material 3 Kotlin APIs as references for original

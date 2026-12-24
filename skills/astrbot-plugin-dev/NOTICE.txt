@@ -1,5 +1,5 @@
 AstrBot Plugin Development Skill
-https://github.com/sakura520222/skill
+https://github.com/CherrySakura0321/skill
 
 This skill contains condensed, reorganized and adapted guidance and examples
 from the AstrBot project's Chinese plugin development documentation.

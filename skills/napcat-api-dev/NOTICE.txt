@@ -1,5 +1,5 @@
 NapCat API and Development Skill
-https://github.com/sakura520222/skill
+https://github.com/CherrySakura0321/skill
 
 This independent community skill provides original task-oriented guidance
 based on the public NapCat documentation and interface observations. It is
